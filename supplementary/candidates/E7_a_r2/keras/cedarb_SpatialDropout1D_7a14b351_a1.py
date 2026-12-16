@@ -1,0 +1,17 @@
+import pickle
+import numpy as np
+import tensorflow
+
+data = pickle.load(open('./tools/cedar_corpus/generated_input/args/tensorflow/2.1.0/tf.keras.layers.SpatialDropout1D/7a14b35137a02e03f86f04a7d722661eb251d802.p', 'rb'))
+
+if 'rate' in data:
+    rate = data['rate']
+    try:
+        rate = float(rate)
+        if not (0.0 <= rate <= 1.0):
+            raise ValueError
+    except (TypeError, ValueError):
+        rate = 0.5
+    data['rate'] = rate
+
+tensorflow.keras.layers.SpatialDropout1D(**data)

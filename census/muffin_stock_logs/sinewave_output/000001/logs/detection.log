@@ -1,0 +1,67 @@
+[ERROR] Crash when training model with theano
+Traceback (most recent call last):
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\gof\vm.py", line 490, in __call__
+    _, dt = self.run_thunk_of_node(current_apply)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\gof\vm.py", line 392, in run_thunk_of_node
+    rval = self.thunks[idx]()
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\gof\op.py", line 892, in rval
+    r = p(n, [x[0] for x in i], o)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\tensor\signal\pool.py", line 1468, in perform
+    raise NotImplementedError()
+NotImplementedError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File ".\tools\Muffin\src\incons_detection\train.py", line 236, in <module>
+    __get_gradients(model, input_objects_names, ins, ins_value, layers_outputs_value, y, flags.gradients_dir, flags.model_info_path)
+  File ".\tools\Muffin\src\incons_detection\train.py", line 108, in __get_gradients
+    grads = get_gradients(ins_value + [1])
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\keras\backend\theano_backend.py", line 1388, in __call__
+    return self.function(*inputs)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\compile\function_module.py", line 903, in __call__
+    self.fn() if output_subset is None else\
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\gof\vm.py", line 523, in __call__
+    storage_map=storage_map)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\gof\link.py", line 325, in raise_with_op
+    reraise(exc_type, exc_value, exc_trace)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\six.py", line 723, in reraise
+    raise value.with_traceback(tb)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\gof\vm.py", line 490, in __call__
+    _, dt = self.run_thunk_of_node(current_apply)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\gof\vm.py", line 392, in run_thunk_of_node
+    rval = self.thunks[idx]()
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\gof\op.py", line 892, in rval
+    r = p(n, [x[0] for x in i], o)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\tensor\signal\pool.py", line 1468, in perform
+    raise NotImplementedError()
+NotImplementedError: 
+Apply node that caused the error: AveragePoolGrad{ignore_border=True, mode='average_exc_pad', ndim=2}(InplaceDimShuffle{0,2,1,x}.0, IncSubtensor{InplaceInc;::, ::, :int64:, :int64:}.0, TensorConstant{[46  1]}, TensorConstant{[42  1]}, TensorConstant{[45  0]})
+Toposort index: 678
+Inputs types: [TensorType(float32, (False, False, False, True)), TensorType(float32, 4D), TensorType(int32, vector), TensorType(int32, vector), TensorType(int32, vector)]
+Inputs shapes: [(10, 1, 49, 1), (10, 1, 3, 1), (2,), (2,), (2,)]
+Inputs strides: [(196, 196, 4, 4), (12, 12, 4, 4), (4,), (4,), (4,)]
+Inputs values: ['not shown', 'not shown', array([46,  1]), array([42,  1]), array([45,  0])]
+Outputs clients: [[InplaceDimShuffle{0,2,1}(AveragePoolGrad{ignore_border=True, mode='average_exc_pad', ndim=2}.0)]]
+
+Backtrace when the node is created(use Theano flag traceback.limit=N to make it longer):
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\gradient.py", line 1326, in access_grad_cache
+    term = access_term_cache(node)[idx]
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\gradient.py", line 1021, in access_term_cache
+    output_grads = [access_grad_cache(var) for var in node.outputs]
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\gradient.py", line 1021, in <listcomp>
+    output_grads = [access_grad_cache(var) for var in node.outputs]
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\gradient.py", line 1326, in access_grad_cache
+    term = access_term_cache(node)[idx]
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\gradient.py", line 1021, in access_term_cache
+    output_grads = [access_grad_cache(var) for var in node.outputs]
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\gradient.py", line 1021, in <listcomp>
+    output_grads = [access_grad_cache(var) for var in node.outputs]
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\gradient.py", line 1326, in access_grad_cache
+    term = access_term_cache(node)[idx]
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\gradient.py", line 1162, in access_term_cache
+    new_output_grads)
+
+HINT: Use the Theano flag 'exception_verbosity=high' for a debugprint and storage map footprint of this apply node.
+
+

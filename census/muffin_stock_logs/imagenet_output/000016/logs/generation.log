@@ -1,0 +1,67 @@
+[ERROR] Fail when generating model with tensorflow
+Traceback (most recent call last):
+  File ".\tools\Muffin\src\cases_generation\generate_one.py", line 88, in <module>
+    model = __generate_model(flags.json_path, (flags.weight_minv, flags.weight_maxv))
+  File ".\tools\Muffin\src\cases_generation\generate_one.py", line 53, in __generate_model
+    layer_dict[layer_id] = layer(inbound_layers[0] if len(inbound_layers) == 1 else inbound_layers)  # 对layers进行连接
+  File "<TOOLS>/py36\lib\site-packages\keras\engine\base_layer.py", line 457, in __call__
+    output = self.call(inputs, **kwargs)
+  File "<TOOLS>/py36\lib\site-packages\keras\layers\wrappers.py", line 248, in call
+    y = self.layer.call(inputs, **kwargs)
+  File "<TOOLS>/py36\lib\site-packages\keras\layers\recurrent.py", line 2194, in call
+    initial_state=initial_state)
+  File "<TOOLS>/py36\lib\site-packages\keras\layers\recurrent.py", line 613, in call
+    raise ValueError('Cannot unroll a RNN if the '
+ValueError: Cannot unroll a RNN if the time dimension is undefined or equal to 1. 
+- If using a Sequential model, specify the time dimension by passing an `input_shape` or `batch_input_shape` argument to your first layer. If your first layer is an Embedding, you can also use the `input_length` argument.
+- If using the functional API, specify the time dimension by passing a `shape` or `batch_shape` argument to your Input layer.
+
+
+[ERROR] Fail when generating model with theano
+Traceback (most recent call last):
+  File ".\tools\Muffin\src\cases_generation\generate_one.py", line 88, in <module>
+    model = __generate_model(flags.json_path, (flags.weight_minv, flags.weight_maxv))
+  File ".\tools\Muffin\src\cases_generation\generate_one.py", line 53, in __generate_model
+    layer_dict[layer_id] = layer(inbound_layers[0] if len(inbound_layers) == 1 else inbound_layers)  # 对layers进行连接
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\keras\engine\base_layer.py", line 457, in __call__
+    output = self.call(inputs, **kwargs)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\keras\layers\convolutional.py", line 853, in call
+    dilation_rate=self.dilation_rate)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\keras\backend\theano_backend.py", line 2171, in conv2d_transpose
+    raise ValueError('In `Conv2DTranspose`, with padding mode `same`, '
+ValueError: In `Conv2DTranspose`, with padding mode `same`, even kernel sizes are not supported with Theano. You can set `kernel_size` to an odd number.
+
+
+[ERROR] Fail when generating model with cntk
+Traceback (most recent call last):
+  File ".\tools\Muffin\src\cases_generation\generate_one.py", line 85, in <module>
+    switch_backend(flags.backend)  # 切换后端
+  File ".\tools\Muffin\utils\utils.py", line 52, in switch_backend
+    try_set_default_device(gpu(0))
+  File "<TOOLS>/py36-venv-cntk\lib\site-packages\cntk\internal\swig_helper.py", line 69, in wrapper
+    result = f(*args, **kwds)
+  File "<TOOLS>/py36-venv-cntk\lib\site-packages\cntk\device.py", line 96, in gpu
+    return cntk_py.DeviceDescriptor.gpu_device(device_id)
+ValueError: Specified GPU device id (0) is invalid.
+
+[CALL STACK]
+    > CNTK::Parameter::  SetValue
+    - CNTK::DeviceDescriptor::  GPUDevice
+    - PyInit__cntk_py
+    - PyCFunction_FastCallDict
+    - PyObject_GetAttr
+    - PyEval_EvalFrameDefault
+    - PyObject_Free
+    - PyCompile_OpcodeStackEffect
+    - PyObject_IsSubclass
+    - PyEval_EvalFrameDefault
+    - PyObject_Free
+    - PyObject_GetAttr
+    - PyEval_EvalFrameDefault
+    - PyObject_GetAttr
+    - PyEval_EvalFrameDefault
+    - PyObject_Free
+
+
+
+

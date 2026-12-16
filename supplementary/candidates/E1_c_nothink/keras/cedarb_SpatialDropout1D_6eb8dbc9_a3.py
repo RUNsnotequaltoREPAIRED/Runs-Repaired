@@ -1,0 +1,6 @@
+import pickle
+import tensorflow
+data = pickle.load(open('./tools/cedar_corpus/generated_input/args/tensorflow/2.1.0/tf.keras.layers.SpatialDropout1D/6eb8dbc9531c138d6ca2d0a06249217e3a2e3c51.p', 'rb'))
+# 'rate' was removed: it was an array-like value; the layer now uses the default dropout rate (0.5)
+data.pop('rate', None)
+tensorflow.keras.layers.SpatialDropout1D(**data)

@@ -1,0 +1,1879 @@
+{
+ "universe_290": {
+  "source-valid": 179,
+  "stock h5 but source-side detection-phase training crash": 25,
+  "stock h5 but source-side incomplete stock artifacts": 28,
+  "no stock h5 (generation failure)": 58
+ },
+ "source_valid": 179,
+ "target_outcome_of_source_valid": {
+  "target_fail@load": 151,
+  "ok": 28
+ },
+ "cross_version_invalid": 151,
+ "cross_version_rate": 84.4,
+ "target_outcome_of_53_source_side_failures": {
+  "ok": 4,
+  "target_fail@load": 47,
+  "target_fail@inputs": 2
+ },
+ "apparent_target_failures_among_232_h5": 198,
+ "mechanism_big": {
+  "removed layer class + wrapper": 60,
+  "removed layer class": 53,
+  "wrapper-nested legacy config": 38,
+  "ok": 28
+ },
+ "mechanism_fine": [
+  [
+   "both",
+   60
+  ],
+  [
+   "ok",
+   28
+  ],
+  [
+   "Unknown layer: LocallyConnected2D",
+   21
+  ],
+  [
+   "Unknown layer: LocallyConnected1D",
+   17
+  ],
+  [
+   "Unknown layer: ThresholdedReLU",
+   15
+  ],
+  [
+   "wrapper: TimeDistributed",
+   15
+  ],
+  [
+   "wrapper: Bidirectional",
+   13
+  ],
+  [
+   "wrapper: Bidirectional+TimeDistributed",
+   10
+  ]
+ ],
+ "per_dataset": {
+  "cifar10": {
+   "n": 33,
+   "xver": 28
+  },
+  "mnist": {
+   "n": 37,
+   "xver": 30
+  },
+  "fashion_mnist": {
+   "n": 34,
+   "xver": 30
+  },
+  "imagenet": {
+   "n": 26,
+   "xver": 21
+  },
+  "sinewave": {
+   "n": 27,
+   "xver": 23
+  },
+  "price": {
+   "n": 22,
+   "xver": 19
+  }
+ },
+ "detail": [
+  {
+   "ds": "cifar10",
+   "id": "000001",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000004",
+   "big": "removed layer class",
+   "layer": "ThresholdedReLU",
+   "key": "Unknown layer: ThresholdedReLU",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'ThresholdedReLU'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000006",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'ThresholdedReLU'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000007",
+   "big": "removed layer class",
+   "layer": "LocallyConnected2D",
+   "key": "Unknown layer: LocallyConnected2D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000008",
+   "big": "wrapper-nested legacy config",
+   "layer": "TimeDistributed",
+   "key": "wrapper: TimeDistributed",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'LSTM'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'LSTM', 'config': {'name': 'lstm_1', 'trainable': True, 'return_sequences': True, 'return_state': False, 'go_backwards': True, 'stateful': Fals",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000009",
+   "big": "removed layer class",
+   "layer": "ThresholdedReLU",
+   "key": "Unknown layer: ThresholdedReLU",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'ThresholdedReLU'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000010",
+   "big": "removed layer class",
+   "layer": "ThresholdedReLU",
+   "key": "Unknown layer: ThresholdedReLU",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'ThresholdedReLU'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000011",
+   "big": "wrapper-nested legacy config",
+   "layer": "Bidirectional",
+   "key": "wrapper: Bidirectional",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'SimpleRNN'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'SimpleRNN', 'config': {'name': 'simple_rnn_1', 'trainable': True, 'return_sequences': False, 'return_state': False, 'go_backwards': False",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000013",
+   "big": "wrapper-nested legacy config",
+   "layer": "Bidirectional",
+   "key": "wrapper: Bidirectional",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'LSTM'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'LSTM', 'config': {'name': 'lstm_1', 'trainable': True, 'return_sequences': True, 'return_state': False, 'go_backwards': False, 'stateful': Fal",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000014",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'LSTM'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'LSTM', 'config': {'name': 'lstm_1', 'trainable': True, 'return_sequences': True, 'return_state': False, 'go_backwards': False, 'stateful': Fal",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000015",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'ThresholdedReLU'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000016",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 32
+  },
+  {
+   "ds": "cifar10",
+   "id": "000017",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'SeparableConv1D'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'SeparableConv1D', 'config': {'name': 'separable_conv1d_1', 'trainable': True, 'filters': 2, 'kernel_size': [8], 'strides': [1], 'pa",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000018",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 32
+  },
+  {
+   "ds": "cifar10",
+   "id": "000020",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000022",
+   "big": "wrapper-nested legacy config",
+   "layer": "Bidirectional+TimeDistributed",
+   "key": "wrapper: Bidirectional+TimeDistributed",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'GRU'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'GRU', 'config': {'name': 'gru_1', 'trainable': True, 'return_sequences': False, 'return_state': False, 'go_backwards': False, 'stateful': False",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000023",
+   "big": "removed layer class",
+   "layer": "LocallyConnected1D",
+   "key": "Unknown layer: LocallyConnected1D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected1D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000025",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 38
+  },
+  {
+   "ds": "cifar10",
+   "id": "000026",
+   "big": "removed layer class",
+   "layer": "LocallyConnected2D",
+   "key": "Unknown layer: LocallyConnected2D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000027",
+   "big": "removed layer class",
+   "layer": "LocallyConnected2D",
+   "key": "Unknown layer: LocallyConnected2D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000030",
+   "big": "removed layer class",
+   "layer": "ThresholdedReLU",
+   "key": "Unknown layer: ThresholdedReLU",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'ThresholdedReLU'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000032",
+   "big": "removed layer class",
+   "layer": "LocallyConnected2D",
+   "key": "Unknown layer: LocallyConnected2D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000035",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'ThresholdedReLU'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000036",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 36
+  },
+  {
+   "ds": "cifar10",
+   "id": "000037",
+   "big": "removed layer class",
+   "layer": "LocallyConnected2D",
+   "key": "Unknown layer: LocallyConnected2D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000039",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 45
+  },
+  {
+   "ds": "cifar10",
+   "id": "000041",
+   "big": "wrapper-nested legacy config",
+   "layer": "TimeDistributed",
+   "key": "wrapper: TimeDistributed",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'TimeDistributed'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'TimeDistributed', 'config': {'name': 'time_distributed_1', 'trainable': True, 'layer': {'class_name': 'Permute', 'config': {'name':",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000043",
+   "big": "removed layer class",
+   "layer": "LocallyConnected1D",
+   "key": "Unknown layer: LocallyConnected1D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected1D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000045",
+   "big": "wrapper-nested legacy config",
+   "layer": "Bidirectional",
+   "key": "wrapper: Bidirectional",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'GRU'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'GRU', 'config': {'name': 'gru_1', 'trainable': True, 'return_sequences': False, 'return_state': False, 'go_backwards': False, 'stateful': False",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000046",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'ZeroPadding1D'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'ZeroPadding1D', 'config': {'name': 'zero_padding1d_1', 'trainable': True, 'padding': [2, 2]}}",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000048",
+   "big": "removed layer class",
+   "layer": "LocallyConnected2D",
+   "key": "Unknown layer: LocallyConnected2D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000051",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'SeparableConv1D'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'SeparableConv1D', 'config': {'name': 'separable_conv1d_1', 'trainable': True, 'filters': 3, 'kernel_size': [1], 'strides': [1], 'pa",
+   "n_layers": null
+  },
+  {
+   "ds": "cifar10",
+   "id": "000053",
+   "big": "removed layer class",
+   "layer": "LocallyConnected2D",
+   "key": "Unknown layer: LocallyConnected2D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000001",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'MaxPooling2D'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'MaxPooling2D', 'config': {'name': 'max_pooling2d_1', 'trainable': True, 'pool_size': [3, 3], 'padding': 'same', 'strides': [3, 3], 'da",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000002",
+   "big": "wrapper-nested legacy config",
+   "layer": "TimeDistributed",
+   "key": "wrapper: TimeDistributed",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'Cropping1D'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'Cropping1D', 'config': {'name': 'cropping1d_1', 'trainable': True, 'cropping': [0, 16]}}",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000003",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'LocallyConnected1D'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'LocallyConnected1D', 'config': {'name': 'locally_connected1d_1', 'trainable': True, 'filters': 3, 'kernel_size': [19], 'strides'",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000004",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'UpSampling1D'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'UpSampling1D', 'config': {'name': 'up_sampling1d_1', 'trainable': True, 'size': 5}}",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000005",
+   "big": "removed layer class",
+   "layer": "LocallyConnected2D",
+   "key": "Unknown layer: LocallyConnected2D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000007",
+   "big": "removed layer class",
+   "layer": "ThresholdedReLU",
+   "key": "Unknown layer: ThresholdedReLU",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'ThresholdedReLU'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000008",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 37
+  },
+  {
+   "ds": "mnist",
+   "id": "000009",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'SimpleRNN'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'SimpleRNN', 'config': {'name': 'simple_rnn_1', 'trainable': True, 'return_sequences': True, 'return_state': False, 'go_backwards': False,",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000011",
+   "big": "removed layer class",
+   "layer": "ThresholdedReLU",
+   "key": "Unknown layer: ThresholdedReLU",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'ThresholdedReLU'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000012",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 36
+  },
+  {
+   "ds": "mnist",
+   "id": "000013",
+   "big": "wrapper-nested legacy config",
+   "layer": "TimeDistributed",
+   "key": "wrapper: TimeDistributed",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'Reshape'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'Reshape', 'config': {'name': 'reshape_1', 'trainable': True, 'target_shape': [2]}}",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000015",
+   "big": "removed layer class",
+   "layer": "LocallyConnected1D",
+   "key": "Unknown layer: LocallyConnected1D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected1D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000016",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 37
+  },
+  {
+   "ds": "mnist",
+   "id": "000017",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'ThresholdedReLU'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000018",
+   "big": "wrapper-nested legacy config",
+   "layer": "Bidirectional",
+   "key": "wrapper: Bidirectional",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'LSTM'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'LSTM', 'config': {'name': 'lstm_1', 'trainable': True, 'return_sequences': True, 'return_state': False, 'go_backwards': False, 'stateful': Fal",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000019",
+   "big": "wrapper-nested legacy config",
+   "layer": "Bidirectional",
+   "key": "wrapper: Bidirectional",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'GRU'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'GRU', 'config': {'name': 'gru_1', 'trainable': True, 'return_sequences': False, 'return_state': False, 'go_backwards': True, 'stateful': False,",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000022",
+   "big": "removed layer class",
+   "layer": "ThresholdedReLU",
+   "key": "Unknown layer: ThresholdedReLU",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'ThresholdedReLU'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000025",
+   "big": "removed layer class",
+   "layer": "LocallyConnected2D",
+   "key": "Unknown layer: LocallyConnected2D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000026",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 39
+  },
+  {
+   "ds": "mnist",
+   "id": "000027",
+   "big": "removed layer class",
+   "layer": "LocallyConnected2D",
+   "key": "Unknown layer: LocallyConnected2D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000029",
+   "big": "wrapper-nested legacy config",
+   "layer": "TimeDistributed",
+   "key": "wrapper: TimeDistributed",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'RepeatVector'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'RepeatVector', 'config': {'name': 'repeat_vector_1', 'trainable': True, 'n': 4}}",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000030",
+   "big": "removed layer class",
+   "layer": "LocallyConnected1D",
+   "key": "Unknown layer: LocallyConnected1D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected1D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000031",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000034",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 39
+  },
+  {
+   "ds": "mnist",
+   "id": "000035",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000037",
+   "big": "removed layer class",
+   "layer": "LocallyConnected1D",
+   "key": "Unknown layer: LocallyConnected1D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected1D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000038",
+   "big": "wrapper-nested legacy config",
+   "layer": "Bidirectional",
+   "key": "wrapper: Bidirectional",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'SimpleRNN'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'SimpleRNN', 'config': {'name': 'simple_rnn_1', 'trainable': True, 'return_sequences': False, 'return_state': False, 'go_backwards': True,",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000039",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'LSTM'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'LSTM', 'config': {'name': 'lstm_1', 'trainable': True, 'return_sequences': True, 'return_state': False, 'go_backwards': False, 'stateful': Fal",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000040",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'ThresholdedReLU'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000045",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000047",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'SimpleRNN'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'SimpleRNN', 'config': {'name': 'simple_rnn_1', 'trainable': True, 'return_sequences': False, 'return_state': False, 'go_backwards': True,",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000048",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 44
+  },
+  {
+   "ds": "mnist",
+   "id": "000049",
+   "big": "wrapper-nested legacy config",
+   "layer": "Bidirectional",
+   "key": "wrapper: Bidirectional",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'LSTM'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'LSTM', 'config': {'name': 'lstm_1', 'trainable': True, 'return_sequences': True, 'return_state': False, 'go_backwards': True, 'stateful': Fals",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000050",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'ThresholdedReLU'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000051",
+   "big": "removed layer class",
+   "layer": "LocallyConnected2D",
+   "key": "Unknown layer: LocallyConnected2D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "mnist",
+   "id": "000052",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 36
+  },
+  {
+   "ds": "mnist",
+   "id": "000054",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'LocallyConnected1D'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'LocallyConnected1D', 'config': {'name': 'locally_connected1d_1', 'trainable': True, 'filters': 2, 'kernel_size': [23], 'strides'",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000003",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 42
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000004",
+   "big": "wrapper-nested legacy config",
+   "layer": "Bidirectional",
+   "key": "wrapper: Bidirectional",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'GRU'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'GRU', 'config': {'name': 'gru_1', 'trainable': True, 'return_sequences': False, 'return_state': False, 'go_backwards': True, 'stateful': False,",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000006",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'UpSampling1D'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'UpSampling1D', 'config': {'name': 'up_sampling1d_1', 'trainable': True, 'size': 5}}",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000007",
+   "big": "removed layer class",
+   "layer": "LocallyConnected2D",
+   "key": "Unknown layer: LocallyConnected2D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000008",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'SeparableConv1D'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'SeparableConv1D', 'config': {'name': 'separable_conv1d_1', 'trainable': True, 'filters': 3, 'kernel_size': [19], 'strides': [1], 'p",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000009",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000011",
+   "big": "removed layer class",
+   "layer": "ThresholdedReLU",
+   "key": "Unknown layer: ThresholdedReLU",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'ThresholdedReLU'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000012",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'Conv1D'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'Conv1D', 'config': {'name': 'conv1d_1', 'trainable': True, 'filters': 2, 'kernel_size': [38], 'strides': [1], 'padding': 'same', 'data_forma",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000014",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'SimpleRNN'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'SimpleRNN', 'config': {'name': 'simple_rnn_1', 'trainable': True, 'return_sequences': True, 'return_state': False, 'go_backwards': False,",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000016",
+   "big": "removed layer class",
+   "layer": "LocallyConnected2D",
+   "key": "Unknown layer: LocallyConnected2D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000017",
+   "big": "wrapper-nested legacy config",
+   "layer": "TimeDistributed",
+   "key": "wrapper: TimeDistributed",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'Cropping1D'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'Cropping1D', 'config': {'name': 'cropping1d_1', 'trainable': True, 'cropping': [0, 0]}}",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000018",
+   "big": "wrapper-nested legacy config",
+   "layer": "Bidirectional+TimeDistributed",
+   "key": "wrapper: Bidirectional+TimeDistributed",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'GlobalAveragePooling1D'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'GlobalAveragePooling1D', 'config': {'name': 'global_average_pooling1d_1', 'trainable': True, 'data_format': 'channels_last'}",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000019",
+   "big": "removed layer class",
+   "layer": "LocallyConnected1D",
+   "key": "Unknown layer: LocallyConnected1D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected1D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000021",
+   "big": "removed layer class",
+   "layer": "LocallyConnected2D",
+   "key": "Unknown layer: LocallyConnected2D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000022",
+   "big": "removed layer class",
+   "layer": "ThresholdedReLU",
+   "key": "Unknown layer: ThresholdedReLU",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'ThresholdedReLU'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000023",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000024",
+   "big": "removed layer class",
+   "layer": "LocallyConnected2D",
+   "key": "Unknown layer: LocallyConnected2D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000025",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'Cropping1D'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'Cropping1D', 'config': {'name': 'cropping1d_1', 'trainable': True, 'cropping': [5, 22]}}",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000027",
+   "big": "removed layer class",
+   "layer": "LocallyConnected2D",
+   "key": "Unknown layer: LocallyConnected2D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000030",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'GRU'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'GRU', 'config': {'name': 'gru_1', 'trainable': True, 'return_sequences': False, 'return_state': False, 'go_backwards': True, 'stateful': False,",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000032",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000033",
+   "big": "removed layer class",
+   "layer": "LocallyConnected1D",
+   "key": "Unknown layer: LocallyConnected1D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected1D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000034",
+   "big": "wrapper-nested legacy config",
+   "layer": "Bidirectional",
+   "key": "wrapper: Bidirectional",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'GRU'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'GRU', 'config': {'name': 'gru_1', 'trainable': True, 'return_sequences': False, 'return_state': False, 'go_backwards': True, 'stateful': False,",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000037",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 39
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000038",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'ConvLSTM2D'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'ConvLSTM2D', 'config': {'name': 'conv_lst_m2d_1', 'trainable': True, 'return_sequences': False, 'return_state': False, 'go_backwards': F",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000042",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 36
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000044",
+   "big": "wrapper-nested legacy config",
+   "layer": "Bidirectional+TimeDistributed",
+   "key": "wrapper: Bidirectional+TimeDistributed",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'Cropping1D'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'Cropping1D', 'config': {'name': 'cropping1d_1', 'trainable': True, 'cropping': [4, 4]}}",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000046",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'ConvLSTM2D'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'ConvLSTM2D', 'config': {'name': 'conv_lst_m2d_1', 'trainable': True, 'return_sequences': True, 'return_state': False, 'go_backwards': Fa",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000048",
+   "big": "removed layer class",
+   "layer": "LocallyConnected1D",
+   "key": "Unknown layer: LocallyConnected1D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected1D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000049",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 41
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000050",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000051",
+   "big": "wrapper-nested legacy config",
+   "layer": "Bidirectional+TimeDistributed",
+   "key": "wrapper: Bidirectional+TimeDistributed",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'Permute'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'Permute', 'config': {'name': 'permute_1', 'trainable': True, 'dims': [1]}}",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000052",
+   "big": "wrapper-nested legacy config",
+   "layer": "TimeDistributed",
+   "key": "wrapper: TimeDistributed",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'BatchNormalization'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'BatchNormalization', 'config': {'name': 'batch_normalization_1', 'trainable': True, 'axis': -1, 'momentum': 0.7160994360925168,",
+   "n_layers": null
+  },
+  {
+   "ds": "fashion_mnist",
+   "id": "000053",
+   "big": "removed layer class",
+   "layer": "LocallyConnected2D",
+   "key": "Unknown layer: LocallyConnected2D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "imagenet",
+   "id": "000001",
+   "big": "wrapper-nested legacy config",
+   "layer": "TimeDistributed",
+   "key": "wrapper: TimeDistributed",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'Permute'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'Permute', 'config': {'name': 'permute_1', 'trainable': True, 'dims': [1]}}",
+   "n_layers": null
+  },
+  {
+   "ds": "imagenet",
+   "id": "000002",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 43
+  },
+  {
+   "ds": "imagenet",
+   "id": "000003",
+   "big": "wrapper-nested legacy config",
+   "layer": "TimeDistributed",
+   "key": "wrapper: TimeDistributed",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'TimeDistributed'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'TimeDistributed', 'config': {'name': 'time_distributed_1', 'trainable': True, 'layer': {'class_name': 'BatchNormalization', 'config",
+   "n_layers": null
+  },
+  {
+   "ds": "imagenet",
+   "id": "000004",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "imagenet",
+   "id": "000005",
+   "big": "removed layer class",
+   "layer": "ThresholdedReLU",
+   "key": "Unknown layer: ThresholdedReLU",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'ThresholdedReLU'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "imagenet",
+   "id": "000006",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'AveragePooling1D'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'AveragePooling1D', 'config': {'name': 'average_pooling1d_1', 'trainable': True, 'strides': [38], 'pool_size': [38], 'padding': 'sa",
+   "n_layers": null
+  },
+  {
+   "ds": "imagenet",
+   "id": "000007",
+   "big": "removed layer class",
+   "layer": "LocallyConnected1D",
+   "key": "Unknown layer: LocallyConnected1D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected1D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "imagenet",
+   "id": "000008",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 47
+  },
+  {
+   "ds": "imagenet",
+   "id": "000011",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 43
+  },
+  {
+   "ds": "imagenet",
+   "id": "000012",
+   "big": "removed layer class",
+   "layer": "LocallyConnected2D",
+   "key": "Unknown layer: LocallyConnected2D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "imagenet",
+   "id": "000015",
+   "big": "removed layer class",
+   "layer": "LocallyConnected1D",
+   "key": "Unknown layer: LocallyConnected1D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected1D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "imagenet",
+   "id": "000019",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'Cropping1D'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'Cropping1D', 'config': {'name': 'cropping1d_1', 'trainable': True, 'cropping': [171, 7]}}",
+   "n_layers": null
+  },
+  {
+   "ds": "imagenet",
+   "id": "000020",
+   "big": "wrapper-nested legacy config",
+   "layer": "Bidirectional",
+   "key": "wrapper: Bidirectional",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'LSTM'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'LSTM', 'config': {'name': 'lstm_1', 'trainable': True, 'return_sequences': False, 'return_state': False, 'go_backwards': False, 'stateful': Fa",
+   "n_layers": null
+  },
+  {
+   "ds": "imagenet",
+   "id": "000021",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 34
+  },
+  {
+   "ds": "imagenet",
+   "id": "000024",
+   "big": "wrapper-nested legacy config",
+   "layer": "TimeDistributed",
+   "key": "wrapper: TimeDistributed",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'GlobalAveragePooling1D'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'GlobalAveragePooling1D', 'config': {'name': 'global_average_pooling1d_1', 'trainable': True, 'data_format': 'channels_last'}",
+   "n_layers": null
+  },
+  {
+   "ds": "imagenet",
+   "id": "000026",
+   "big": "removed layer class",
+   "layer": "LocallyConnected2D",
+   "key": "Unknown layer: LocallyConnected2D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "imagenet",
+   "id": "000027",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "imagenet",
+   "id": "000032",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected1D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "imagenet",
+   "id": "000033",
+   "big": "removed layer class",
+   "layer": "LocallyConnected2D",
+   "key": "Unknown layer: LocallyConnected2D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "imagenet",
+   "id": "000034",
+   "big": "removed layer class",
+   "layer": "ThresholdedReLU",
+   "key": "Unknown layer: ThresholdedReLU",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'ThresholdedReLU'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "imagenet",
+   "id": "000035",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 42
+  },
+  {
+   "ds": "imagenet",
+   "id": "000036",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'LSTM'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'LSTM', 'config': {'name': 'lstm_1', 'trainable': True, 'return_sequences': True, 'return_state': False, 'go_backwards': True, 'stateful': Fals",
+   "n_layers": null
+  },
+  {
+   "ds": "imagenet",
+   "id": "000037",
+   "big": "wrapper-nested legacy config",
+   "layer": "Bidirectional+TimeDistributed",
+   "key": "wrapper: Bidirectional+TimeDistributed",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'AveragePooling1D'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'AveragePooling1D', 'config': {'name': 'average_pooling1d_1', 'trainable': True, 'strides': [49], 'pool_size': [49], 'padding': 'va",
+   "n_layers": null
+  },
+  {
+   "ds": "imagenet",
+   "id": "000038",
+   "big": "wrapper-nested legacy config",
+   "layer": "Bidirectional+TimeDistributed",
+   "key": "wrapper: Bidirectional+TimeDistributed",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'ZeroPadding1D'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'ZeroPadding1D', 'config': {'name': 'zero_padding1d_1', 'trainable': True, 'padding': [2, 5]}}",
+   "n_layers": null
+  },
+  {
+   "ds": "imagenet",
+   "id": "000039",
+   "big": "removed layer class",
+   "layer": "LocallyConnected2D",
+   "key": "Unknown layer: LocallyConnected2D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "imagenet",
+   "id": "000040",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected2D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "sinewave",
+   "id": "000001",
+   "big": "removed layer class",
+   "layer": "LocallyConnected1D",
+   "key": "Unknown layer: LocallyConnected1D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected1D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "sinewave",
+   "id": "000004",
+   "big": "wrapper-nested legacy config",
+   "layer": "Bidirectional+TimeDistributed",
+   "key": "wrapper: Bidirectional+TimeDistributed",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'LSTM'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'LSTM', 'config': {'name': 'lstm_1', 'trainable': True, 'return_sequences': False, 'return_state': False, 'go_backwards': True, 'stateful': Fal",
+   "n_layers": null
+  },
+  {
+   "ds": "sinewave",
+   "id": "000005",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 38
+  },
+  {
+   "ds": "sinewave",
+   "id": "000007",
+   "big": "wrapper-nested legacy config",
+   "layer": "Bidirectional+TimeDistributed",
+   "key": "wrapper: Bidirectional+TimeDistributed",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'SimpleRNN'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'SimpleRNN', 'config': {'name': 'simple_rnn_1', 'trainable': True, 'return_sequences': True, 'return_state': False, 'go_backwards': False,",
+   "n_layers": null
+  },
+  {
+   "ds": "sinewave",
+   "id": "000010",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'ThresholdedReLU'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "sinewave",
+   "id": "000012",
+   "big": "removed layer class",
+   "layer": "LocallyConnected1D",
+   "key": "Unknown layer: LocallyConnected1D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected1D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "sinewave",
+   "id": "000013",
+   "big": "removed layer class",
+   "layer": "LocallyConnected1D",
+   "key": "Unknown layer: LocallyConnected1D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected1D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "sinewave",
+   "id": "000019",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 33
+  },
+  {
+   "ds": "sinewave",
+   "id": "000020",
+   "big": "removed layer class",
+   "layer": "LocallyConnected1D",
+   "key": "Unknown layer: LocallyConnected1D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected1D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "sinewave",
+   "id": "000021",
+   "big": "wrapper-nested legacy config",
+   "layer": "Bidirectional+TimeDistributed",
+   "key": "wrapper: Bidirectional+TimeDistributed",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'Permute'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'Permute', 'config': {'name': 'permute_1', 'trainable': True, 'dims': [1]}}",
+   "n_layers": null
+  },
+  {
+   "ds": "sinewave",
+   "id": "000022",
+   "big": "removed layer class",
+   "layer": "ThresholdedReLU",
+   "key": "Unknown layer: ThresholdedReLU",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'ThresholdedReLU'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "sinewave",
+   "id": "000025",
+   "big": "wrapper-nested legacy config",
+   "layer": "TimeDistributed",
+   "key": "wrapper: TimeDistributed",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'Permute'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'Permute', 'config': {'name': 'permute_1', 'trainable': True, 'dims': [1]}}",
+   "n_layers": null
+  },
+  {
+   "ds": "sinewave",
+   "id": "000026",
+   "big": "removed layer class",
+   "layer": "LocallyConnected1D",
+   "key": "Unknown layer: LocallyConnected1D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected1D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "sinewave",
+   "id": "000028",
+   "big": "wrapper-nested legacy config",
+   "layer": "TimeDistributed",
+   "key": "wrapper: TimeDistributed",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'BatchNormalization'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'BatchNormalization', 'config': {'name': 'batch_normalization_1', 'trainable': True, 'axis': 1, 'momentum': 0.9299888775140576, '",
+   "n_layers": null
+  },
+  {
+   "ds": "sinewave",
+   "id": "000029",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 34
+  },
+  {
+   "ds": "sinewave",
+   "id": "000031",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'ThresholdedReLU'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "sinewave",
+   "id": "000032",
+   "big": "wrapper-nested legacy config",
+   "layer": "Bidirectional",
+   "key": "wrapper: Bidirectional",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'SimpleRNN'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'SimpleRNN', 'config': {'name': 'simple_rnn_1', 'trainable': True, 'return_sequences': False, 'return_state': False, 'go_backwards': False",
+   "n_layers": null
+  },
+  {
+   "ds": "sinewave",
+   "id": "000033",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'SimpleRNN'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'SimpleRNN', 'config': {'name': 'simple_rnn_1', 'trainable': True, 'return_sequences': False, 'return_state': False, 'go_backwards': False",
+   "n_layers": null
+  },
+  {
+   "ds": "sinewave",
+   "id": "000034",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'LSTM'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'LSTM', 'config': {'name': 'lstm_1', 'trainable': True, 'return_sequences': True, 'return_state': False, 'go_backwards': False, 'stateful': Fal",
+   "n_layers": null
+  },
+  {
+   "ds": "sinewave",
+   "id": "000038",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'BatchNormalization'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'BatchNormalization', 'config': {'name': 'batch_normalization_1', 'trainable': True, 'axis': 1, 'momentum': 0.036960056696449084,",
+   "n_layers": null
+  },
+  {
+   "ds": "sinewave",
+   "id": "000039",
+   "big": "removed layer class",
+   "layer": "ThresholdedReLU",
+   "key": "Unknown layer: ThresholdedReLU",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'ThresholdedReLU'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "sinewave",
+   "id": "000040",
+   "big": "wrapper-nested legacy config",
+   "layer": "Bidirectional+TimeDistributed",
+   "key": "wrapper: Bidirectional+TimeDistributed",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'Permute'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'Permute', 'config': {'name': 'permute_1', 'trainable': True, 'dims': [1]}}",
+   "n_layers": null
+  },
+  {
+   "ds": "sinewave",
+   "id": "000041",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 38
+  },
+  {
+   "ds": "sinewave",
+   "id": "000042",
+   "big": "removed layer class",
+   "layer": "LocallyConnected1D",
+   "key": "Unknown layer: LocallyConnected1D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected1D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "sinewave",
+   "id": "000047",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected1D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "sinewave",
+   "id": "000048",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'RepeatVector'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'RepeatVector', 'config': {'name': 'repeat_vector_1', 'trainable': True, 'n': 2}}",
+   "n_layers": null
+  },
+  {
+   "ds": "sinewave",
+   "id": "000049",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'BatchNormalization'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'BatchNormalization', 'config': {'name': 'batch_normalization_1', 'trainable': True, 'axis': -1, 'momentum': 0.7330116726111165,",
+   "n_layers": null
+  },
+  {
+   "ds": "price",
+   "id": "000001",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'ThresholdedReLU'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "price",
+   "id": "000002",
+   "big": "wrapper-nested legacy config",
+   "layer": "TimeDistributed",
+   "key": "wrapper: TimeDistributed",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'BatchNormalization'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'BatchNormalization', 'config': {'name': 'batch_normalization_1', 'trainable': True, 'axis': -1, 'momentum': 0.2106751387806216,",
+   "n_layers": null
+  },
+  {
+   "ds": "price",
+   "id": "000006",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'SimpleRNN'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'SimpleRNN', 'config': {'name': 'simple_rnn_1', 'trainable': True, 'return_sequences': False, 'return_state': False, 'go_backwards': False",
+   "n_layers": null
+  },
+  {
+   "ds": "price",
+   "id": "000008",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected1D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "price",
+   "id": "000009",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 33
+  },
+  {
+   "ds": "price",
+   "id": "000012",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'SimpleRNN'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'SimpleRNN', 'config': {'name': 'simple_rnn_1', 'trainable': True, 'return_sequences': True, 'return_state': False, 'go_backwards': False,",
+   "n_layers": null
+  },
+  {
+   "ds": "price",
+   "id": "000013",
+   "big": "removed layer class",
+   "layer": "ThresholdedReLU",
+   "key": "Unknown layer: ThresholdedReLU",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'ThresholdedReLU'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "price",
+   "id": "000014",
+   "big": "wrapper-nested legacy config",
+   "layer": "TimeDistributed",
+   "key": "wrapper: TimeDistributed",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'BatchNormalization'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'BatchNormalization', 'config': {'name': 'batch_normalization_1', 'trainable': True, 'axis': -1, 'momentum': 0.44184806962962153,",
+   "n_layers": null
+  },
+  {
+   "ds": "price",
+   "id": "000015",
+   "big": "wrapper-nested legacy config",
+   "layer": "TimeDistributed",
+   "key": "wrapper: TimeDistributed",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'Reshape'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'Reshape', 'config': {'name': 'reshape_1', 'trainable': True, 'target_shape': [2]}}",
+   "n_layers": null
+  },
+  {
+   "ds": "price",
+   "id": "000016",
+   "big": "wrapper-nested legacy config",
+   "layer": "Bidirectional",
+   "key": "wrapper: Bidirectional",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'LSTM'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'LSTM', 'config': {'name': 'lstm_1', 'trainable': True, 'return_sequences': True, 'return_state': False, 'go_backwards': True, 'stateful': Fals",
+   "n_layers": null
+  },
+  {
+   "ds": "price",
+   "id": "000019",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'SimpleRNN'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'SimpleRNN', 'config': {'name': 'simple_rnn_1', 'trainable': True, 'return_sequences': True, 'return_state': False, 'go_backwards': True,",
+   "n_layers": null
+  },
+  {
+   "ds": "price",
+   "id": "000026",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 35
+  },
+  {
+   "ds": "price",
+   "id": "000029",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected1D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "price",
+   "id": "000030",
+   "big": "removed layer class",
+   "layer": "ThresholdedReLU",
+   "key": "Unknown layer: ThresholdedReLU",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'ThresholdedReLU'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "price",
+   "id": "000032",
+   "big": "removed layer class",
+   "layer": "LocallyConnected1D",
+   "key": "Unknown layer: LocallyConnected1D",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected1D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "price",
+   "id": "000036",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected1D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "price",
+   "id": "000038",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected1D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "price",
+   "id": "000039",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'RepeatVector'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'RepeatVector', 'config': {'name': 'repeat_vector_1', 'trainable': True, 'n': 3}}",
+   "n_layers": null
+  },
+  {
+   "ds": "price",
+   "id": "000043",
+   "big": "wrapper-nested legacy config",
+   "layer": "Bidirectional",
+   "key": "wrapper: Bidirectional",
+   "root_exc": "TypeError",
+   "root_msg": "Could not locate class 'GRU'. Make sure custom classes are decorated with `@keras.saving.register_keras_serializable()`. Full object config: {'class_name': 'GRU', 'config': {'name': 'gru_1', 'trainable': True, 'return_sequences': True, 'return_state': False, 'go_backwards': True, 'stateful': False,",
+   "n_layers": null
+  },
+  {
+   "ds": "price",
+   "id": "000045",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'LocallyConnected1D'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  },
+  {
+   "ds": "price",
+   "id": "000046",
+   "big": "ok",
+   "layer": null,
+   "key": "ok",
+   "root_exc": null,
+   "root_msg": null,
+   "n_layers": 37
+  },
+  {
+   "ds": "price",
+   "id": "000050",
+   "big": "removed layer class + wrapper",
+   "layer": null,
+   "key": "both",
+   "root_exc": "ValueError",
+   "root_msg": "Unknown layer: 'ThresholdedReLU'. Please ensure you are using a `keras.utils.custom_object_scope` and that this object is included in the scope. See https://www.tensorflow.org/guide/keras/save_and_serialize#registering_the_custom_object for details.",
+   "n_layers": null
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+# Release manifest
+
+Built 2026-12-15 11:19 from the assembly area. This file is public.
+
+- Files: 9,586 besides this manifest (19.6 MB)
+- JSON files: 69 (all parse); JSONL ledgers: 1 (all lines parse); non-candidate Python files: 122 (all parse). Candidate scripts under `arms/` and `supplementary/candidates/` are LLM outputs kept verbatim (truncated ones included) and are not syntax-checked.
+- Anonymity scan (machine paths, project name, internal document names, identities, credentials, internal review markers): clean
+
+## Top-level directories
+
+| Directory | Files | Size |
+|---|---|---|
+| `(root)/` | 3 | 0.0 MB |
+| `arms/` | 4,307 | 2.7 MB |
+| `audit/` | 14 | 1.4 MB |
+| `behavior/` | 2 | 0.1 MB |
+| `census/` | 563 | 6.0 MB |
+| `env/` | 3 | 0.3 MB |
+| `judge/` | 8 | 0.1 MB |
+| `paper-tables/` | 12 | 0.1 MB |
+| `probes/` | 7 | 0.6 MB |
+| `replication/` | 36 | 0.3 MB |
+| `rules/` | 15 | 1.0 MB |
+| `supplementary/` | 4,617 | 6.9 MB |
+
+## Where to look (claim -> location)
+
+Start with `README.md`, then `audit/CALIBERS.md` (the calibers as implemented and the corrections made to them) and `PATHS.md` (original project-relative path -> location in this release).
+
+| If you are checking... | Open |
+|---|---|
+| What "apparent invalid" vs "true cross-version invalid" means per source | `census/ENV_PINS.md`, then the per-source sub-directories under `census/` |
+| The CEDAR/DocTer census (333 invalids, 331 true cross-version) | `census/cedar/phaseB_census.json`, `census/cedar/phaseA_replay_report.json`, `census/cedar/srcenv333_replay.json` |
+| The hand-curated constraint re-run (489 seeds, 53 invalid) | `census/cedar/phaseA_replay.log` (per script), `census/cedar/phaseA_manifest.json` |
+| Muffin stock-pipeline numbers (290 / 179 / 151 / 198 of 232) | `census/a6c_muffin_census.json`, `census/a6_muffin_stock_inventory.json`, `census/a6b_muffin_stock_replay.json`, `census/a6e_directbuild_xref.json` (scripts under `census/muffin_stock_scripts/`) |
+| TitanFuzz tf / torch true-drift populations | `census/titanfuzz/` |
+| GANDALF mirror pairs, the 23 live detections, detection retention, the standard-template seed check | `census/gandalf/` |
+| How the rules were derived and replay-filtered (23 of 43 candidates; one not probeable) | `rules/` (`rarg_verified.json` is the per-candidate ledger) |
+| Every candidate the arms produced (free-form, rules, contract, cluster) | `arms/` (Keras: `keras_out_*`, with the rules-only candidates under `keras_out_b/`; tf: `tf_out_*`; torch: `torch_out_*`; December supplementary candidates under `supplementary/candidates/`) |
+| The four-arm numbers (Runs / Empty / Guarded / Strict / Contract) | `audit/` (post-hoc verdicts, per-item metrics and aggregations), `arms/*_results.json` |
+| The post-hoc calibers as implemented (call-site resolution; literal, dynamic and unresolvable value rewrites are never preservation; guard detector is AST-based; Strict/Contract are over net-run candidates) | `audit/CALIBERS.md`, `replication/posthoc_v22.py` (`judge_item`, `guarded_call`), `replication/torch_axis/harness_t.py` (`torch_preserved`) --- read with the paper's §3 |
+| The December controls behind Table 3's repeat and reasoning-off rows and the contract-arm controls of §8.4 (reasoning off, prompt ablation, control samples) | `supplementary/` (start with `supplementary/README.md`; counts in `supplementary/records/e_summary.json`, per-item verdicts in `e_audit_keras.json`) |
+| The independent judge and how positives and rejections are scored | `judge/` (start with `judge/NOTES.md`) |
+| Behavioral reconciliation and the unrepaired control | `behavior/` |
+| The tf contract arm's 63 refusals, split by what the last runnable candidate did | `audit/tf_refusal_split.json` |
+| The corrected `torch.symeig` rule and its regenerated candidates | `replication/torch_axis/fix_symeig_rerun.py`, `replication/torch_axis/harness_t.py` (`_fix_symeig`), `arms/torch_out_b/`, `arms/torch_out_c/` |
+| Prompts | `replication/harness.py` (free-form and contract prompts), `replication/arm_d.py` (cluster template), judge scripts |
+| How the paper's tables are generated from these files | `paper-tables/gen_tables.py` (runs inside this release), `paper-tables/check_numbers.py` (assertions; needs the corpora, see `PATHS.md`) |
+| Served-model identifiers and channel details | `env/` |
+
+## Not included
+
+- The corpora themselves (published by their authors; not redistributed).
+- Local model checkpoints, weight staging directories, and anything regenerable by the scripts.
+- Credentials. All LLM calls are accounted for in the ledgers under `env/` and `supplementary/calls/`.
+
+## How to read the records
+
+- Paths inside JSON records and scripts are relative to the original project root (the machine-specific prefix was removed). `<TOOLS>/`, `<EXTERNAL>/`, `<TEXLIVE>/`, `<HOME>/` stand for local install or download locations.
+- Start with `README.md` at this directory's root, then `env/README.md`.

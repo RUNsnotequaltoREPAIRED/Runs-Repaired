@@ -1,0 +1,7 @@
+import pickle
+import numpy as np
+import tensorflow
+data = pickle.load(open('tools/cedar_corpus/generated_input/args/tensorflow/2.1.0/tf.keras.layers.UpSampling2D/b5998b3f8c15d97bb871aacb328a8985e17e083e.p', 'rb'))
+# Removed 'size': the layer now uses the default (2, 2) upsampling factors, so downstream layers receive output feature maps scaled 2x in each spatial dimension.
+data.pop('size', None)
+tensorflow.keras.layers.UpSampling2D(**data)

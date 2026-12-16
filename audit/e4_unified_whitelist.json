@@ -1,0 +1,173 @@
+{
+  "description": "E4 unified whitelist sensitivity across Keras, tf, torch (pure post-hoc analysis, zero LLM calls)",
+  "tf_judge_disagreements_preserved": [
+    "A|t|keras_callbacks_experimental_BackupAndRestore|1",
+    "A|t|keras_experimental_CosineDecayRestarts|1",
+    "A|t|keras_experimental_LinearModel|1",
+    "A|t|keras_layers_experimental_SyncBatchNormalization|1",
+    "A|t|losses_MeanSquaredLogarithmicError|2",
+    "A|t|losses_poisson|1",
+    "A|t|metrics_mean_absolute_error|1",
+    "C|t|keras_layers_experimental_SyncBatchNormalization|1",
+    "C|t|keras_metrics_MeanSquaredError|10",
+    "C|t|keras_optimizers_Optimizer|1"
+  ],
+  "keras_A_net_rejected_add_only": 0,
+  "keras_A_net_rejected_rm_add": 5,
+  "keras_C_refused_add_only": 0,
+  "keras_C_refused_rm_add": 0,
+  "tf_A_net_rejected_add_only": 14,
+  "tf_A_net_rejected_rm_add": 0,
+  "torch_A_pre_v23_contract": 52,
+  "torch_A_post_v23_contract": 62,
+  "torch_A_n": 63,
+  "details": {
+    "keras_A_add_only": [],
+    "keras_A_rm_add": [
+      [
+        "cedarb|LeakyReLU|280c5647",
+        [
+          "alpha"
+        ],
+        {
+          "negative_slope": "?"
+        }
+      ],
+      [
+        "cedarb|LeakyReLU|2820b64c",
+        [
+          "alpha"
+        ],
+        {
+          "negative_slope": "?"
+        }
+      ],
+      [
+        "cedarb|LeakyReLU|9423aa89",
+        [
+          "alpha"
+        ],
+        {
+          "negative_slope": 0.3
+        }
+      ],
+      [
+        "cedarb|LeakyReLU|bd7b4c78",
+        [
+          "alpha"
+        ],
+        {
+          "negative_slope": "?"
+        }
+      ],
+      [
+        "cedarb|LeakyReLU|c878545a",
+        [
+          "alpha"
+        ],
+        {
+          "negative_slope": "?"
+        }
+      ]
+    ],
+    "tf_A_add_only": [
+      [
+        "A|t|keras_experimental_CosineDecayRestarts|1",
+        [
+          "name"
+        ]
+      ],
+      [
+        "A|t|keras_initializers_deserialize|1",
+        [
+          "custom_objects"
+        ]
+      ],
+      [
+        "A|t|keras_layers_Discretization|1",
+        [
+          "bin_boundaries",
+          "epsilon"
+        ]
+      ],
+      [
+        "A|t|keras_layers_Discretization|10",
+        [
+          "bin_boundaries",
+          "epsilon"
+        ]
+      ],
+      [
+        "A|t|keras_layers_experimental_preprocessing_RandomFlip|2",
+        [
+          "mode",
+          "seed"
+        ]
+      ],
+      [
+        "A|t|keras_layers_experimental_preprocessing_RandomHeight|10",
+        [
+          "interpolation",
+          "seed"
+        ]
+      ],
+      [
+        "A|t|keras_layers_experimental_preprocessing_RandomZoom|10",
+        [
+          "fill_mode",
+          "fill_value",
+          "interpolation",
+          "seed"
+        ]
+      ],
+      [
+        "A|t|keras_layers_experimental_preprocessing_Rescaling|1",
+        [
+          "offset"
+        ]
+      ],
+      [
+        "A|t|keras_layers_experimental_preprocessing_Resizing|10",
+        [
+          "crop_to_aspect_ratio",
+          "interpolation"
+        ]
+      ],
+      [
+        "A|t|keras_losses_mean_squared_error|1",
+        [
+          "reduction"
+        ]
+      ],
+      [
+        "A|t|keras_metrics_CosineSimilarity|10",
+        [
+          "dtype",
+          "name"
+        ]
+      ],
+      [
+        "A|t|keras_metrics_KLDivergence|10",
+        [
+          "dtype",
+          "name"
+        ]
+      ],
+      [
+        "A|t|metrics_LogCoshError|10",
+        [
+          "dtype",
+          "name"
+        ]
+      ],
+      [
+        "A|t|metrics_MeanAbsolutePercentageError|10",
+        [
+          "dtype",
+          "name"
+        ]
+      ]
+    ],
+    "tf_A_rm_add": []
+  }
+}

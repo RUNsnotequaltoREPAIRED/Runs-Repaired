@@ -1,0 +1,720 @@
+{
+ "summary": {
+  "baseline_B_runs": 38,
+  "n_corpus": 333,
+  "new_tried": 57,
+  "new_runs": 57,
+  "new_strict": 4,
+  "new_contract": 57,
+  "B_plus_runs": 95,
+  "B_plus_runs_pct": 28.5,
+  "B_plus_contract": 95,
+  "per_rule": {
+   "R-TM-POP": {
+    "tried": 23,
+    "runs": 23,
+    "contract": 23
+   },
+   "R-DEL-DYNAMIC": {
+    "tried": 7,
+    "runs": 7,
+    "contract": 7
+   },
+   "R-API-SHIM": {
+    "tried": 27,
+    "runs": 27,
+    "contract": 27
+   }
+  },
+  "eagle16_taxonomy_note": "EAGLE 16=差分测试等价图构造规则（README+脚本实证）：API 等价对(3/4/5/13/14)、稀疏映射(8)、time-major/双向(10)、dtype 等价(12)、batch(15)、save-load(16)、padding(2)、空洞卷积(6)、batchnorm(7)、优化模式(1)、图像归一化(9)、dataset.map(11)。参数面修复可直接规则化子集=布局/删参/复活注入（本实验三规则）；其余为图级构造，属契约白名单素材（tf 轴 R-MODULE-MIG 同型）。"
+ },
+ "records": [
+  {
+   "id": "cedar|LSTM|12663d12",
+   "rule": "R-TM-POP",
+   "status": "ok",
+   "wall_s": 22.6,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "time_major"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedar|LSTM|3f616dae",
+   "rule": "R-TM-POP",
+   "status": "ok",
+   "wall_s": 5.8,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "time_major"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedar|LSTM|44352c79",
+   "rule": "R-TM-POP",
+   "status": "ok",
+   "wall_s": 5.9,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "time_major"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedar|LSTM|4a261eb7",
+   "rule": "R-TM-POP",
+   "status": "ok",
+   "wall_s": 5.8,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "time_major"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedar|LSTM|52a78aa4",
+   "rule": "R-TM-POP",
+   "status": "ok",
+   "wall_s": 5.8,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "time_major"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedar|LSTM|602cf16d",
+   "rule": "R-TM-POP",
+   "status": "ok",
+   "wall_s": 5.8,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "time_major"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedar|LSTM|7a8b44a3",
+   "rule": "R-TM-POP",
+   "status": "ok",
+   "wall_s": 5.6,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "time_major"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedar|LSTM|8955b12f",
+   "rule": "R-TM-POP",
+   "status": "ok",
+   "wall_s": 5.6,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "time_major"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedar|LSTM|9f0cc190",
+   "rule": "R-TM-POP",
+   "status": "ok",
+   "wall_s": 5.6,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "time_major"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedar|LSTM|d35ca0d2",
+   "rule": "R-TM-POP",
+   "status": "ok",
+   "wall_s": 5.6,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "time_major"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedar|LSTM|e2597be1",
+   "rule": "R-TM-POP",
+   "status": "ok",
+   "wall_s": 5.7,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "time_major"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedar|LSTM|ec3c6f72",
+   "rule": "R-TM-POP",
+   "status": "ok",
+   "wall_s": 5.6,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "time_major"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedar|gru|0af039f0",
+   "rule": "R-TM-POP",
+   "status": "ok",
+   "wall_s": 5.7,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "time_major"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedar|gru|0b2e9a70",
+   "rule": "R-TM-POP",
+   "status": "ok",
+   "wall_s": 5.7,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "time_major"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedar|gru|1452736a",
+   "rule": "R-TM-POP",
+   "status": "ok",
+   "wall_s": 5.7,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "time_major"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedar|gru|1c5d9817",
+   "rule": "R-TM-POP",
+   "status": "ok",
+   "wall_s": 5.7,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "time_major"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedar|gru|5c6eb041",
+   "rule": "R-TM-POP",
+   "status": "ok",
+   "wall_s": 5.7,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "time_major"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedar|gru|7d6bb326",
+   "rule": "R-TM-POP",
+   "status": "ok",
+   "wall_s": 5.6,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "time_major"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedar|gru|88795c93",
+   "rule": "R-TM-POP",
+   "status": "ok",
+   "wall_s": 5.6,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "time_major"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedar|gru|88c9a88f",
+   "rule": "R-TM-POP",
+   "status": "ok",
+   "wall_s": 5.7,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "time_major"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedar|gru|99a5ea2b",
+   "rule": "R-TM-POP",
+   "status": "ok",
+   "wall_s": 5.8,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "time_major"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedar|gru|9b4be1ac",
+   "rule": "R-TM-POP",
+   "status": "ok",
+   "wall_s": 5.8,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "time_major"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedar|gru|ae3a99cb",
+   "rule": "R-TM-POP",
+   "status": "ok",
+   "wall_s": 5.7,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "time_major"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|15f8bfab",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 6.0,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|1ce290dd",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 5.8,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|24d72ba4",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 5.8,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|2e2dad06",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 6.7,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|3366f136",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 8.1,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|39b968cf",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 6.9,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|3b4ca7e0",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 6.0,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|4c94db62",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 6.2,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|51b2d752",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 6.2,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|540cf420",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 6.1,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|6988f953",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 6.2,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|6ac9c969",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 6.3,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|799c3f2b",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 5.9,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|85305cbf",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 6.0,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|8f917bad",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 6.1,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|9d7d2cac",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 5.8,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|ab7d6297",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 5.8,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|af699835",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 5.9,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|b275bb90",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 6.0,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|b3d132d9",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 5.9,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|c1b86196",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 6.0,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|c47338e1",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 6.0,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|c93af0c4",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 5.9,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|c94af282",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 6.0,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|d44d902c",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 6.0,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|df31dc29",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 5.8,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|manual_variable_initialization|ff74380c",
+   "rule": "R-API-SHIM",
+   "status": "ok",
+   "wall_s": 6.0,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|Layer|36b9d550",
+   "rule": "R-DEL-DYNAMIC",
+   "status": "ok",
+   "wall_s": 6.0,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "dynamic"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|Layer|b2658166",
+   "rule": "R-DEL-DYNAMIC",
+   "status": "ok",
+   "wall_s": 6.0,
+   "verdictA": "preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "dynamic"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|Layer|bdc89c86",
+   "rule": "R-DEL-DYNAMIC",
+   "status": "ok",
+   "wall_s": 6.0,
+   "verdictA": "preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "dynamic"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|Layer|c6ce4545",
+   "rule": "R-DEL-DYNAMIC",
+   "status": "ok",
+   "wall_s": 5.9,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "dynamic"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|Layer|d4057c76",
+   "rule": "R-DEL-DYNAMIC",
+   "status": "ok",
+   "wall_s": 5.9,
+   "verdictA": "preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "dynamic"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|Layer|ee360a92",
+   "rule": "R-DEL-DYNAMIC",
+   "status": "ok",
+   "wall_s": 6.0,
+   "verdictA": "preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "dynamic"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|Layer|ee72301b",
+   "rule": "R-DEL-DYNAMIC",
+   "status": "ok",
+   "wall_s": 6.3,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "dynamic"
+   ],
+   "added": {},
+   "api_ok": true
+  }
+ ]
+}

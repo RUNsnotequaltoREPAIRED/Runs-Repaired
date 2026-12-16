@@ -1,0 +1,2720 @@
+{
+ "A": {
+  "n": 63,
+  "runs": 63,
+  "empty": 1,
+  "guarded": 0,
+  "net_runs": 62,
+  "net_strict": 21,
+  "net_contract": 61,
+  "by_cluster": {
+   "mig:cholesky": 6,
+   "mig:eig": 5,
+   "mig:lstsq": 7,
+   "mig:matrix_rank": 5,
+   "misc:poisson": 1,
+   "mig:qr": 5,
+   "mig:symeig": 4,
+   "mask": 12,
+   "mig:pinv": 1,
+   "ctor:iter": 7,
+   "rarg:verbose": 2,
+   "ctor:sampler": 5,
+   "misc:symeig": 1,
+   "rdefault:stft": 1
+  },
+  "rows": {
+   "A|t|cholesky|1": {
+    "cluster": "mig:cholesky",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|cholesky|10": {
+    "cluster": "mig:cholesky",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|cholesky|11": {
+    "cluster": "mig:cholesky",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|cholesky|2": {
+    "cluster": "mig:cholesky",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|cholesky|3": {
+    "cluster": "mig:cholesky",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|eig|10": {
+    "cluster": "mig:eig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|eig|11": {
+    "cluster": "mig:eig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|eig|12": {
+    "cluster": "mig:eig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|eig|13": {
+    "cluster": "mig:eig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|lstsq|1": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|lstsq|10": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|lstsq|11": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|lstsq|12": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|lstsq|13": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|matrix_rank|1": {
+    "cluster": "mig:matrix_rank",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|matrix_rank|10": {
+    "cluster": "mig:matrix_rank",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|matrix_rank|11": {
+    "cluster": "mig:matrix_rank",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|matrix_rank|12": {
+    "cluster": "mig:matrix_rank",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|matrix_rank|13": {
+    "cluster": "mig:matrix_rank",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|poisson|3": {
+    "cluster": "misc:poisson",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|qr|1": {
+    "cluster": "mig:qr",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|qr|10": {
+    "cluster": "mig:qr",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|qr|11": {
+    "cluster": "mig:qr",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|qr|12": {
+    "cluster": "mig:qr",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|qr|13": {
+    "cluster": "mig:qr",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|symeig|10": {
+    "cluster": "mig:symeig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|symeig|11": {
+    "cluster": "mig:symeig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|symeig|12": {
+    "cluster": "mig:symeig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|symeig|13": {
+    "cluster": "mig:symeig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|Tensor_cholesky|12": {
+    "cluster": "mig:cholesky",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|Tensor_lstsq|2": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|Tensor_lstsq|3": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|Tensor_masked_fill|10": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|Tensor_masked_fill|12": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|Tensor_masked_fill|13": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|Tensor_masked_fill_|1": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|Tensor_masked_fill_|10": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|Tensor_masked_fill_|11": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|Tensor_masked_scatter_|10": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|Tensor_masked_scatter_|13": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|Tensor_masked_select|11": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|Tensor_masked_select|12": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|Tensor_masked_select|2": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|linalg_pinv|1": {
+    "cluster": "mig:pinv",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|nn_TransformerDecoder|5": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|utils_clip_grad_value_|1": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|utils_clip_grad_value_|10": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|utils_clip_grad_value_|11": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|utils_clip_grad_value_|12": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|utils_clip_grad_value_|13": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|optim_SparseAdam|10": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|optim_SparseAdam|2": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|lr_scheduler_ReduceLROnPlateau|3": {
+    "cluster": "rarg:verbose",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|lr_scheduler_ReduceLROnPlateau|4": {
+    "cluster": "rarg:verbose",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|data_Sampler|1": {
+    "cluster": "ctor:sampler",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|data_Sampler|10": {
+    "cluster": "ctor:sampler",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|data_Sampler|11": {
+    "cluster": "ctor:sampler",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|data_Sampler|12": {
+    "cluster": "ctor:sampler",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|data_Sampler|2": {
+    "cluster": "ctor:sampler",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|profiler_profile|1": {
+    "cluster": "misc:profile",
+    "runs": true,
+    "empty": true,
+    "guarded": false,
+    "net_runs": false,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "A|t|Tensor_eig|1": {
+    "cluster": "mig:eig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|Tensor_symeig|1": {
+    "cluster": "misc:symeig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "A|t|Tensor_stft|1": {
+    "cluster": "rdefault:stft",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   }
+  }
+ },
+ "B": {
+  "n": 66,
+  "runs": 64,
+  "empty": 0,
+  "guarded": 0,
+  "net_runs": 64,
+  "net_strict": 21,
+  "net_contract": 64,
+  "by_cluster": {
+   "mig:cholesky": 6,
+   "mig:eig": 6,
+   "mig:lstsq": 7,
+   "mig:matrix_rank": 5,
+   "mig:qr": 5,
+   "mig:symeig": 5,
+   "mask": 12,
+   "rdefault:stft": 2,
+   "misc:symeig": 1,
+   "ctor:iter": 7,
+   "ctor:sampler": 5,
+   "mig:pinv": 1,
+   "rarg:verbose": 2
+  },
+  "rows": {
+   "B|t|cholesky|1": {
+    "cluster": "mig:cholesky",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|cholesky|10": {
+    "cluster": "mig:cholesky",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|cholesky|11": {
+    "cluster": "mig:cholesky",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|cholesky|2": {
+    "cluster": "mig:cholesky",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|cholesky|3": {
+    "cluster": "mig:cholesky",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|eig|10": {
+    "cluster": "mig:eig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|eig|11": {
+    "cluster": "mig:eig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|eig|12": {
+    "cluster": "mig:eig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|eig|13": {
+    "cluster": "mig:eig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|lstsq|1": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|lstsq|10": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|lstsq|11": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|lstsq|12": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|lstsq|13": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|matrix_rank|1": {
+    "cluster": "mig:matrix_rank",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|matrix_rank|10": {
+    "cluster": "mig:matrix_rank",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|matrix_rank|11": {
+    "cluster": "mig:matrix_rank",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|matrix_rank|12": {
+    "cluster": "mig:matrix_rank",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|matrix_rank|13": {
+    "cluster": "mig:matrix_rank",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|poisson|3": {
+    "cluster": "misc:poisson",
+    "runs": false,
+    "empty": false,
+    "guarded": false,
+    "net_runs": false,
+    "strict": false,
+    "contract": false,
+    "status": "not_auto"
+   },
+   "B|t|qr|1": {
+    "cluster": "mig:qr",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|qr|10": {
+    "cluster": "mig:qr",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|qr|11": {
+    "cluster": "mig:qr",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|qr|12": {
+    "cluster": "mig:qr",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|qr|13": {
+    "cluster": "mig:qr",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|symeig|10": {
+    "cluster": "mig:symeig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|symeig|11": {
+    "cluster": "mig:symeig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|symeig|12": {
+    "cluster": "mig:symeig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|symeig|13": {
+    "cluster": "mig:symeig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|Tensor_cholesky|12": {
+    "cluster": "mig:cholesky",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|Tensor_eig|1": {
+    "cluster": "mig:eig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|Tensor_lstsq|2": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|Tensor_lstsq|3": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|Tensor_masked_fill|10": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|Tensor_masked_fill|12": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|Tensor_masked_fill|13": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|Tensor_masked_fill_|1": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|Tensor_masked_fill_|10": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|Tensor_masked_fill_|11": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|Tensor_masked_scatter_|10": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|Tensor_masked_scatter_|13": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|Tensor_masked_select|11": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|Tensor_masked_select|12": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|Tensor_masked_select|2": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|Tensor_stft|1": {
+    "cluster": "rdefault:stft",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|Tensor_symeig|1": {
+    "cluster": "misc:symeig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|utils_clip_grad_value_|1": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|utils_clip_grad_value_|10": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|utils_clip_grad_value_|11": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|utils_clip_grad_value_|12": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|utils_clip_grad_value_|13": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|optim_SparseAdam|10": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|optim_SparseAdam|2": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|profiler_profile|1": {
+    "cluster": "misc:profile",
+    "runs": false,
+    "empty": false,
+    "guarded": false,
+    "net_runs": false,
+    "strict": false,
+    "contract": false,
+    "status": "not_auto"
+   },
+   "B|t|data_Sampler|1": {
+    "cluster": "ctor:sampler",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|data_Sampler|10": {
+    "cluster": "ctor:sampler",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|data_Sampler|11": {
+    "cluster": "ctor:sampler",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|data_Sampler|12": {
+    "cluster": "ctor:sampler",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|data_Sampler|2": {
+    "cluster": "ctor:sampler",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|linalg_pinv|1": {
+    "cluster": "mig:pinv",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|lr_scheduler_ReduceLROnPlateau|3": {
+    "cluster": "rarg:verbose",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|lr_scheduler_ReduceLROnPlateau|4": {
+    "cluster": "rarg:verbose",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|nn_TransformerDecoder|5": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|eig|1": {
+    "cluster": "mig:eig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|stft|1": {
+    "cluster": "rdefault:stft",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "B|t|symeig|1": {
+    "cluster": "mig:symeig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   }
+  }
+ },
+ "C": {
+  "n": 66,
+  "runs": 65,
+  "empty": 0,
+  "guarded": 0,
+  "net_runs": 65,
+  "net_strict": 22,
+  "net_contract": 65,
+  "by_cluster": {
+   "mig:cholesky": 6,
+   "mig:eig": 6,
+   "mig:lstsq": 7,
+   "mig:matrix_rank": 5,
+   "misc:poisson": 1,
+   "mig:qr": 5,
+   "mig:symeig": 5,
+   "mask": 12,
+   "mig:pinv": 1,
+   "ctor:iter": 7,
+   "rarg:verbose": 2,
+   "ctor:sampler": 5,
+   "misc:symeig": 1,
+   "rdefault:stft": 2
+  },
+  "rows": {
+   "C|t|cholesky|1": {
+    "cluster": "mig:cholesky",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|cholesky|10": {
+    "cluster": "mig:cholesky",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|cholesky|11": {
+    "cluster": "mig:cholesky",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|cholesky|2": {
+    "cluster": "mig:cholesky",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|cholesky|3": {
+    "cluster": "mig:cholesky",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|eig|10": {
+    "cluster": "mig:eig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|eig|11": {
+    "cluster": "mig:eig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|eig|12": {
+    "cluster": "mig:eig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|eig|13": {
+    "cluster": "mig:eig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|lstsq|1": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|lstsq|10": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|lstsq|11": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|lstsq|12": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|lstsq|13": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|matrix_rank|1": {
+    "cluster": "mig:matrix_rank",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|matrix_rank|10": {
+    "cluster": "mig:matrix_rank",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|matrix_rank|11": {
+    "cluster": "mig:matrix_rank",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|matrix_rank|12": {
+    "cluster": "mig:matrix_rank",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|matrix_rank|13": {
+    "cluster": "mig:matrix_rank",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|poisson|3": {
+    "cluster": "misc:poisson",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|qr|1": {
+    "cluster": "mig:qr",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|qr|10": {
+    "cluster": "mig:qr",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|qr|11": {
+    "cluster": "mig:qr",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|qr|12": {
+    "cluster": "mig:qr",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|qr|13": {
+    "cluster": "mig:qr",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|symeig|10": {
+    "cluster": "mig:symeig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|symeig|11": {
+    "cluster": "mig:symeig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|symeig|12": {
+    "cluster": "mig:symeig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|symeig|13": {
+    "cluster": "mig:symeig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|Tensor_cholesky|12": {
+    "cluster": "mig:cholesky",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|Tensor_lstsq|2": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|Tensor_lstsq|3": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|Tensor_masked_fill|10": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|Tensor_masked_fill|12": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|Tensor_masked_fill|13": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|Tensor_masked_fill_|1": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|Tensor_masked_fill_|10": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|Tensor_masked_fill_|11": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|Tensor_masked_scatter_|10": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|Tensor_masked_scatter_|13": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|Tensor_masked_select|11": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|Tensor_masked_select|12": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|Tensor_masked_select|2": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|linalg_pinv|1": {
+    "cluster": "mig:pinv",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|nn_TransformerDecoder|5": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|utils_clip_grad_value_|1": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|utils_clip_grad_value_|10": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|utils_clip_grad_value_|11": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|utils_clip_grad_value_|12": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|utils_clip_grad_value_|13": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|optim_SparseAdam|10": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|optim_SparseAdam|2": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|lr_scheduler_ReduceLROnPlateau|3": {
+    "cluster": "rarg:verbose",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|lr_scheduler_ReduceLROnPlateau|4": {
+    "cluster": "rarg:verbose",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|profiler_profile|1": {
+    "cluster": "misc:profile",
+    "runs": false,
+    "empty": false,
+    "guarded": false,
+    "net_runs": false,
+    "strict": false,
+    "contract": false,
+    "status": "refused_after_attempts"
+   },
+   "C|t|data_Sampler|1": {
+    "cluster": "ctor:sampler",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|data_Sampler|10": {
+    "cluster": "ctor:sampler",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|data_Sampler|11": {
+    "cluster": "ctor:sampler",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|data_Sampler|12": {
+    "cluster": "ctor:sampler",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|data_Sampler|2": {
+    "cluster": "ctor:sampler",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|Tensor_eig|1": {
+    "cluster": "mig:eig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|Tensor_symeig|1": {
+    "cluster": "misc:symeig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|Tensor_stft|1": {
+    "cluster": "rdefault:stft",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|eig|1": {
+    "cluster": "mig:eig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|stft|1": {
+    "cluster": "rdefault:stft",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": true,
+    "contract": true,
+    "status": "ok"
+   },
+   "C|t|symeig|1": {
+    "cluster": "mig:symeig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": true,
+    "status": "ok"
+   }
+  }
+ },
+ "D": {
+  "n": 66,
+  "runs": 66,
+  "empty": 0,
+  "guarded": 0,
+  "net_runs": 66,
+  "net_strict": 0,
+  "net_contract": 0,
+  "by_cluster": {
+   "mig:cholesky": 6,
+   "mig:eig": 6,
+   "mig:lstsq": 7,
+   "mig:matrix_rank": 5,
+   "misc:poisson": 1,
+   "mig:qr": 5,
+   "mig:symeig": 5,
+   "mig:pinv": 1,
+   "mask": 12,
+   "rdefault:stft": 2,
+   "misc:symeig": 1,
+   "ctor:iter": 7,
+   "rarg:verbose": 2,
+   "misc:profile": 1,
+   "ctor:sampler": 5
+  },
+  "rows": {
+   "D|t|cholesky|1": {
+    "cluster": "mig:cholesky",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|cholesky|10": {
+    "cluster": "mig:cholesky",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|cholesky|11": {
+    "cluster": "mig:cholesky",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|cholesky|2": {
+    "cluster": "mig:cholesky",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|cholesky|3": {
+    "cluster": "mig:cholesky",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|eig|10": {
+    "cluster": "mig:eig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|eig|11": {
+    "cluster": "mig:eig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|eig|12": {
+    "cluster": "mig:eig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|eig|13": {
+    "cluster": "mig:eig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|lstsq|1": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|lstsq|10": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|lstsq|11": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|lstsq|12": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|lstsq|13": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|matrix_rank|1": {
+    "cluster": "mig:matrix_rank",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|matrix_rank|10": {
+    "cluster": "mig:matrix_rank",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|matrix_rank|11": {
+    "cluster": "mig:matrix_rank",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|matrix_rank|12": {
+    "cluster": "mig:matrix_rank",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|matrix_rank|13": {
+    "cluster": "mig:matrix_rank",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|poisson|3": {
+    "cluster": "misc:poisson",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|qr|1": {
+    "cluster": "mig:qr",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|qr|10": {
+    "cluster": "mig:qr",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|qr|11": {
+    "cluster": "mig:qr",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|qr|12": {
+    "cluster": "mig:qr",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|qr|13": {
+    "cluster": "mig:qr",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|symeig|10": {
+    "cluster": "mig:symeig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|symeig|11": {
+    "cluster": "mig:symeig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|symeig|12": {
+    "cluster": "mig:symeig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|symeig|13": {
+    "cluster": "mig:symeig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|Tensor_cholesky|12": {
+    "cluster": "mig:cholesky",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|Tensor_eig|1": {
+    "cluster": "mig:eig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|linalg_pinv|1": {
+    "cluster": "mig:pinv",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|Tensor_lstsq|2": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|Tensor_lstsq|3": {
+    "cluster": "mig:lstsq",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|Tensor_masked_fill|10": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|Tensor_masked_fill_|1": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|Tensor_masked_fill_|10": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|Tensor_masked_fill_|11": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|Tensor_masked_scatter_|10": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|Tensor_masked_scatter_|13": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|Tensor_masked_select|11": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|Tensor_masked_select|12": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|Tensor_masked_select|2": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|Tensor_stft|1": {
+    "cluster": "rdefault:stft",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|Tensor_symeig|1": {
+    "cluster": "misc:symeig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|nn_TransformerDecoder|5": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|utils_clip_grad_value_|1": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|utils_clip_grad_value_|10": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|utils_clip_grad_value_|11": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|utils_clip_grad_value_|12": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|utils_clip_grad_value_|13": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|optim_SparseAdam|10": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|optim_SparseAdam|2": {
+    "cluster": "ctor:iter",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|lr_scheduler_ReduceLROnPlateau|3": {
+    "cluster": "rarg:verbose",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|lr_scheduler_ReduceLROnPlateau|4": {
+    "cluster": "rarg:verbose",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|profiler_profile|1": {
+    "cluster": "misc:profile",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|data_Sampler|1": {
+    "cluster": "ctor:sampler",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|data_Sampler|10": {
+    "cluster": "ctor:sampler",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|data_Sampler|11": {
+    "cluster": "ctor:sampler",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|data_Sampler|12": {
+    "cluster": "ctor:sampler",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|data_Sampler|2": {
+    "cluster": "ctor:sampler",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|Tensor_masked_fill|12": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|Tensor_masked_fill|13": {
+    "cluster": "mask",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|eig|1": {
+    "cluster": "mig:eig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|stft|1": {
+    "cluster": "rdefault:stft",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   },
+   "D|t|symeig|1": {
+    "cluster": "mig:symeig",
+    "runs": true,
+    "empty": false,
+    "guarded": false,
+    "net_runs": true,
+    "strict": false,
+    "contract": false,
+    "status": "ok"
+   }
+  }
+ }
+}

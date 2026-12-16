@@ -1,0 +1,46 @@
+{
+ "88c9a88f": {
+  "llm_s": 22.0,
+  "usage": {
+   "input_tokens": 323,
+   "output_tokens": 1480,
+   "cache_read_input_tokens": 0,
+   "server_tool_use": {
+    "web_search_requests": 0
+   },
+   "service_tier": "standard"
+  },
+  "model": "glm-5.3",
+  "replay": "ok",
+  "cand_bytes": 285,
+  "api_preserved": true,
+  "kwargs_removed": [
+   "time_major"
+  ],
+  "kwargs_added": [],
+  "kwargs_trackable": true,
+  "raw_len": 299
+ },
+ "ee630edc": {
+  "llm_s": 31.5,
+  "usage": {
+   "input_tokens": 323,
+   "output_tokens": 2339,
+   "cache_read_input_tokens": 0,
+   "server_tool_use": {
+    "web_search_requests": 0
+   },
+   "service_tier": "standard"
+  },
+  "model": "glm-5.3",
+  "replay": "ok",
+  "cand_bytes": 285,
+  "api_preserved": true,
+  "kwargs_removed": [
+   "time_major"
+  ],
+  "kwargs_added": [],
+  "kwargs_trackable": true,
+  "raw_len": 299
+ }
+}

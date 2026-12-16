@@ -1,0 +1,325 @@
+{
+ "tf.image.non_max_suppression_overlaps": {
+  "params": [
+   "overlaps",
+   "scores",
+   "max_output_size",
+   "overlap_threshold",
+   "score_threshold",
+   "name"
+  ],
+  "var_kw": false
+ },
+ "tf.keras.backend.manual_variable_initialization": null,
+ "tf.keras.layers.ActivityRegularization": {
+  "params": [
+   "self",
+   "l1",
+   "l2",
+   "kwargs"
+  ],
+  "var_kw": true
+ },
+ "tf.keras.layers.AdditiveAttention": {
+  "params": [
+   "self",
+   "use_scale",
+   "dropout",
+   "kwargs"
+  ],
+  "var_kw": true
+ },
+ "tf.keras.layers.AlphaDropout": {
+  "params": [
+   "self",
+   "rate",
+   "noise_shape",
+   "seed",
+   "kwargs"
+  ],
+  "var_kw": true
+ },
+ "tf.keras.layers.Attention": {
+  "params": [
+   "self",
+   "use_scale",
+   "score_mode",
+   "dropout",
+   "seed",
+   "kwargs"
+  ],
+  "var_kw": true
+ },
+ "tf.keras.layers.AveragePooling1D": {
+  "params": [
+   "self",
+   "pool_size",
+   "strides",
+   "padding",
+   "data_format",
+   "name",
+   "kwargs"
+  ],
+  "var_kw": true
+ },
+ "tf.keras.layers.AveragePooling2D": {
+  "params": [
+   "self",
+   "pool_size",
+   "strides",
+   "padding",
+   "data_format",
+   "name",
+   "kwargs"
+  ],
+  "var_kw": true
+ },
+ "tf.keras.layers.AveragePooling3D": {
+  "params": [
+   "self",
+   "pool_size",
+   "strides",
+   "padding",
+   "data_format",
+   "name",
+   "kwargs"
+  ],
+  "var_kw": true
+ },
+ "tf.keras.layers.Cropping1D": {
+  "params": [
+   "self",
+   "cropping",
+   "kwargs"
+  ],
+  "var_kw": true
+ },
+ "tf.keras.layers.Dropout": {
+  "params": [
+   "self",
+   "rate",
+   "noise_shape",
+   "seed",
+   "kwargs"
+  ],
+  "var_kw": true
+ },
+ "tf.keras.layers.InputLayer": {
+  "params": [
+   "self",
+   "shape",
+   "batch_size",
+   "dtype",
+   "sparse",
+   "ragged",
+   "batch_shape",
+   "input_tensor",
+   "optional",
+   "name",
+   "kwargs"
+  ],
+  "var_kw": true
+ },
+ "tf.keras.layers.InputSpec": {
+  "params": [
+   "self",
+   "dtype",
+   "shape",
+   "ndim",
+   "max_ndim",
+   "min_ndim",
+   "axes",
+   "allow_last_axis_squeeze",
+   "name",
+   "optional"
+  ],
+  "var_kw": false
+ },
+ "tf.keras.layers.LSTM": {
+  "params": [
+   "self",
+   "units",
+   "activation",
+   "recurrent_activation",
+   "use_bias",
+   "kernel_initializer",
+   "recurrent_initializer",
+   "bias_initializer",
+   "unit_forget_bias",
+   "kernel_regularizer",
+   "recurrent_regularizer",
+   "bias_regularizer",
+   "activity_regularizer",
+   "kernel_constraint",
+   "recurrent_constraint",
+   "bias_constraint",
+   "dropout",
+   "recurrent_dropout",
+   "seed",
+   "return_sequences",
+   "return_state",
+   "go_backwards",
+   "stateful",
+   "unroll",
+   "use_cudnn",
+   "kwargs"
+  ],
+  "var_kw": true
+ },
+ "tf.keras.layers.Layer": {
+  "params": [
+   "self",
+   "activity_regularizer",
+   "trainable",
+   "dtype",
+   "autocast",
+   "name",
+   "kwargs"
+  ],
+  "var_kw": true
+ },
+ "tf.keras.layers.LeakyReLU": {
+  "params": [
+   "self",
+   "negative_slope",
+   "kwargs"
+  ],
+  "var_kw": true
+ },
+ "tf.keras.layers.MaxPool1D": {
+  "params": [
+   "self",
+   "pool_size",
+   "strides",
+   "padding",
+   "data_format",
+   "name",
+   "kwargs"
+  ],
+  "var_kw": true
+ },
+ "tf.keras.layers.ReLU": {
+  "params": [
+   "self",
+   "max_value",
+   "negative_slope",
+   "threshold",
+   "kwargs"
+  ],
+  "var_kw": true
+ },
+ "tf.keras.layers.SeparableConv2D": {
+  "params": [
+   "self",
+   "filters",
+   "kernel_size",
+   "strides",
+   "padding",
+   "data_format",
+   "dilation_rate",
+   "depth_multiplier",
+   "activation",
+   "use_bias",
+   "depthwise_initializer",
+   "pointwise_initializer",
+   "bias_initializer",
+   "depthwise_regularizer",
+   "pointwise_regularizer",
+   "bias_regularizer",
+   "activity_regularizer",
+   "depthwise_constraint",
+   "pointwise_constraint",
+   "bias_constraint",
+   "kwargs"
+  ],
+  "var_kw": true
+ },
+ "tf.keras.layers.SpatialDropout1D": {
+  "params": [
+   "self",
+   "rate",
+   "seed",
+   "name",
+   "dtype"
+  ],
+  "var_kw": false
+ },
+ "tf.keras.layers.SpatialDropout2D": {
+  "params": [
+   "self",
+   "rate",
+   "data_format",
+   "seed",
+   "name",
+   "dtype"
+  ],
+  "var_kw": false
+ },
+ "tf.keras.layers.SpatialDropout3D": {
+  "params": [
+   "self",
+   "rate",
+   "data_format",
+   "seed",
+   "name",
+   "dtype"
+  ],
+  "var_kw": false
+ },
+ "tf.keras.layers.ThresholdedReLU": {
+  "params": [
+   "self",
+   "theta",
+   "kwargs"
+  ],
+  "var_kw": true
+ },
+ "tf.keras.layers.UpSampling2D": {
+  "params": [
+   "self",
+   "size",
+   "data_format",
+   "interpolation",
+   "kwargs"
+  ],
+  "var_kw": true
+ },
+ "tf.keras.layers.UpSampling3D": {
+  "params": [
+   "self",
+   "size",
+   "data_format",
+   "kwargs"
+  ],
+  "var_kw": true
+ },
+ "tf.keras.layers.ZeroPadding1D": {
+  "params": [
+   "self",
+   "padding",
+   "data_format",
+   "kwargs"
+  ],
+  "var_kw": true
+ },
+ "tf.keras.layers.experimental.preprocessing.Normalization": null,
+ "tf.keras.layers.experimental.preprocessing.PreprocessingLayer": null,
+ "tf.keras.layers.experimental.preprocessing.TextVectorization": null,
+ "tf.keras.layers.gru": null,
+ "tf.nn.RNNCellDeviceWrapper": {
+  "params": [
+   "self",
+   "args",
+   "kwargs"
+  ],
+  "var_kw": true
+ },
+ "tf.nn.RNNCellResidualWrapper": {
+  "params": [
+   "self",
+   "args",
+   "kwargs"
+  ],
+  "var_kw": true
+ }
+}

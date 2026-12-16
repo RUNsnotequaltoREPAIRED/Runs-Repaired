@@ -1,0 +1,11 @@
+[ERROR] Fail when generating model with tensorflow
+Traceback (most recent call last):
+  File ".\tools\Muffin\src\cases_generation\generate_one.py", line 88, in <module>
+    model = __generate_model(flags.json_path, (flags.weight_minv, flags.weight_maxv))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".\tools\Muffin\src\cases_generation\generate_one.py", line 60, in __generate_model
+    if K.int_shape(layer_dict[layer_id]) != tuple(ouput_shape):
+       ^^^^^^^^^^^
+AttributeError: module 'keras.api.backend' has no attribute 'int_shape'
+
+

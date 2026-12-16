@@ -1,0 +1,60 @@
+[ERROR] Fail when generating model with tensorflow
+Traceback (most recent call last):
+  File ".\tools\Muffin\src\cases_generation\generate_one.py", line 88, in <module>
+    model = __generate_model(flags.json_path, (flags.weight_minv, flags.weight_maxv))
+  File ".\tools\Muffin\src\cases_generation\generate_one.py", line 53, in __generate_model
+    layer_dict[layer_id] = layer(inbound_layers[0] if len(inbound_layers) == 1 else inbound_layers)  # 对layers进行连接
+  File "<TOOLS>/py36\lib\site-packages\keras\engine\base_layer.py", line 457, in __call__
+    output = self.call(inputs, **kwargs)
+  File "<TOOLS>/py36\lib\site-packages\keras\layers\normalization.py", line 185, in call
+    epsilon=self.epsilon)
+  File "<TOOLS>/py36\lib\site-packages\keras\backend\tensorflow_backend.py", line 1864, in normalize_batch_in_training
+    epsilon=epsilon)
+  File "<TOOLS>/py36\lib\site-packages\keras\backend\tensorflow_backend.py", line 1832, in _fused_normalize_batch_in_training
+    shape=[x.get_shape()[normalization_axis]])
+  File "<TOOLS>/py36\lib\site-packages\tensorflow\python\framework\constant_op.py", line 180, in constant_v1
+    allow_broadcast=False)
+  File "<TOOLS>/py36\lib\site-packages\tensorflow\python\framework\constant_op.py", line 284, in _constant_impl
+    allow_broadcast=allow_broadcast))
+  File "<TOOLS>/py36\lib\site-packages\tensorflow\python\framework\tensor_util.py", line 463, in make_tensor_proto
+    if shape is not None and np.prod(shape, dtype=np.int64) == 0:
+  File "<TOOLS>/py36\lib\site-packages\numpy\core\fromnumeric.py", line 2772, in prod
+    initial=initial)
+  File "<TOOLS>/py36\lib\site-packages\numpy\core\fromnumeric.py", line 86, in _wrapreduction
+    return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+TypeError: __int__ returned non-int (type NoneType)
+
+
+[ERROR] Fail when generating model with cntk
+Traceback (most recent call last):
+  File ".\tools\Muffin\src\cases_generation\generate_one.py", line 85, in <module>
+    switch_backend(flags.backend)  # 切换后端
+  File ".\tools\Muffin\utils\utils.py", line 52, in switch_backend
+    try_set_default_device(gpu(0))
+  File "<TOOLS>/py36-venv-cntk\lib\site-packages\cntk\internal\swig_helper.py", line 69, in wrapper
+    result = f(*args, **kwds)
+  File "<TOOLS>/py36-venv-cntk\lib\site-packages\cntk\device.py", line 96, in gpu
+    return cntk_py.DeviceDescriptor.gpu_device(device_id)
+ValueError: Specified GPU device id (0) is invalid.
+
+[CALL STACK]
+    > CNTK::Parameter::  SetValue
+    - CNTK::DeviceDescriptor::  GPUDevice
+    - PyInit__cntk_py
+    - PyCFunction_FastCallDict
+    - PyObject_GetAttr
+    - PyEval_EvalFrameDefault
+    - PyObject_Free
+    - PyCompile_OpcodeStackEffect
+    - PyObject_IsSubclass
+    - PyEval_EvalFrameDefault
+    - PyObject_Free
+    - PyObject_GetAttr
+    - PyEval_EvalFrameDefault
+    - PyObject_GetAttr
+    - PyEval_EvalFrameDefault
+    - PyObject_Free
+
+
+
+

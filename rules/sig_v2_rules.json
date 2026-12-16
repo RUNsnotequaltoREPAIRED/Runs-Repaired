@@ -1,0 +1,886 @@
+{
+ "tf.compat.as_str_any": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "encoding"
+  ]
+ },
+ "tf.config.experimental_connect_to_cluster": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "cluster_device_filters"
+  ]
+ },
+ "tf.data.experimental.choose_from_datasets": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "stop_on_empty_dataset"
+  ]
+ },
+ "tf.data.experimental.make_csv_dataset": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "encoding"
+  ]
+ },
+ "tf.data.experimental.parse_example_dataset": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "deterministic"
+  ]
+ },
+ "tf.data.experimental.sample_from_datasets": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "stop_on_empty_dataset"
+  ]
+ },
+ "tf.feature_column.categorical_column_with_vocabulary_file": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "file_format"
+  ]
+ },
+ "tf.feature_column.embedding_column": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "use_safe_embedding_lookup"
+  ]
+ },
+ "tf.feature_column.shared_embeddings": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "use_safe_embedding_lookup"
+  ]
+ },
+ "tf.fill": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "layout"
+  ]
+ },
+ "tf.function": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "jit_compile",
+   "reduce_retracing",
+   "experimental_attributes",
+   "experimental_follow_type_hints"
+  ]
+ },
+ "tf.gather_nd": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "bad_indices_policy"
+  ]
+ },
+ "tf.image.adjust_jpeg_quality": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "dct_method"
+  ]
+ },
+ "tf.image.non_max_suppression_padded": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "sorted_input",
+   "canonicalized_coordinates",
+   "tile_size"
+  ]
+ },
+ "tf.image.ssim": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "return_index_map"
+  ]
+ },
+ "tf.keras.Input": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "batch_shape",
+   "optional"
+  ]
+ },
+ "tf.keras.activations.relu": {
+  "removed_args": [
+   "alpha"
+  ],
+  "default_lost": [],
+  "added": [
+   "negative_slope"
+  ]
+ },
+ "tf.keras.backend.rnn": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "return_all_outputs"
+  ]
+ },
+ "tf.keras.backend.sparse_categorical_crossentropy": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "ignore_class"
+  ]
+ },
+ "tf.keras.layers.AdditiveAttention": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "dropout"
+  ]
+ },
+ "tf.keras.layers.Attention": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "score_mode",
+   "dropout",
+   "seed"
+  ]
+ },
+ "tf.keras.layers.AveragePooling1D": {
+  "removed_args": [],
+  "default_lost": [
+   {
+    "param": "pool_size",
+    "src_default": 2
+   }
+  ],
+  "added": [
+   "name"
+  ]
+ },
+ "tf.keras.layers.AveragePooling2D": {
+  "removed_args": [],
+  "default_lost": [
+   {
+    "param": "pool_size",
+    "src_default": "(2, 2)"
+   }
+  ],
+  "added": [
+   "name"
+  ]
+ },
+ "tf.keras.layers.AveragePooling3D": {
+  "removed_args": [],
+  "default_lost": [
+   {
+    "param": "pool_size",
+    "src_default": "(2, 2, 2)"
+   }
+  ],
+  "added": [
+   "name"
+  ]
+ },
+ "tf.keras.layers.BatchNormalization": {
+  "removed_args": [
+   "renorm",
+   "renorm_clipping",
+   "renorm_momentum",
+   "fused",
+   "trainable",
+   "virtual_batch_size",
+   "adjustment",
+   "name"
+  ],
+  "default_lost": [],
+  "added": [
+   "synchronized"
+  ]
+ },
+ "tf.keras.layers.Conv1D": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "groups"
+  ]
+ },
+ "tf.keras.layers.Conv2D": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "groups"
+  ]
+ },
+ "tf.keras.layers.Conv3D": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "groups"
+  ]
+ },
+ "tf.keras.layers.GlobalAveragePooling1D": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "keepdims"
+  ]
+ },
+ "tf.keras.layers.GlobalAveragePooling2D": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "keepdims"
+  ]
+ },
+ "tf.keras.layers.GlobalAveragePooling3D": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "keepdims"
+  ]
+ },
+ "tf.keras.layers.GlobalMaxPool1D": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "keepdims"
+  ]
+ },
+ "tf.keras.layers.GlobalMaxPool2D": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "keepdims"
+  ]
+ },
+ "tf.keras.layers.GlobalMaxPool3D": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "keepdims"
+  ]
+ },
+ "tf.keras.layers.MaxPool1D": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "name"
+  ]
+ },
+ "tf.keras.layers.MaxPool2D": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "name"
+  ]
+ },
+ "tf.keras.layers.MaxPool3D": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "name"
+  ]
+ },
+ "tf.keras.layers.Conv2DTranspose": {
+  "removed_args": [
+   "output_padding"
+  ],
+  "default_lost": [],
+  "added": []
+ },
+ "tf.keras.layers.Conv3DTranspose": {
+  "removed_args": [
+   "output_padding"
+  ],
+  "default_lost": [],
+  "added": [
+   "dilation_rate"
+  ]
+ },
+ "tf.keras.layers.ConvLSTM2D": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "seed",
+   "return_state"
+  ]
+ },
+ "tf.keras.layers.Dense": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "lora_rank"
+  ]
+ },
+ "tf.keras.layers.DepthwiseConv2D": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "dilation_rate"
+  ]
+ },
+ "tf.keras.layers.dot": {
+  "removed_args": [
+   "normalize"
+  ],
+  "default_lost": [],
+  "added": []
+ },
+ "tf.keras.layers.Embedding": {
+  "removed_args": [
+   "activity_regularizer",
+   "input_length"
+  ],
+  "default_lost": [],
+  "added": [
+   "weights",
+   "lora_rank"
+  ]
+ },
+ "tf.keras.layers.GRU": {
+  "removed_args": [
+   "implementation",
+   "time_major"
+  ],
+  "default_lost": [],
+  "added": [
+   "seed",
+   "use_cudnn"
+  ]
+ },
+ "tf.keras.layers.GRUCell": {
+  "removed_args": [
+   "implementation"
+  ],
+  "default_lost": [],
+  "added": [
+   "seed"
+  ]
+ },
+ "tf.keras.layers.InputLayer": {
+  "removed_args": [
+   "input_shape"
+  ],
+  "default_lost": [],
+  "added": [
+   "shape",
+   "batch_shape",
+   "optional"
+  ]
+ },
+ "tf.keras.layers.InputSpec": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "allow_last_axis_squeeze",
+   "name",
+   "optional"
+  ]
+ },
+ "tf.keras.layers.Layer": {
+  "removed_args": [
+   "trainable",
+   "name",
+   "dtype",
+   "dynamic"
+  ],
+  "default_lost": [],
+  "added": []
+ },
+ "tf.keras.layers.LayerNormalization": {
+  "removed_args": [
+   "trainable",
+   "name"
+  ],
+  "default_lost": [],
+  "added": [
+   "rms_scaling"
+  ]
+ },
+ "tf.keras.layers.LeakyReLU": {
+  "removed_args": [
+   "alpha"
+  ],
+  "default_lost": [],
+  "added": [
+   "negative_slope"
+  ]
+ },
+ "tf.keras.layers.LSTM": {
+  "removed_args": [
+   "implementation",
+   "time_major"
+  ],
+  "default_lost": [],
+  "added": [
+   "seed",
+   "use_cudnn"
+  ]
+ },
+ "tf.keras.layers.LSTMCell": {
+  "removed_args": [
+   "implementation"
+  ],
+  "default_lost": [],
+  "added": [
+   "seed"
+  ]
+ },
+ "tf.keras.layers.RNN": {
+  "removed_args": [
+   "time_major"
+  ],
+  "default_lost": [],
+  "added": [
+   "zero_output_for_mask"
+  ]
+ },
+ "tf.keras.layers.SimpleRNN": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "seed"
+  ]
+ },
+ "tf.keras.layers.SimpleRNNCell": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "seed"
+  ]
+ },
+ "tf.keras.layers.SpatialDropout1D": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "seed",
+   "name",
+   "dtype"
+  ]
+ },
+ "tf.keras.layers.SpatialDropout2D": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "seed",
+   "name",
+   "dtype"
+  ]
+ },
+ "tf.keras.layers.SpatialDropout3D": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "seed",
+   "name",
+   "dtype"
+  ]
+ },
+ "tf.keras.layers.ZeroPadding1D": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "data_format"
+  ]
+ },
+ "tf.keras.losses.categorical_crossentropy": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "axis"
+  ]
+ },
+ "tf.keras.models.clone_model": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "call_function",
+   "recursive"
+  ]
+ },
+ "tf.keras.models.load_model": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "safe_mode"
+  ]
+ },
+ "tf.keras.models.save_model": {
+  "removed_args": [
+   "include_optimizer",
+   "save_format",
+   "signatures",
+   "options"
+  ],
+  "default_lost": [],
+  "added": [
+   "zipped"
+  ]
+ },
+ "tf.keras.preprocessing.image.load_img": {
+  "removed_args": [
+   "grayscale"
+  ],
+  "default_lost": [],
+  "added": [
+   "keep_aspect_ratio"
+  ]
+ },
+ "tf.keras.preprocessing.text.hashing_trick": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "analyzer"
+  ]
+ },
+ "tf.keras.preprocessing.text.one_hot": {
+  "removed_args": [
+   "text"
+  ],
+  "default_lost": [],
+  "added": [
+   "input_text",
+   "analyzer"
+  ]
+ },
+ "tf.keras.preprocessing.text.text_to_word_sequence": {
+  "removed_args": [
+   "text"
+  ],
+  "default_lost": [],
+  "added": [
+   "input_text"
+  ]
+ },
+ "tf.keras.regularizers.l1": {
+  "removed_args": [
+   "l"
+  ],
+  "default_lost": [],
+  "added": [
+   "l1"
+  ]
+ },
+ "tf.keras.regularizers.l2": {
+  "removed_args": [
+   "l"
+  ],
+  "default_lost": [],
+  "added": [
+   "l2"
+  ]
+ },
+ "tf.keras.utils.custom_object_scope": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "custom_objects"
+  ]
+ },
+ "tf.keras.utils.get_file": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "force_download"
+  ]
+ },
+ "tf.keras.utils.get_source_inputs": {
+  "removed_args": [
+   "layer",
+   "node_index"
+  ],
+  "default_lost": [],
+  "added": []
+ },
+ "tf.keras.utils.model_to_dot": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "show_dtype",
+   "show_layer_activations",
+   "show_trainable"
+  ]
+ },
+ "tf.keras.utils.plot_model": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "show_dtype",
+   "show_layer_activations",
+   "show_trainable"
+  ]
+ },
+ "tf.keras.utils.to_categorical": {
+  "removed_args": [
+   "y",
+   "dtype"
+  ],
+  "default_lost": [],
+  "added": [
+   "x"
+  ]
+ },
+ "tf.linalg.diag": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "align"
+  ]
+ },
+ "tf.linalg.diag_part": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "align"
+  ]
+ },
+ "tf.linalg.matmul": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "output_type",
+   "grad_a",
+   "grad_b"
+  ]
+ },
+ "tf.linalg.set_diag": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "align"
+  ]
+ },
+ "tf.linalg.tridiagonal_solve": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "perturb_singular"
+  ]
+ },
+ "tf.linspace": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "axis"
+  ]
+ },
+ "tf.map_fn": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "fn_output_signature"
+  ]
+ },
+ "tf.math.bincount": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "axis",
+   "binary_output"
+  ]
+ },
+ "tf.math.l2_normalize": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "dim"
+  ]
+ },
+ "tf.math.top_k": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "index_type"
+  ]
+ },
+ "tf.mlir.experimental.convert_graph_def": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "show_debug_info"
+  ]
+ },
+ "tf.nn.ctc_greedy_decoder": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "blank_index"
+  ]
+ },
+ "tf.nn.embedding_lookup_sparse": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "allow_fast_lookup"
+  ]
+ },
+ "tf.nn.safe_embedding_lookup_sparse": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "allow_fast_lookup"
+  ]
+ },
+ "tf.nondifferentiable_batch_function": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "enable_large_batch_splitting"
+  ]
+ },
+ "tf.numpy_function": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "stateful"
+  ]
+ },
+ "tf.ones": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "layout"
+  ]
+ },
+ "tf.ones_like": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "layout"
+  ]
+ },
+ "tf.quantization.dequantize": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "dtype"
+  ]
+ },
+ "tf.random.experimental.create_rng_state": {
+  "removed_args": [
+   "algorithm"
+  ],
+  "default_lost": [],
+  "added": [
+   "alg"
+  ]
+ },
+ "tf.random.stateless_normal": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "alg"
+  ]
+ },
+ "tf.random.stateless_truncated_normal": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "alg"
+  ]
+ },
+ "tf.random.stateless_uniform": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "alg"
+  ]
+ },
+ "tf.scatter_nd": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "bad_indices_policy"
+  ]
+ },
+ "tf.sparse.cross": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "separator"
+  ]
+ },
+ "tf.sparse.segment_mean": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "sparse_gradient"
+  ]
+ },
+ "tf.sparse.segment_sqrt_n": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "sparse_gradient"
+  ]
+ },
+ "tf.sparse.segment_sum": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "sparse_gradient"
+  ]
+ },
+ "tf.summary.create_file_writer": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "experimental_trackable",
+   "experimental_mesh"
+  ]
+ },
+ "tf.summary.trace_on": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "profiler_outdir"
+  ]
+ },
+ "tf.tensor_scatter_nd_add": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "bad_indices_policy"
+  ]
+ },
+ "tf.tensor_scatter_nd_sub": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "bad_indices_policy"
+  ]
+ },
+ "tf.vectorized_map": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "fallback_to_while_loop",
+   "warn"
+  ]
+ },
+ "tf.zeros": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "layout"
+  ]
+ },
+ "tf.zeros_like": {
+  "removed_args": [],
+  "default_lost": [],
+  "added": [
+   "layout"
+  ]
+ }
+}

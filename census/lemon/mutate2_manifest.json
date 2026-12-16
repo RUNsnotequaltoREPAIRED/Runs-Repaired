@@ -1,0 +1,2049 @@
+{
+ "runs": [
+  {
+   "seed": "alexnet-cifar10_origin.h5",
+   "op": "WS",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "alexnet-cifar10_origin.h5",
+   "op": "GF",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "alexnet-cifar10_origin.h5",
+   "op": "NEB",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "alexnet-cifar10_origin.h5",
+   "op": "NAI",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "alexnet-cifar10_origin.h5",
+   "op": "NS",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "alexnet-cifar10_origin.h5",
+   "op": "ARem",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "alexnet-cifar10_origin.h5",
+   "op": "ARep",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "alexnet-cifar10_origin.h5",
+   "op": "LA",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "alexnet-cifar10_origin.h5",
+   "op": "LC",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "alexnet-cifar10_origin.h5",
+   "op": "LR",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "alexnet-cifar10_origin.h5",
+   "op": "LS",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "alexnet-cifar10_origin.h5",
+   "op": "MLA",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "densenet121-imagenet_origin.h5",
+   "op": "WS",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "densenet121-imagenet_origin.h5",
+   "op": "GF",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "densenet121-imagenet_origin.h5",
+   "op": "NEB",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "densenet121-imagenet_origin.h5",
+   "op": "NAI",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "densenet121-imagenet_origin.h5",
+   "op": "NS",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "densenet121-imagenet_origin.h5",
+   "op": "ARem",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "densenet121-imagenet_origin.h5",
+   "op": "ARep",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "densenet121-imagenet_origin.h5",
+   "op": "LA",
+   "status": "skip-certain-timeout"
+  },
+  {
+   "seed": "densenet121-imagenet_origin.h5",
+   "op": "LC",
+   "status": "skip-certain-timeout"
+  },
+  {
+   "seed": "densenet121-imagenet_origin.h5",
+   "op": "LR",
+   "status": "skip-certain-timeout"
+  },
+  {
+   "seed": "densenet121-imagenet_origin.h5",
+   "op": "LS",
+   "status": "skip-certain-timeout"
+  },
+  {
+   "seed": "densenet121-imagenet_origin.h5",
+   "op": "MLA",
+   "status": "skip-certain-timeout"
+  },
+  {
+   "seed": "inception.v3-imagenet_origin.h5",
+   "op": "WS",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "inception.v3-imagenet_origin.h5",
+   "op": "GF",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "inception.v3-imagenet_origin.h5",
+   "op": "NEB",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "inception.v3-imagenet_origin.h5",
+   "op": "NAI",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "inception.v3-imagenet_origin.h5",
+   "op": "NS",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "inception.v3-imagenet_origin.h5",
+   "op": "ARem",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "inception.v3-imagenet_origin.h5",
+   "op": "ARep",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "inception.v3-imagenet_origin.h5",
+   "op": "LA",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "inception.v3-imagenet_origin.h5",
+   "op": "LC",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "inception.v3-imagenet_origin.h5",
+   "op": "LR",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "inception.v3-imagenet_origin.h5",
+   "op": "LS",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "inception.v3-imagenet_origin.h5",
+   "op": "MLA",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin.h5",
+   "op": "WS",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin.h5",
+   "op": "GF",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin.h5",
+   "op": "NEB",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin.h5",
+   "op": "NAI",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin.h5",
+   "op": "NS",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin.h5",
+   "op": "ARem",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin.h5",
+   "op": "ARep",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin.h5",
+   "op": "LA",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin.h5",
+   "op": "LC",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin.h5",
+   "op": "LR",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin.h5",
+   "op": "LS",
+   "status": "fail",
+   "reason": "Exception: Error: Model mutation using LS failed"
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin.h5",
+   "op": "MLA",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lenet5-mnist_origin.h5",
+   "op": "WS",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lenet5-mnist_origin.h5",
+   "op": "GF",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lenet5-mnist_origin.h5",
+   "op": "NEB",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lenet5-mnist_origin.h5",
+   "op": "NAI",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lenet5-mnist_origin.h5",
+   "op": "NS",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lenet5-mnist_origin.h5",
+   "op": "ARem",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lenet5-mnist_origin.h5",
+   "op": "ARep",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lenet5-mnist_origin.h5",
+   "op": "LA",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lenet5-mnist_origin.h5",
+   "op": "LC",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lenet5-mnist_origin.h5",
+   "op": "LR",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lenet5-mnist_origin.h5",
+   "op": "LS",
+   "status": "fail",
+   "reason": "Exception: Error: Model mutation using LS failed"
+  },
+  {
+   "seed": "lenet5-mnist_origin.h5",
+   "op": "MLA",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lstm0-sinewave_origin.h5",
+   "op": "WS",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lstm0-sinewave_origin.h5",
+   "op": "GF",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lstm0-sinewave_origin.h5",
+   "op": "NEB",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lstm0-sinewave_origin.h5",
+   "op": "NAI",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lstm0-sinewave_origin.h5",
+   "op": "NS",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lstm0-sinewave_origin.h5",
+   "op": "ARem",
+   "status": "fail",
+   "reason": "AttributeError: can't set attribute"
+  },
+  {
+   "seed": "lstm0-sinewave_origin.h5",
+   "op": "ARep",
+   "status": "fail",
+   "reason": "AttributeError: can't set attribute"
+  },
+  {
+   "seed": "lstm0-sinewave_origin.h5",
+   "op": "LA",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lstm0-sinewave_origin.h5",
+   "op": "LC",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lstm0-sinewave_origin.h5",
+   "op": "LR",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lstm0-sinewave_origin.h5",
+   "op": "LS",
+   "status": "fail",
+   "reason": "Exception: Error: Model mutation using LS failed"
+  },
+  {
+   "seed": "lstm0-sinewave_origin.h5",
+   "op": "MLA",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lstm2-price_origin.h5",
+   "op": "WS",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lstm2-price_origin.h5",
+   "op": "GF",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lstm2-price_origin.h5",
+   "op": "NEB",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lstm2-price_origin.h5",
+   "op": "NAI",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lstm2-price_origin.h5",
+   "op": "NS",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lstm2-price_origin.h5",
+   "op": "ARem",
+   "status": "fail",
+   "reason": "AttributeError: can't set attribute"
+  },
+  {
+   "seed": "lstm2-price_origin.h5",
+   "op": "ARep",
+   "status": "fail",
+   "reason": "AttributeError: can't set attribute"
+  },
+  {
+   "seed": "lstm2-price_origin.h5",
+   "op": "LA",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lstm2-price_origin.h5",
+   "op": "LC",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lstm2-price_origin.h5",
+   "op": "LR",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "lstm2-price_origin.h5",
+   "op": "LS",
+   "status": "fail",
+   "reason": "Exception: Error: Model mutation using LS failed"
+  },
+  {
+   "seed": "lstm2-price_origin.h5",
+   "op": "MLA",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "mobilenet.1.00.224-imagenet_origin.h5",
+   "op": "WS",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "mobilenet.1.00.224-imagenet_origin.h5",
+   "op": "GF",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "mobilenet.1.00.224-imagenet_origin.h5",
+   "op": "NEB",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "mobilenet.1.00.224-imagenet_origin.h5",
+   "op": "NAI",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "mobilenet.1.00.224-imagenet_origin.h5",
+   "op": "NS",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "mobilenet.1.00.224-imagenet_origin.h5",
+   "op": "ARem",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "mobilenet.1.00.224-imagenet_origin.h5",
+   "op": "ARep",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "mobilenet.1.00.224-imagenet_origin.h5",
+   "op": "LA",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "mobilenet.1.00.224-imagenet_origin.h5",
+   "op": "LC",
+   "status": "skip-exists"
+  },
+  {
+   "seed": "mobilenet.1.00.224-imagenet_origin.h5",
+   "op": "LR",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "mobilenet.1.00.224-imagenet_origin.h5",
+   "op": "LS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "mobilenet.1.00.224-imagenet_origin.h5",
+   "op": "MLA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "resnet50-imagenet_origin.h5",
+   "op": "WS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "resnet50-imagenet_origin.h5",
+   "op": "GF",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "resnet50-imagenet_origin.h5",
+   "op": "NEB",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "resnet50-imagenet_origin.h5",
+   "op": "NAI",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "resnet50-imagenet_origin.h5",
+   "op": "NS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "resnet50-imagenet_origin.h5",
+   "op": "ARem",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "resnet50-imagenet_origin.h5",
+   "op": "ARep",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "resnet50-imagenet_origin.h5",
+   "op": "LA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "resnet50-imagenet_origin.h5",
+   "op": "LC",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "resnet50-imagenet_origin.h5",
+   "op": "LR",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "resnet50-imagenet_origin.h5",
+   "op": "LS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "resnet50-imagenet_origin.h5",
+   "op": "MLA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg16-imagenet_origin.h5",
+   "op": "WS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg16-imagenet_origin.h5",
+   "op": "GF",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg16-imagenet_origin.h5",
+   "op": "NEB",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg16-imagenet_origin.h5",
+   "op": "NAI",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg16-imagenet_origin.h5",
+   "op": "NS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg16-imagenet_origin.h5",
+   "op": "ARem",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg16-imagenet_origin.h5",
+   "op": "ARep",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg16-imagenet_origin.h5",
+   "op": "LA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg16-imagenet_origin.h5",
+   "op": "LC",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg16-imagenet_origin.h5",
+   "op": "LR",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg16-imagenet_origin.h5",
+   "op": "LS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg16-imagenet_origin.h5",
+   "op": "MLA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg19-imagenet_origin.h5",
+   "op": "WS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg19-imagenet_origin.h5",
+   "op": "GF",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg19-imagenet_origin.h5",
+   "op": "NEB",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg19-imagenet_origin.h5",
+   "op": "NAI",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg19-imagenet_origin.h5",
+   "op": "NS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg19-imagenet_origin.h5",
+   "op": "ARem",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg19-imagenet_origin.h5",
+   "op": "ARep",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg19-imagenet_origin.h5",
+   "op": "LA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg19-imagenet_origin.h5",
+   "op": "LC",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg19-imagenet_origin.h5",
+   "op": "LR",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg19-imagenet_origin.h5",
+   "op": "LS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg19-imagenet_origin.h5",
+   "op": "MLA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "xception-imagenet_origin.h5",
+   "op": "WS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "xception-imagenet_origin.h5",
+   "op": "GF",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "xception-imagenet_origin.h5",
+   "op": "NEB",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "xception-imagenet_origin.h5",
+   "op": "NAI",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "xception-imagenet_origin.h5",
+   "op": "NS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "xception-imagenet_origin.h5",
+   "op": "ARem",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "xception-imagenet_origin.h5",
+   "op": "ARep",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "xception-imagenet_origin.h5",
+   "op": "LA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "xception-imagenet_origin.h5",
+   "op": "LC",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "xception-imagenet_origin.h5",
+   "op": "LR",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "xception-imagenet_origin.h5",
+   "op": "LS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "xception-imagenet_origin.h5",
+   "op": "MLA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_LA.h5",
+   "op": "WS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_LS.h5",
+   "op": "NAI",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_ARep.h5",
+   "op": "NS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_ARep.h5",
+   "op": "MLA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_LR.h5",
+   "op": "NS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_LR.h5",
+   "op": "ARep",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_GF.h5",
+   "op": "LR",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_LS~NAI1.h5",
+   "op": "WS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_WS.h5",
+   "op": "ARem",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_LS.h5",
+   "op": "NAI",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_NAI.h5",
+   "op": "LA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_ARem.h5",
+   "op": "NAI",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_ARep.h5",
+   "op": "LC",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_NAI.h5",
+   "op": "LS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_WS.h5",
+   "op": "LA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_LS~NAI1.h5",
+   "op": "LA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_ARem.h5",
+   "op": "WS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_ARep~LC1.h5",
+   "op": "ARem",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_ARep.h5",
+   "op": "LA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_LA.h5",
+   "op": "ARem",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_LA.h5",
+   "op": "ARem",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_MLA.h5",
+   "op": "ARem",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_GF.h5",
+   "op": "GF",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_LS.h5",
+   "op": "LS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_LR~ARep1.h5",
+   "op": "NAI",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_ARep~MLA1.h5",
+   "op": "MLA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_NEB.h5",
+   "op": "GF",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_LR~NS2.h5",
+   "op": "WS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_WS.h5",
+   "op": "GF",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_ARem.h5",
+   "op": "LC",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_WS~LA2.h5",
+   "op": "WS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_LA.h5",
+   "op": "LC",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_LA~LC3.h5",
+   "op": "GF",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_WS~LA2.h5",
+   "op": "GF",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_ARep.h5",
+   "op": "ARep",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_NAI.h5",
+   "op": "MLA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_NS.h5",
+   "op": "MLA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_LS~NAI1~WS2.h5",
+   "op": "ARep",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_ARem~LC2.h5",
+   "op": "GF",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "alexnet-cifar10_origin",
+   "src": "alexnet-cifar10_origin_GF~LR1.h5",
+   "op": "NS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin_LC.h5",
+   "op": "GF",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin_NEB.h5",
+   "op": "ARem",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin.h5",
+   "op": "NAI",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin_WS.h5",
+   "op": "LS",
+   "status": "fail",
+   "reason": "Exception: Error: Model mutation using LS failed"
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin_GF.h5",
+   "op": "LA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin_NEB.h5",
+   "op": "NS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin_LA.h5",
+   "op": "WS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin_MLA.h5",
+   "op": "LS",
+   "status": "fail",
+   "reason": "Exception: Error: Model mutation using LS failed"
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin_LA~WS1.h5",
+   "op": "GF",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin_NAI.h5",
+   "op": "WS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin~NAI1.h5",
+   "op": "NS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin_NEB~NS1.h5",
+   "op": "NAI",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin_NAI~WS2.h5",
+   "op": "ARem",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin_GF.h5",
+   "op": "LC",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin_NEB.h5",
+   "op": "NS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin_NAI~WS2.h5",
+   "op": "WS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin_GF~LC1.h5",
+   "op": "NS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin_ARem.h5",
+   "op": "LC",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin_ARep.h5",
+   "op": "WS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin_WS.h5",
+   "op": "GF",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin.h5",
+   "op": "LA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin_ARep.h5",
+   "op": "ARep",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin~LA2.h5",
+   "op": "NAI",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin_GF~LC1.h5",
+   "op": "MLA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin_NEB.h5",
+   "op": "NS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin_NEB~ARem1.h5",
+   "op": "NEB",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin_GF~LC1~NS4.h5",
+   "op": "ARep",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin_NEB.h5",
+   "op": "NAI",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin_NAI~WS2.h5",
+   "op": "LS",
+   "status": "fail",
+   "reason": "Exception: Error: Model mutation using LS failed"
+  },
+  {
+   "seed": "lenet5-mnist_origin",
+   "src": "lenet5-mnist_origin~LA2~NAI3.h5",
+   "op": "MLA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin.h5",
+   "op": "MLA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin_ARep.h5",
+   "op": "LS",
+   "status": "fail",
+   "reason": "Exception: Error: Model mutation using LS failed"
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin_GF.h5",
+   "op": "LS",
+   "status": "fail",
+   "reason": "Exception: Error: Model mutation using LS failed"
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin_WS.h5",
+   "op": "NEB",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin_NS.h5",
+   "op": "LA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin_LC.h5",
+   "op": "NAI",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin_NEB.h5",
+   "op": "LS",
+   "status": "fail",
+   "reason": "Exception: Error: Model mutation using LS failed"
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin_LA.h5",
+   "op": "WS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin_NAI.h5",
+   "op": "LS",
+   "status": "fail",
+   "reason": "Exception: Error: Model mutation using LS failed"
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin_NEB.h5",
+   "op": "NEB",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin_ARem.h5",
+   "op": "GF",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin_NEB~NEB2.h5",
+   "op": "LA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin.h5",
+   "op": "NAI",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin_NEB~NEB2~LA2.h5",
+   "op": "LR",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin_LC.h5",
+   "op": "MLA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin_NAI.h5",
+   "op": "LA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin_NS~LA1.h5",
+   "op": "GF",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin_LR.h5",
+   "op": "NAI",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin_LC.h5",
+   "op": "NAI",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin_NS~LA1.h5",
+   "op": "LR",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin_NS.h5",
+   "op": "LS",
+   "status": "fail",
+   "reason": "Exception: Error: Model mutation using LS failed"
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin~MLA1.h5",
+   "op": "MLA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin_NAI.h5",
+   "op": "WS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin_LC~NAI1.h5",
+   "op": "MLA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin_NS~LA1~GF2.h5",
+   "op": "LA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin_ARep.h5",
+   "op": "LR",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin_LC~NAI4.h5",
+   "op": "MLA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin_LC~NAI1~MLA4.h5",
+   "op": "LR",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin~MLA1.h5",
+   "op": "LA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lenet5-fashion-mnist_origin",
+   "src": "lenet5-fashion-mnist_origin_NAI~WS2.h5",
+   "op": "LS",
+   "status": "fail",
+   "reason": "Exception: Error: Model mutation using LS failed"
+  },
+  {
+   "seed": "lstm0-sinewave_origin",
+   "src": "lstm0-sinewave_origin_LC.h5",
+   "op": "ARem",
+   "status": "fail",
+   "reason": "AttributeError: can't set attribute"
+  },
+  {
+   "seed": "lstm0-sinewave_origin",
+   "src": "lstm0-sinewave_origin_LR.h5",
+   "op": "LS",
+   "status": "fail",
+   "reason": "Exception: Error: Model mutation using LS failed"
+  },
+  {
+   "seed": "lstm0-sinewave_origin",
+   "src": "lstm0-sinewave_origin_LA.h5",
+   "op": "LS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lstm0-sinewave_origin",
+   "src": "lstm0-sinewave_origin_WS.h5",
+   "op": "NAI",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lstm0-sinewave_origin",
+   "src": "lstm0-sinewave_origin_LA.h5",
+   "op": "MLA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lstm0-sinewave_origin",
+   "src": "lstm0-sinewave_origin_LA.h5",
+   "op": "ARep",
+   "status": "fail",
+   "reason": "AttributeError: can't set attribute"
+  },
+  {
+   "seed": "lstm0-sinewave_origin",
+   "src": "lstm0-sinewave_origin_MLA.h5",
+   "op": "NS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lstm0-sinewave_origin",
+   "src": "lstm0-sinewave_origin_LA.h5",
+   "op": "GF",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lstm0-sinewave_origin",
+   "src": "lstm0-sinewave_origin_MLA~NS1.h5",
+   "op": "NS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lstm0-sinewave_origin",
+   "src": "lstm0-sinewave_origin_LA~GF1.h5",
+   "op": "GF",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lstm0-sinewave_origin",
+   "src": "lstm0-sinewave_origin_NAI.h5",
+   "op": "NS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lstm0-sinewave_origin",
+   "src": "lstm0-sinewave_origin_NAI.h5",
+   "op": "LC",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lstm0-sinewave_origin",
+   "src": "lstm0-sinewave_origin_LC.h5",
+   "op": "LR",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lstm0-sinewave_origin",
+   "src": "lstm0-sinewave_origin_MLA.h5",
+   "op": "LS",
+   "status": "fail",
+   "reason": "Exception: Error: Model mutation using LS failed"
+  },
+  {
+   "seed": "lstm0-sinewave_origin",
+   "src": "lstm0-sinewave_origin_LA~GF1.h5",
+   "op": "LA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lstm0-sinewave_origin",
+   "src": "lstm0-sinewave_origin_NS.h5",
+   "op": "NS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lstm0-sinewave_origin",
+   "src": "lstm0-sinewave_origin_NAI.h5",
+   "op": "ARep",
+   "status": "fail",
+   "reason": "AttributeError: can't set attribute"
+  },
+  {
+   "seed": "lstm0-sinewave_origin",
+   "src": "lstm0-sinewave_origin_MLA.h5",
+   "op": "NS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lstm0-sinewave_origin",
+   "src": "lstm0-sinewave_origin_LA~MLA1.h5",
+   "op": "WS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lstm0-sinewave_origin",
+   "src": "lstm0-sinewave_origin_LC.h5",
+   "op": "NEB",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lstm2-price_origin",
+   "src": "lstm2-price_origin_NAI.h5",
+   "op": "ARep",
+   "status": "fail",
+   "reason": "AttributeError: can't set attribute"
+  },
+  {
+   "seed": "lstm2-price_origin",
+   "src": "lstm2-price_origin_NEB.h5",
+   "op": "LR",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lstm2-price_origin",
+   "src": "lstm2-price_origin_NEB.h5",
+   "op": "LS",
+   "status": "fail",
+   "reason": "Exception: Error: Model mutation using LS failed"
+  },
+  {
+   "seed": "lstm2-price_origin",
+   "src": "lstm2-price_origin_MLA.h5",
+   "op": "GF",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lstm2-price_origin",
+   "src": "lstm2-price_origin_MLA~GF1.h5",
+   "op": "NS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lstm2-price_origin",
+   "src": "lstm2-price_origin_LR.h5",
+   "op": "ARep",
+   "status": "fail",
+   "reason": "AttributeError: can't set attribute"
+  },
+  {
+   "seed": "lstm2-price_origin",
+   "src": "lstm2-price_origin_MLA~GF1~NS1.h5",
+   "op": "LS",
+   "status": "fail",
+   "reason": "Exception: Error: Model mutation using LS failed"
+  },
+  {
+   "seed": "lstm2-price_origin",
+   "src": "lstm2-price_origin_MLA.h5",
+   "op": "LR",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lstm2-price_origin",
+   "src": "lstm2-price_origin_NEB~LR1.h5",
+   "op": "LC",
+   "status": "fail",
+   "reason": "Exception: Error: Model mutation using LC failed"
+  },
+  {
+   "seed": "lstm2-price_origin",
+   "src": "lstm2-price_origin_NS.h5",
+   "op": "NS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lstm2-price_origin",
+   "src": "lstm2-price_origin_MLA~GF1.h5",
+   "op": "LC",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lstm2-price_origin",
+   "src": "lstm2-price_origin_NEB~LR1.h5",
+   "op": "ARem",
+   "status": "fail",
+   "reason": "AttributeError: can't set attribute"
+  },
+  {
+   "seed": "lstm2-price_origin",
+   "src": "lstm2-price_origin_MLA~GF1~LC2.h5",
+   "op": "MLA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lstm2-price_origin",
+   "src": "lstm2-price_origin_MLA~LR2.h5",
+   "op": "ARep",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lstm2-price_origin",
+   "src": "lstm2-price_origin_LC.h5",
+   "op": "ARem",
+   "status": "fail",
+   "reason": "AttributeError: can't set attribute"
+  },
+  {
+   "seed": "lstm2-price_origin",
+   "src": "lstm2-price_origin_MLA~LR2.h5",
+   "op": "ARep",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lstm2-price_origin",
+   "src": "lstm2-price_origin_NEB~LR1.h5",
+   "op": "ARep",
+   "status": "fail",
+   "reason": "AttributeError: can't set attribute"
+  },
+  {
+   "seed": "lstm2-price_origin",
+   "src": "lstm2-price_origin_MLA~GF1~LC2~MLA1.h5",
+   "op": "WS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lstm2-price_origin",
+   "src": "lstm2-price_origin_MLA~LR2~ARep3.h5",
+   "op": "WS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "lstm2-price_origin",
+   "src": "lstm2-price_origin_NAI.h5",
+   "op": "MLA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "densenet121-imagenet_origin",
+   "src": "densenet121-imagenet_origin_NAI.h5",
+   "op": "ARem",
+   "status": "fail",
+   "reason": "TimeoutExpired(156s)"
+  },
+  {
+   "seed": "densenet121-imagenet_origin",
+   "src": "densenet121-imagenet_origin_NAI.h5",
+   "op": "NS",
+   "status": "fail",
+   "reason": "TimeoutExpired(156s)"
+  },
+  {
+   "seed": "densenet121-imagenet_origin",
+   "src": "densenet121-imagenet_origin_GF.h5",
+   "op": "MLA",
+   "status": "fail",
+   "reason": "TimeoutExpired(156s)"
+  },
+  {
+   "seed": "densenet121-imagenet_origin",
+   "src": "densenet121-imagenet_origin.h5",
+   "op": "NAI",
+   "status": "fail",
+   "reason": "TimeoutExpired(156s)"
+  },
+  {
+   "seed": "densenet121-imagenet_origin",
+   "src": "densenet121-imagenet_origin_ARep.h5",
+   "op": "ARep",
+   "status": "fail",
+   "reason": "TimeoutExpired(156s)"
+  },
+  {
+   "seed": "densenet121-imagenet_origin",
+   "src": "densenet121-imagenet_origin_ARep.h5",
+   "op": "WS",
+   "status": "fail",
+   "reason": "TimeoutExpired(156s)"
+  },
+  {
+   "seed": "mobilenet.1.00.224-imagenet_origin",
+   "src": "mobilenet.1.00.224-imagenet_origin_LS.h5",
+   "op": "NEB",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "mobilenet.1.00.224-imagenet_origin",
+   "src": "mobilenet.1.00.224-imagenet_origin_GF.h5",
+   "op": "NEB",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "mobilenet.1.00.224-imagenet_origin",
+   "src": "mobilenet.1.00.224-imagenet_origin_ARem.h5",
+   "op": "ARep",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "mobilenet.1.00.224-imagenet_origin",
+   "src": "mobilenet.1.00.224-imagenet_origin_GF~NEB2.h5",
+   "op": "MLA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "mobilenet.1.00.224-imagenet_origin",
+   "src": "mobilenet.1.00.224-imagenet_origin_NEB.h5",
+   "op": "GF",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "mobilenet.1.00.224-imagenet_origin",
+   "src": "mobilenet.1.00.224-imagenet_origin_ARem.h5",
+   "op": "GF",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "resnet50-imagenet_origin",
+   "src": "resnet50-imagenet_origin_NAI.h5",
+   "op": "LR",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "resnet50-imagenet_origin",
+   "src": "resnet50-imagenet_origin_LR.h5",
+   "op": "ARep",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "resnet50-imagenet_origin",
+   "src": "resnet50-imagenet_origin_LS.h5",
+   "op": "WS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "resnet50-imagenet_origin",
+   "src": "resnet50-imagenet_origin_ARep.h5",
+   "op": "ARem",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "resnet50-imagenet_origin",
+   "src": "resnet50-imagenet_origin.h5",
+   "op": "NEB",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "resnet50-imagenet_origin",
+   "src": "resnet50-imagenet_origin_LA.h5",
+   "op": "GF",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "inception.v3-imagenet_origin",
+   "src": "inception.v3-imagenet_origin_LA.h5",
+   "op": "ARep",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "inception.v3-imagenet_origin",
+   "src": "inception.v3-imagenet_origin_LS.h5",
+   "op": "WS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "inception.v3-imagenet_origin",
+   "src": "inception.v3-imagenet_origin_LR.h5",
+   "op": "LR",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "inception.v3-imagenet_origin",
+   "src": "inception.v3-imagenet_origin_LA.h5",
+   "op": "WS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "inception.v3-imagenet_origin",
+   "src": "inception.v3-imagenet_origin_WS.h5",
+   "op": "LA",
+   "status": "fail",
+   "reason": "TimeoutExpired(282s)"
+  },
+  {
+   "seed": "inception.v3-imagenet_origin",
+   "src": "inception.v3-imagenet_origin_LC.h5",
+   "op": "NS",
+   "status": "fail",
+   "reason": "OSError: Unable to open file (bad object header version number)"
+  },
+  {
+   "seed": "xception-imagenet_origin",
+   "src": "xception-imagenet_origin_WS.h5",
+   "op": "ARem",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "xception-imagenet_origin",
+   "src": "xception-imagenet_origin_ARem.h5",
+   "op": "NS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "xception-imagenet_origin",
+   "src": "xception-imagenet_origin.h5",
+   "op": "MLA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "xception-imagenet_origin",
+   "src": "xception-imagenet_origin_ARem.h5",
+   "op": "NAI",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "xception-imagenet_origin",
+   "src": "xception-imagenet_origin_ARem~NAI1.h5",
+   "op": "LC",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "xception-imagenet_origin",
+   "src": "xception-imagenet_origin_WS.h5",
+   "op": "LC",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg16-imagenet_origin",
+   "src": "vgg16-imagenet_origin_NEB.h5",
+   "op": "ARep",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg16-imagenet_origin",
+   "src": "vgg16-imagenet_origin.h5",
+   "op": "LR",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg16-imagenet_origin",
+   "src": "vgg16-imagenet_origin_NAI.h5",
+   "op": "LA",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg16-imagenet_origin",
+   "src": "vgg16-imagenet_origin_MLA.h5",
+   "op": "GF",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg19-imagenet_origin",
+   "src": "vgg19-imagenet_origin_GF.h5",
+   "op": "LS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg19-imagenet_origin",
+   "src": "vgg19-imagenet_origin_LR.h5",
+   "op": "GF",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg19-imagenet_origin",
+   "src": "vgg19-imagenet_origin_LS.h5",
+   "op": "LS",
+   "status": "ok",
+   "reason": ""
+  },
+  {
+   "seed": "vgg19-imagenet_origin",
+   "src": "vgg19-imagenet_origin_ARem.h5",
+   "op": "LS",
+   "status": "ok",
+   "reason": ""
+  }
+ ],
+ "summary": {
+  "ok": 199,
+  "fail": 38,
+  "skip": 85,
+  "minutes": 76.7,
+  "op_success": {
+   "LR": 16,
+   "LS": 11,
+   "MLA": 21,
+   "WS": 21,
+   "GF": 23,
+   "NEB": 11,
+   "NAI": 18,
+   "NS": 20,
+   "ARem": 13,
+   "ARep": 15,
+   "LA": 17,
+   "LC": 13
+  }
+ }
+}

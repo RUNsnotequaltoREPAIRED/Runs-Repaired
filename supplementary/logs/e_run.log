@@ -1,0 +1,312 @@
+[14:56:13] e_run start: 3 jobs, limit=3, workers=3, pid=21892
+[14:56:13] === e1_k_c_nothink: items=3 todo=3 max_tokens=1500 thinking=disabled workers=3
+[14:56:21] e1_k_c_nothink: 3/3 last=cedar|LSTM|44352c79 ok runs=True errs=0 models={'glm-5.3': 3}
+[14:56:22] === e1_k_c_nothink done: 3/3 errors=0 0.1min quota (760, 28000, 21280, 140000) -> (761, 28000, 21281, 140000) models={'glm-5.3': 3}
+[14:56:22] === e3_k_x_b1500: items=3 todo=3 max_tokens=1500 thinking=None workers=3
+[14:56:48] e3_k_x_b1500: 3/3 last=cedar|LSTM|3f616dae ok runs=True errs=0 models={'glm-5.3': 4}
+[14:56:49] === e3_k_x_b1500 done: 3/3 errors=0 0.4min quota (761, 28000, 21281, 140000) -> (764, 28000, 21284, 140000) models={'glm-5.3': 4}
+[14:56:49] === e8_k_a_nothink: items=3 todo=3 max_tokens=1500 thinking=disabled workers=3
+[14:56:57] e8_k_a_nothink: 3/3 last=cedar|LSTM|0fd46c3b ok runs=True errs=0 models={'glm-5.3': 3}
+[14:56:57] === e8_k_a_nothink done: 3/3 errors=0 0.1min quota (764, 28000, 21284, 140000) -> (765, 28000, 21284, 140000) models={'glm-5.3': 3}
+[14:56:57] e_run end
+[14:57:03] e_run start: 4 jobs, limit=3, workers=3, pid=21824
+[14:57:03] === e1_f_c_nothink: items=3 todo=3 max_tokens=1500 thinking=disabled workers=3
+[14:57:14] e1_f_c_nothink: 3/3 last=t|experimental_numpy_isinf|2 ok runs=True errs=0 models={'glm-5.3': 3}
+[14:57:14] === e1_f_c_nothink done: 3/3 errors=0 0.2min quota (784, 28000, 21303, 140000) -> (785, 28000, 21304, 140000) models={'glm-5.3': 3}
+[14:57:15] === e1_t_c_b8000: items=2 todo=2 max_tokens=8000 thinking=None workers=3
+[15:00:38] e1_t_c_b8000: 2/2 last=t|profiler_profile|1 refused_after_attempts runs=False errs=0 models={'glm-5.3': 4}
+[15:00:39] === e1_t_c_b8000 done: 2/2 errors=0 3.4min quota (785, 28000, 21304, 140000) -> (829, 28000, 21349, 140000) models={'glm-5.3': 4}
+[15:00:39] === e3_t_x_b1500: items=2 todo=2 max_tokens=1500 thinking=None workers=3
+[15:01:33] e3_t_x_b1500: 2/2 last=t|profiler_profile|1 refused_after_attempts runs=False errs=0 models={'glm-5.3': 4}
+[15:01:33] === e3_t_x_b1500 done: 2/2 errors=0 0.9min quota (829, 28000, 21349, 140000) -> (857, 28000, 21377, 140000) models={'glm-5.3': 4}
+[15:01:33] === e8_t_a_nothink: items=3 todo=3 max_tokens=1500 thinking=disabled workers=3
+[15:01:38] e8_t_a_nothink: 3/3 last=t|Tensor_cholesky|12 ok runs=True errs=0 models={'glm-5.3': 3}
+[15:01:39] === e8_t_a_nothink done: 3/3 errors=0 0.1min quota (857, 28000, 21377, 140000) -> (858, 28000, 21377, 140000) models={'glm-5.3': 3}
+[15:01:39] e_run end
+[15:02:19] e_run start: 2 jobs, limit=1, workers=2, pid=21824
+[15:02:19] === e1_m_c_nothink12k: items=1 todo=1 max_tokens=12000 thinking=disabled workers=2
+[15:08:37] e1_m_c_nothink12k: 1/1 last=muffin|cifar10_45 refused_after_attempts runs=False errs=0 models={'glm-5.3': 3}
+[15:08:38] === e1_m_c_nothink12k done: 1/1 errors=0 6.3min quota (913, 28000, 21433, 140000) -> (1113, 28000, 21633, 140000) models={'glm-5.3': 3}
+[15:08:38] === e8_m_a_nothink12k: items=1 todo=1 max_tokens=12000 thinking=disabled workers=2
+[15:13:07] e8_m_a_nothink12k: 1/1 last=muffin|cifar10_45 still_invalid runs=False errs=0 models={'glm-5.3': 3}
+[15:13:07] === e8_m_a_nothink12k done: 1/1 errors=0 4.5min quota (1113, 28000, 21633, 140000) -> (1331, 28000, 21850, 140000) models={'glm-5.3': 3}
+[15:13:07] e_run end
+[15:20:32] e_run start: 22 jobs, limit=0, workers=3, pid=19680
+[15:20:32] === e1_k_c_b8000: items=292 todo=292 max_tokens=8000 thinking=None workers=3
+[15:21:21] e1_k_c_b8000: 10/292 last=cedar|LSTM|d35ca0d2 ok runs=True errs=0 models={'glm-5.3': 10}
+[15:22:12] e1_k_c_b8000: 20/292 last=cedar|gru|88c9a88f ok runs=True errs=0 models={'glm-5.3': 20}
+[15:37:17] e_run start: 25 jobs, limit=0, workers=6, pid=16508
+[15:37:17] === e1_k_c_b8000: items=292 todo=266 max_tokens=8000 thinking=None workers=6
+[15:46:48] e1_k_c_b8000: 10/266 last=cedarb|manual_variable_initialization|6988f953 refused_after_attempts runs=False errs=0 models={'glm-5.3': 30}
+[15:56:23] e1_k_c_b8000: 20/266 last=cedarb|manual_variable_initialization|c1b86196 refused_after_attempts runs=False errs=0 models={'glm-5.3': 60}
+[15:59:23] e_run start: 25 jobs, limit=0, workers=4, pid=21580
+[15:59:23] === e1_k_c_nothink: items=292 todo=289 max_tokens=1500 thinking=disabled workers=4
+[15:59:58] e1_k_c_nothink: 10/289 last=cedar|LSTM|ec3c6f72 ok runs=True errs=0 models={'glm-5.3': 10}
+[16:00:29] e1_k_c_nothink: 20/289 last=cedar|gru|ae3a99cb ok runs=True errs=0 models={'glm-5.3': 20}
+[16:02:24] e1_k_c_nothink: 30/289 last=cedarb|manual_variable_initialization|39b968cf refused_after_attempts runs=False errs=0 models={'glm-5.3': 50}
+[16:03:55] e1_k_c_nothink: 40/289 last=cedarb|manual_variable_initialization|ab7d6297 refused_after_attempts runs=False errs=0 models={'glm-5.3': 80}
+[16:05:42] e1_k_c_nothink: 50/289 last=cedarb|manual_variable_initialization|ff74380c refused_after_attempts runs=False errs=0 models={'glm-5.3': 110}
+[16:07:03] e1_k_c_nothink: 60/289 last=cedarb|ActivityRegularization|ab632433 refused_after_attempts runs=False errs=0 models={'glm-5.3': 140}
+[16:08:36] e1_k_c_nothink: 70/289 last=cedarb|AdditiveAttention|287957c0 refused_after_attempts runs=False errs=0 models={'glm-5.3': 170}
+[16:10:17] e1_k_c_nothink: 80/289 last=cedarb|AdditiveAttention|a9b65921 refused_after_attempts runs=False errs=0 models={'glm-5.3': 200}
+[16:11:30] e1_k_c_nothink: 90/289 last=cedarb|AlphaDropout|8cf8ec36 refused_after_attempts runs=False errs=0 models={'glm-5.3': 230}
+[16:13:10] e1_k_c_nothink: 100/289 last=cedarb|AlphaDropout|ff019253 refused_after_attempts runs=False errs=0 models={'glm-5.3': 260}
+[16:14:44] e1_k_c_nothink: 110/289 last=cedarb|Attention|9b53b506 refused_after_attempts runs=False errs=0 models={'glm-5.3': 290}
+[16:16:17] e1_k_c_nothink: 120/289 last=cedarb|Cropping1D|97ba830b refused_after_attempts runs=False errs=0 models={'glm-5.3': 320}
+[16:17:49] e1_k_c_nothink: 130/289 last=cedarb|Dropout|79a36852 refused_after_attempts runs=False errs=0 models={'glm-5.3': 350}
+[16:19:30] e1_k_c_nothink: 140/289 last=cedarb|Dropout|a7fcbe0a refused_after_attempts runs=False errs=0 models={'glm-5.3': 380}
+[16:20:56] e1_k_c_nothink: 150/289 last=cedarb|Dropout|fce69e9c refused_after_attempts runs=False errs=0 models={'glm-5.3': 410}
+[16:22:20] e1_k_c_nothink: 160/289 last=cedarb|Layer|361381e7 refused_after_attempts runs=False errs=0 models={'glm-5.3': 440}
+[16:24:05] e1_k_c_nothink: 170/289 last=cedarb|Layer|cf70482f refused_after_attempts runs=False errs=0 models={'glm-5.3': 470}
+[16:25:22] e1_k_c_nothink: 180/289 last=cedarb|LeakyReLU|4ae51c06 refused_after_attempts runs=False errs=0 models={'glm-5.3': 500}
+[16:26:57] e1_k_c_nothink: 190/289 last=cedarb|MaxPool1D|d611913b refused_after_attempts runs=False errs=0 models={'glm-5.3': 530}
+[16:28:11] e1_k_c_nothink: 200/289 last=cedarb|SpatialDropout1D|1e3ef733 refused_after_attempts runs=False errs=0 models={'glm-5.3': 560}
+[16:29:52] e1_k_c_nothink: 210/289 last=cedarb|SpatialDropout1D|9bfef9d4 refused_after_attempts runs=False errs=0 models={'glm-5.3': 590}
+[16:31:06] e1_k_c_nothink: 220/289 last=cedarb|SpatialDropout1D|c6333d6d refused_after_attempts runs=False errs=0 models={'glm-5.3': 620}
+[16:32:46] e1_k_c_nothink: 230/289 last=cedarb|SpatialDropout2D|9d13354f refused_after_attempts runs=False errs=0 models={'glm-5.3': 650}
+[16:34:06] e1_k_c_nothink: 240/289 last=cedarb|SpatialDropout3D|17c91d61 refused_after_attempts runs=False errs=0 models={'glm-5.3': 680}
+[16:35:50] e1_k_c_nothink: 250/289 last=cedarb|UpSampling2D|1008759c refused_after_attempts runs=False errs=0 models={'glm-5.3': 710}
+[16:37:12] e1_k_c_nothink: 260/289 last=cedarb|UpSampling3D|6b90b257 refused_after_attempts runs=False errs=0 models={'glm-5.3': 740}
+[16:38:58] e1_k_c_nothink: 270/289 last=cedarb|PreprocessingLayer|bf21a9e8 refused_after_attempts runs=False errs=0 models={'glm-5.3': 770}
+[16:40:18] e1_k_c_nothink: 280/289 last=cedarb|RNNCellResidualWrapper|294d5ff2 refused_after_attempts runs=False errs=0 models={'glm-5.3': 800}
+[16:41:41] e1_k_c_nothink: 289/289 last=cedarb|RNNCellResidualWrapper|e58d61fa refused_after_attempts runs=False errs=0 models={'glm-5.3': 827}
+[16:41:42] === e1_k_c_nothink done: 289/289 errors=0 42.3min quota None -> None models={'glm-5.3': 827}
+[16:41:44] === e1_f_c_nothink: items=102 todo=99 max_tokens=1500 thinking=disabled workers=4
+[16:44:15] e1_f_c_nothink: 10/99 last=t|keras_callbacks_ProgbarLogger|1 refused_after_attempts runs=False errs=0 models={'glm-5.3': 21}
+[16:47:46] e1_f_c_nothink: 20/99 last=t|keras_layers_Convolution1D|1 ok runs=True errs=0 models={'glm-5.3': 47}
+[16:49:15] e1_f_c_nothink: 30/99 last=t|keras_layers_LocallyConnected1D|1 refused_after_attempts runs=False errs=0 models={'glm-5.3': 77}
+[16:50:15] e1_f_c_nothink: 40/99 last=t|keras_layers_deserialize|1 refused_after_attempts runs=False errs=0 models={'glm-5.3': 97}
+[16:51:09] e1_f_c_nothink: 50/99 last=t|keras_metrics_KLDivergence|10 ok runs=True errs=0 models={'glm-5.3': 119}
+[16:52:11] e1_f_c_nothink: 60/99 last=t|keras_metrics_MeanTensor|1 refused_after_attempts runs=False errs=0 models={'glm-5.3': 139}
+[16:53:07] e1_f_c_nothink: 70/99 last=t|keras_optimizers_Optimizer|2 refused_after_attempts runs=False errs=0 models={'glm-5.3': 157}
+[16:54:23] e1_f_c_nothink: 80/99 last=t|keras_utils_experimental_DatasetCreator|2 refused_after_attempts runs=False errs=0 models={'glm-5.3': 183}
+[16:55:28] e1_f_c_nothink: 90/99 last=t|metrics_MeanTensor|10 refused_after_attempts runs=False errs=0 models={'glm-5.3': 206}
+[16:56:14] e1_f_c_nothink: 99/99 last=t|optimizers_schedules_CosineDecayRestarts|10 refused_after_attempts runs=False errs=0 models={'glm-5.3': 220}
+[16:56:14] === e1_f_c_nothink done: 99/99 errors=0 14.5min quota None -> None models={'glm-5.3': 220}
+[16:56:15] === e1_t_c_nothink: items=2 todo=2 max_tokens=1500 thinking=disabled workers=4
+[16:56:30] e1_t_c_nothink: 2/2 last=t|profiler_profile|1 refused_after_attempts runs=False errs=0 models={'glm-5.3': 4}
+[16:56:31] === e1_t_c_nothink done: 2/2 errors=0 0.3min quota None -> None models={'glm-5.3': 4}
+[16:56:31] === e3_k_x_b1500: items=292 todo=289 max_tokens=1500 thinking=None workers=4
+[16:57:13] e3_k_x_b1500: 10/289 last=cedar|gru|1452736a ok runs=True errs=0 models={'glm-5.3': 10}
+[16:58:23] e3_k_x_b1500: 20/289 last=cedar|gru|9b4be1ac refused_after_attempts runs=False errs=0 models={'glm-5.3': 26}
+[17:00:16] e3_k_x_b1500: 30/289 last=cedarb|manual_variable_initialization|39b968cf refused_after_attempts runs=False errs=0 models={'glm-5.3': 56}
+[17:02:42] e3_k_x_b1500: 40/289 last=cedarb|manual_variable_initialization|ab7d6297 refused_after_attempts runs=False errs=0 models={'glm-5.3': 86}
+[17:04:31] e3_k_x_b1500: 50/289 last=cedarb|manual_variable_initialization|df31dc29 refused_after_attempts runs=False errs=0 models={'glm-5.3': 116}
+[17:06:29] e3_k_x_b1500: 60/289 last=cedarb|ActivityRegularization|ab632433 refused_after_attempts runs=False errs=0 models={'glm-5.3': 146}
+[17:08:16] e3_k_x_b1500: 70/289 last=cedarb|AdditiveAttention|287957c0 refused_after_attempts runs=False errs=0 models={'glm-5.3': 176}
+[17:10:19] e3_k_x_b1500: 80/289 last=cedarb|AdditiveAttention|919d6557 refused_after_attempts runs=False errs=0 models={'glm-5.3': 206}
+[17:12:56] e3_k_x_b1500: 90/289 last=cedarb|AlphaDropout|8cf8ec36 refused_after_attempts runs=False errs=0 models={'glm-5.3': 236}
+[17:15:11] e3_k_x_b1500: 100/289 last=cedarb|AlphaDropout|ff019253 refused_after_attempts runs=False errs=0 models={'glm-5.3': 266}
+[17:17:14] e3_k_x_b1500: 110/289 last=cedarb|Attention|9b53b506 refused_after_attempts runs=False errs=0 models={'glm-5.3': 296}
+[17:19:32] e3_k_x_b1500: 120/289 last=cedarb|Dropout|013a7ce7 refused_after_attempts runs=False errs=0 models={'glm-5.3': 326}
+[17:21:24] e3_k_x_b1500: 130/289 last=cedarb|Dropout|79a3f69c refused_after_attempts runs=False errs=0 models={'glm-5.3': 356}
+[17:23:50] e3_k_x_b1500: 140/289 last=cedarb|Dropout|a7fcbe0a refused_after_attempts runs=False errs=0 models={'glm-5.3': 386}
+[17:25:40] e3_k_x_b1500: 150/289 last=cedarb|Dropout|fc444d6a refused_after_attempts runs=False errs=0 models={'glm-5.3': 416}
+[17:28:19] e3_k_x_b1500: 160/289 last=cedarb|Layer|9cc21be1 refused_after_attempts runs=False errs=0 models={'glm-5.3': 446}
+[17:30:04] e3_k_x_b1500: 170/289 last=cedarb|Layer|c9f7cf63 refused_after_attempts runs=False errs=0 models={'glm-5.3': 476}
+[17:32:14] e3_k_x_b1500: 180/289 last=cedarb|LeakyReLU|68f8dfb6 refused_after_attempts runs=False errs=0 models={'glm-5.3': 506}
+[17:34:01] e3_k_x_b1500: 190/289 last=cedarb|MaxPool1D|f998a1de refused_after_attempts runs=False errs=0 models={'glm-5.3': 536}
+[17:36:14] e3_k_x_b1500: 200/289 last=cedarb|SpatialDropout1D|1e3ef733 refused_after_attempts runs=False errs=0 models={'glm-5.3': 566}
+[17:38:10] e3_k_x_b1500: 210/289 last=cedarb|SpatialDropout1D|8def5171 refused_after_attempts runs=False errs=0 models={'glm-5.3': 596}
+[17:40:10] e3_k_x_b1500: 220/289 last=cedarb|SpatialDropout1D|d5522949 refused_after_attempts runs=False errs=0 models={'glm-5.3': 626}
+[17:42:28] e3_k_x_b1500: 230/289 last=cedarb|SpatialDropout2D|9d13354f refused_after_attempts runs=False errs=0 models={'glm-5.3': 656}
+[17:44:21] e3_k_x_b1500: 240/289 last=cedarb|SpatialDropout3D|17c91d61 refused_after_attempts runs=False errs=0 models={'glm-5.3': 686}
+[17:46:16] e3_k_x_b1500: 250/289 last=cedarb|ThresholdedReLU|8cadf19a refused_after_attempts runs=False errs=0 models={'glm-5.3': 716}
+[17:48:28] e3_k_x_b1500: 260/289 last=cedarb|UpSampling3D|5c8b0d50 refused_after_attempts runs=False errs=0 models={'glm-5.3': 746}
+[17:50:26] e3_k_x_b1500: 270/289 last=cedarb|PreprocessingLayer|bf21a9e8 refused_after_attempts runs=False errs=0 models={'glm-5.3': 776}
+[18:03:55] e3_k_x_b1500: 274/289 last=cedarb|RNNCellDeviceWrapper|64ea64cc llm_error runs=None errs=1 models={'glm-5.3': 785}
+[18:04:02] e3_k_x_b1500: 275/289 last=cedarb|RNNCellDeviceWrapper|1e37c1f4 llm_error runs=None errs=2 models={'glm-5.3': 785}
+[18:04:03] e3_k_x_b1500: 276/289 last=cedarb|RNNCellDeviceWrapper|6573b7fa llm_error runs=None errs=3 models={'glm-5.3': 785}
+[18:04:06] e3_k_x_b1500: 277/289 last=cedarb|RNNCellDeviceWrapper|6e127758 llm_error runs=None errs=4 models={'glm-5.3': 785}
+[18:06:55] e3_k_x_b1500: 278/289 last=cedarb|RNNCellDeviceWrapper|c96d4e26 llm_error runs=None errs=5 models={'glm-5.3': 785}
+[18:07:02] e3_k_x_b1500: 279/289 last=cedarb|RNNCellDeviceWrapper|d66a2660 llm_error runs=None errs=6 models={'glm-5.3': 785}
+[18:07:03] e3_k_x_b1500: 280/289 last=cedarb|RNNCellResidualWrapper|294d5ff2 llm_error runs=None errs=7 models={'glm-5.3': 785}
+[18:07:06] e3_k_x_b1500: 281/289 last=cedarb|RNNCellResidualWrapper|771cc5e4 llm_error runs=None errs=8 models={'glm-5.3': 785}
+[18:09:55] e3_k_x_b1500: 282/289 last=cedarb|RNNCellResidualWrapper|7c569370 llm_error runs=None errs=9 models={'glm-5.3': 785}
+[18:10:02] e3_k_x_b1500: 283/289 last=cedarb|RNNCellResidualWrapper|7e322636 llm_error runs=None errs=10 models={'glm-5.3': 785}
+[18:10:03] e3_k_x_b1500: 284/289 last=cedarb|RNNCellResidualWrapper|923e2cfd llm_error runs=None errs=11 models={'glm-5.3': 785}
+[18:10:06] e3_k_x_b1500: 285/289 last=cedarb|RNNCellResidualWrapper|93b0709a llm_error runs=None errs=12 models={'glm-5.3': 785}
+[18:12:55] e3_k_x_b1500: 286/289 last=cedarb|RNNCellResidualWrapper|941cf225 llm_error runs=None errs=13 models={'glm-5.3': 785}
+[18:13:02] e3_k_x_b1500: 287/289 last=cedarb|RNNCellResidualWrapper|a607c14b llm_error runs=None errs=14 models={'glm-5.3': 785}
+[18:13:03] e3_k_x_b1500: 288/289 last=cedarb|RNNCellResidualWrapper|d6df3cce llm_error runs=None errs=15 models={'glm-5.3': 785}
+[18:13:06] e3_k_x_b1500: 289/289 last=cedarb|RNNCellResidualWrapper|e58d61fa llm_error runs=None errs=16 models={'glm-5.3': 785}
+[18:13:06] === e3_k_x_b1500 done: 289/289 errors=16 76.6min quota None -> None models={'glm-5.3': 785}
+[18:13:06] === e3_f_x_b1500: items=102 todo=102 max_tokens=1500 thinking=None workers=4
+[18:16:06] e3_f_x_b1500: 1/102 last=t|experimental_numpy_isinf|2 llm_error runs=None errs=1 models={}
+[18:16:06] e3_f_x_b1500: 2/102 last=t|RaggedTensorSpec|2 llm_error runs=None errs=2 models={}
+[18:16:06] e3_f_x_b1500: 3/102 last=t|experimental_numpy_isneginf|1 llm_error runs=None errs=3 models={}
+[18:16:06] e3_f_x_b1500: 4/102 last=t|experimental_numpy_isneginf|2 llm_error runs=None errs=4 models={}
+[18:19:06] e3_f_x_b1500: 5/102 last=t|experimental_numpy_isposinf|1 llm_error runs=None errs=5 models={}
+[18:19:06] e3_f_x_b1500: 6/102 last=t|io_RaggedFeature_RowSplits|1 llm_error runs=None errs=6 models={}
+[18:19:06] !!! e3_f_x_b1500: 6 consecutive errors — batch stopped
+[18:22:06] === e3_f_x_b1500 done: 6/102 errors=6 9.0min quota None -> None models={}
+[18:22:06] STOP set — remaining jobs not started
+[18:22:06] e_run end
+[21:39:12] e_run start: 21 jobs, limit=0, workers=4, pid=440
+[21:39:13] === e3_k_x_b1500: items=292 todo=16 max_tokens=1500 thinking=None workers=4
+[21:41:42] e3_k_x_b1500: 10/16 last=cedarb|RNNCellResidualWrapper|7c569370 refused_after_attempts runs=False errs=0 models={'glm-5.3': 30}
+[21:42:55] e3_k_x_b1500: 16/16 last=cedarb|RNNCellResidualWrapper|e58d61fa refused_after_attempts runs=False errs=0 models={'glm-5.3': 48}
+[21:42:56] === e3_k_x_b1500 done: 16/16 errors=0 3.7min quota None -> None models={'glm-5.3': 48}
+[21:42:56] === e8_k_a_nothink: items=333 todo=330 max_tokens=1500 thinking=disabled workers=4
+[21:43:28] e8_k_a_nothink: 10/330 last=cedar|LSTM|9aae0efb ok runs=True errs=0 models={'glm-5.3': 10}
+[21:43:58] e8_k_a_nothink: 20/330 last=cedar|LSTM|fb8f8944 ok runs=True errs=0 models={'glm-5.3': 20}
+[21:44:30] e8_k_a_nothink: 30/330 last=cedar|gru|82b64f3e ok runs=True errs=0 models={'glm-5.3': 30}
+[21:45:00] e8_k_a_nothink: 40/330 last=cedar|gru|f0aaf69e ok runs=True errs=0 models={'glm-5.3': 40}
+[21:45:36] e8_k_a_nothink: 50/330 last=cedar|SeparableConv2D|a1b8a08b ok runs=True errs=0 models={'glm-5.3': 51}
+[21:46:29] e8_k_a_nothink: 60/330 last=cedarb|manual_variable_initialization|4c94db62 ok runs=True errs=0 models={'glm-5.3': 68}
+[21:47:18] e8_k_a_nothink: 70/330 last=cedarb|manual_variable_initialization|8f917bad still_invalid runs=False errs=0 models={'glm-5.3': 83}
+[21:47:54] e8_k_a_nothink: 80/330 last=cedarb|ActivityRegularization|0bc27506 ok runs=True errs=0 models={'glm-5.3': 96}
+[21:48:24] e8_k_a_nothink: 90/330 last=cedarb|ActivityRegularization|c57f1eac ok runs=True errs=0 models={'glm-5.3': 107}
+[21:48:54] e8_k_a_nothink: 100/330 last=cedarb|AdditiveAttention|287957c0 ok runs=True errs=0 models={'glm-5.3': 117}
+[21:49:24] e8_k_a_nothink: 110/330 last=cedarb|AdditiveAttention|a9b65921 ok runs=True errs=0 models={'glm-5.3': 127}
+[21:50:14] e8_k_a_nothink: 120/330 last=cedarb|AlphaDropout|2d7c3a95 still_invalid runs=False errs=0 models={'glm-5.3': 143}
+[21:51:10] e8_k_a_nothink: 130/330 last=cedarb|AlphaDropout|ec02c74e still_invalid runs=False errs=0 models={'glm-5.3': 160}
+[21:51:41] e8_k_a_nothink: 140/330 last=cedarb|Attention|9b53b506 ok runs=True errs=0 models={'glm-5.3': 173}
+[21:52:14] e8_k_a_nothink: 150/330 last=cedarb|AveragePooling1D|784b9e7a ok runs=True errs=0 models={'glm-5.3': 184}
+[21:52:56] e8_k_a_nothink: 160/330 last=cedarb|AveragePooling3D|9e8e4f1d still_invalid runs=False errs=0 models={'glm-5.3': 196}
+[21:54:11] e8_k_a_nothink: 170/330 last=cedarb|Dropout|79a36852 still_invalid runs=False errs=0 models={'glm-5.3': 220}
+[21:55:07] e8_k_a_nothink: 180/330 last=cedarb|Dropout|9e2c9229 still_invalid runs=False errs=0 models={'glm-5.3': 243}
+[21:56:07] e8_k_a_nothink: 190/330 last=cedarb|InputLayer|bf21a9e8 ok runs=True errs=0 models={'glm-5.3': 264}
+[21:57:15] e8_k_a_nothink: 200/330 last=cedarb|Layer|49f36d1f ok runs=True errs=0 models={'glm-5.3': 287}
+[21:57:58] e8_k_a_nothink: 210/330 last=cedarb|Layer|cf70482f ok runs=True errs=0 models={'glm-5.3': 303}
+[21:59:07] e8_k_a_nothink: 220/330 last=cedarb|LeakyReLU|472d1afe ok runs=True errs=0 models={'glm-5.3': 325}
+[21:59:57] e8_k_a_nothink: 230/330 last=cedarb|LeakyReLU|f90ea49b ok runs=True errs=0 models={'glm-5.3': 344}
+[22:01:00] e8_k_a_nothink: 240/330 last=cedarb|SpatialDropout1D|1e4c1da4 ok runs=True errs=0 models={'glm-5.3': 363}
+[22:02:20] e8_k_a_nothink: 250/330 last=cedarb|SpatialDropout1D|8def5171 still_invalid runs=False errs=0 models={'glm-5.3': 388}
+[22:03:19] e8_k_a_nothink: 260/330 last=cedarb|SpatialDropout1D|f7ffc1f6 ok runs=True errs=0 models={'glm-5.3': 410}
+[22:04:29] e8_k_a_nothink: 270/330 last=cedarb|SpatialDropout2D|776d0d30 still_invalid runs=False errs=0 models={'glm-5.3': 434}
+[08:35:56] e_run start: 21 jobs, limit=0, workers=4, pid=22368
+[08:35:56] === e8_k_a_nothink: items=333 todo=55 max_tokens=1500 thinking=disabled workers=4
+[08:37:41] e8_k_a_nothink: 10/55 last=cedarb|ThresholdedReLU|06aca5cb ok runs=True errs=0 models={'glm-5.3': 22}
+[08:38:21] e8_k_a_nothink: 20/55 last=cedarb|UpSampling2D|b5998b3f ok runs=True errs=0 models={'glm-5.3': 38}
+[08:38:58] e8_k_a_nothink: 30/55 last=cedarb|UpSampling3D|fe3c6c32 ok runs=True errs=0 models={'glm-5.3': 51}
+[08:39:57] e8_k_a_nothink: 40/55 last=cedarb|RNNCellDeviceWrapper|64ea64cc ok runs=True errs=0 models={'glm-5.3': 65}
+[08:41:09] e8_k_a_nothink: 50/55 last=cedarb|RNNCellResidualWrapper|7e322636 still_invalid runs=False errs=0 models={'glm-5.3': 92}
+[08:41:52] e8_k_a_nothink: 55/55 last=cedarb|RNNCellResidualWrapper|e58d61fa ok runs=True errs=0 models={'glm-5.3': 107}
+[08:41:52] === e8_k_a_nothink done: 55/55 errors=0 5.9min quota None -> None models={'glm-5.3': 107}
+[08:41:52] === e7_k_a_r1: items=333 todo=333 max_tokens=1500 thinking=None workers=4
+[08:42:32] e7_k_a_r1: 10/333 last=cedar|LSTM|7a8b44a3 ok runs=True errs=0 models={'glm-5.3': 10}
+[08:43:36] e7_k_a_r1: 20/333 last=cedar|LSTM|d35ca0d2 ok runs=True errs=0 models={'glm-5.3': 24}
+[08:44:26] e_run start: 12 jobs, limit=0, workers=4, pid=14704
+[08:44:26] === e7_k_a_r1: items=333 todo=308 max_tokens=1500 thinking=None workers=4
+[08:45:17] e7_k_a_r1: 10/308 last=cedar|gru|9b4be1ac ok runs=True errs=0 models={'glm-5.3': 10}
+[08:46:13] e7_k_a_r1: 20/308 last=cedar|gru|f0aaf69e ok runs=True errs=0 models={'glm-5.3': 28}
+[08:47:28] e7_k_a_r1: 30/308 last=cedarb|non_max_suppression_overlaps|b0c44899 still_invalid runs=False errs=0 models={'glm-5.3': 44}
+[08:47:52] e_run start: 21 jobs, limit=0, workers=6, pid=19788
+[08:47:52] === e7_k_a_r1: items=333 todo=277 max_tokens=1500 thinking=None workers=6
+[08:49:43] e7_k_a_r1: 10/277 last=cedarb|manual_variable_initialization|6988f953 still_invalid runs=False errs=0 models={'glm-5.3': 20}
+[08:51:17] e_run start: 21 jobs, limit=0, workers=4, pid=3840
+[08:51:17] === e7_k_a_r1: items=333 todo=258 max_tokens=1500 thinking=None workers=4
+[08:53:21] e7_k_a_r1: 10/258 last=cedarb|ActivityRegularization|45f9a4ef ok runs=True errs=0 models={'glm-5.3': 24}
+[08:54:11] e7_k_a_r1: 20/258 last=cedarb|ActivityRegularization|cc21f7e3 ok runs=True errs=0 models={'glm-5.3': 36}
+[08:55:33] e7_k_a_r1: 30/258 last=cedarb|AdditiveAttention|6171fa79 ok runs=True errs=0 models={'glm-5.3': 54}
+[08:56:44] e7_k_a_r1: 40/258 last=cedarb|AdditiveAttention|919d6557 still_invalid runs=False errs=0 models={'glm-5.3': 76}
+[08:58:39] e_run start: 11 jobs, limit=0, workers=4, pid=2124
+[08:58:39] === e7_k_a_r1: items=333 todo=214 max_tokens=1500 thinking=None workers=4
+[09:00:51] e7_k_a_r1: 10/214 last=cedarb|AlphaDropout|c66e4d23 ok runs=True errs=0 models={'glm-5.3': 26}
+[09:03:03] e7_k_a_r1: 20/214 last=cedarb|Attention|2fa17b62 still_invalid runs=False errs=0 models={'glm-5.3': 52}
+[09:04:59] e7_k_a_r1: 30/214 last=cedarb|Attention|cf678ee9 still_invalid runs=False errs=0 models={'glm-5.3': 78}
+[09:05:29] e7_k_a_r1: 40/214 last=cedarb|AveragePooling3D|78217cf8 ok runs=True errs=0 models={'glm-5.3': 90}
+[09:07:00] e7_k_a_r1: 50/214 last=cedarb|Dropout|15f69108 still_invalid runs=False errs=0 models={'glm-5.3': 112}
+[09:09:01] e7_k_a_r1: 60/214 last=cedarb|Dropout|8587d9c1 still_invalid runs=False errs=0 models={'glm-5.3': 140}
+[09:10:41] e7_k_a_r1: 70/214 last=cedarb|Dropout|cf359c1a ok runs=True errs=0 models={'glm-5.3': 166}
+[09:12:38] e7_k_a_r1: 80/214 last=cedarb|Layer|0e03b971 still_invalid runs=False errs=0 models={'glm-5.3': 196}
+[09:14:17] e7_k_a_r1: 90/214 last=cedarb|Layer|9cc21be1 still_invalid runs=False errs=0 models={'glm-5.3': 222}
+[09:15:56] e7_k_a_r1: 100/214 last=cedarb|LeakyReLU|0ecfc268 still_invalid runs=False errs=0 models={'glm-5.3': 243}
+[09:17:07] e7_k_a_r1: 110/214 last=cedarb|LeakyReLU|bd7b4c78 ok runs=True errs=0 models={'glm-5.3': 266}
+[09:18:32] e7_k_a_r1: 120/214 last=cedarb|SpatialDropout1D|088b23b2 ok runs=True errs=0 models={'glm-5.3': 288}
+[09:20:30] e7_k_a_r1: 130/214 last=cedarb|SpatialDropout1D|7a14b351 ok runs=True errs=0 models={'glm-5.3': 314}
+[09:22:08] e7_k_a_r1: 140/214 last=cedarb|SpatialDropout1D|a5ddc689 still_invalid runs=False errs=0 models={'glm-5.3': 341}
+[09:23:50] e7_k_a_r1: 150/214 last=cedarb|SpatialDropout2D|30fd696b ok runs=True errs=0 models={'glm-5.3': 365}
+[09:25:54] e7_k_a_r1: 160/214 last=cedarb|SpatialDropout3D|037f7e61 ok runs=True errs=0 models={'glm-5.3': 393}
+[09:27:26] e7_k_a_r1: 170/214 last=cedarb|SpatialDropout3D|83a2dada still_invalid runs=False errs=0 models={'glm-5.3': 419}
+[09:28:40] e7_k_a_r1: 180/214 last=cedarb|UpSampling3D|19064e56 still_invalid runs=False errs=0 models={'glm-5.3': 437}
+[09:29:59] e7_k_a_r1: 190/214 last=cedarb|ZeroPadding1D|2e8200b2 ok runs=True errs=0 models={'glm-5.3': 459}
+[09:31:48] e7_k_a_r1: 200/214 last=cedarb|RNNCellDeviceWrapper|6573b7fa still_invalid runs=False errs=0 models={'glm-5.3': 485}
+[09:34:18] e7_k_a_r1: 210/214 last=cedarb|RNNCellResidualWrapper|93b0709a still_invalid runs=False errs=0 models={'glm-5.3': 515}
+[09:35:11] e7_k_a_r1: 214/214 last=cedarb|RNNCellResidualWrapper|e58d61fa still_invalid runs=False errs=0 models={'glm-5.3': 527}
+[09:35:11] === e7_k_a_r1 done: 214/214 errors=0 36.5min quota None -> None models={'glm-5.3': 527}
+[09:35:13] === e3_f_x_b1500: items=102 todo=102 max_tokens=1500 thinking=None workers=4
+[09:37:33] e3_f_x_b1500: 10/102 last=t|keras_backend_reset_uids|1 refused_after_attempts runs=False errs=0 models={'glm-5.3': 29}
+[09:39:41] e3_f_x_b1500: 20/102 last=t|keras_experimental_SequenceFeatures|1 refused_after_attempts runs=False errs=0 models={'glm-5.3': 59}
+[09:41:29] e3_f_x_b1500: 30/102 last=t|keras_layers_Layer|1 refused_after_attempts runs=False errs=0 models={'glm-5.3': 86}
+[09:43:25] e3_f_x_b1500: 40/102 last=t|keras_layers_SimpleRNNCell|1 refused_after_attempts runs=False errs=0 models={'glm-5.3': 114}
+[09:45:12] e3_f_x_b1500: 50/102 last=t|keras_layers_experimental_SyncBatchNormalization|10 refused_after_attempts runs=False errs=0 models={'glm-5.3': 140}
+[09:46:25] e3_f_x_b1500: 60/102 last=t|keras_metrics_PrecisionAtRecall|10 ok runs=True errs=0 models={'glm-5.3': 159}
+[09:48:17] e3_f_x_b1500: 70/102 last=t|keras_optimizers_Adam|1 refused_after_attempts runs=False errs=0 models={'glm-5.3': 184}
+[09:50:28] e3_f_x_b1500: 80/102 last=t|keras_utils_SequenceEnqueuer|2 refused_after_attempts runs=False errs=0 models={'glm-5.3': 214}
+[09:52:48] e3_f_x_b1500: 90/102 last=t|metrics_MeanTensor|1 refused_after_attempts runs=False errs=0 models={'glm-5.3': 244}
+[09:54:26] e3_f_x_b1500: 100/102 last=t|raw_ops_StringStrip|1 ok runs=True errs=0 models={'glm-5.3': 268}
+[09:54:39] e3_f_x_b1500: 102/102 last=t|raw_ops_SparseFillEmptyRows|2 ok runs=True errs=0 models={'glm-5.3': 274}
+[09:54:40] === e3_f_x_b1500 done: 102/102 errors=0 19.4min quota None -> None models={'glm-5.3': 274}
+[09:54:40] === e7_k_a_r2: items=333 todo=333 max_tokens=1500 thinking=None workers=4
+[09:55:15] e7_k_a_r2: 10/333 last=cedar|LSTM|6b45657a ok runs=True errs=0 models={'glm-5.3': 10}
+[09:56:02] e7_k_a_r2: 20/333 last=cedar|LSTM|f545791d ok runs=True errs=0 models={'glm-5.3': 20}
+[09:57:00] e7_k_a_r2: 30/333 last=cedar|LSTM|fb8f8944 still_invalid runs=False errs=0 models={'glm-5.3': 34}
+[09:57:47] e7_k_a_r2: 40/333 last=cedar|gru|ee630edc ok runs=True errs=0 models={'glm-5.3': 46}
+[09:58:47] e7_k_a_r2: 50/333 last=cedar|AveragePooling2D|cea5c170 ok runs=True errs=0 models={'glm-5.3': 60}
+[10:00:21] e7_k_a_r2: 60/333 last=cedarb|manual_variable_initialization|3b4ca7e0 ok runs=True errs=0 models={'glm-5.3': 80}
+[10:02:30] e7_k_a_r2: 70/333 last=cedarb|manual_variable_initialization|8f917bad still_invalid runs=False errs=0 models={'glm-5.3': 108}
+[10:04:25] e7_k_a_r2: 80/333 last=cedarb|manual_variable_initialization|c94af282 still_invalid runs=False errs=0 models={'glm-5.3': 134}
+[10:05:13] e7_k_a_r2: 90/333 last=cedarb|ActivityRegularization|9166face ok runs=True errs=0 models={'glm-5.3': 148}
+[10:06:05] e7_k_a_r2: 100/333 last=cedarb|AdditiveAttention|25c6754b ok runs=True errs=0 models={'glm-5.3': 158}
+[10:07:23] e7_k_a_r2: 110/333 last=cedarb|AdditiveAttention|852af9d8 ok runs=True errs=0 models={'glm-5.3': 176}
+[10:09:41] e7_k_a_r2: 120/333 last=cedarb|AlphaDropout|2a754f7f still_invalid runs=False errs=0 models={'glm-5.3': 200}
+[10:11:38] e7_k_a_r2: 130/333 last=cedarb|AlphaDropout|c66e4d23 still_invalid runs=False errs=0 models={'glm-5.3': 226}
+[10:13:39] e7_k_a_r2: 140/333 last=cedarb|Attention|5345d4d8 ok runs=True errs=0 models={'glm-5.3': 256}
+[10:15:21] e7_k_a_r2: 150/333 last=cedarb|Attention|f9e6fefc ok runs=True errs=0 models={'glm-5.3': 278}
+[10:16:01] e7_k_a_r2: 160/333 last=cedarb|AveragePooling3D|f2418cc9 ok runs=True errs=0 models={'glm-5.3': 290}
+[10:17:48] e7_k_a_r2: 170/333 last=cedarb|Dropout|17ad4487 still_invalid runs=False errs=0 models={'glm-5.3': 312}
+[10:19:34] e7_k_a_r2: 180/333 last=cedarb|Dropout|9f617a0b ok runs=True errs=0 models={'glm-5.3': 336}
+[10:20:42] e7_k_a_r2: 190/333 last=cedarb|Dropout|cf359c1a ok runs=True errs=0 models={'glm-5.3': 358}
+[10:23:16] e7_k_a_r2: 200/333 last=cedarb|Layer|122fc5be still_invalid runs=False errs=0 models={'glm-5.3': 388}
+[10:25:00] e7_k_a_r2: 210/333 last=cedarb|Layer|c6ce4545 ok runs=True errs=0 models={'glm-5.3': 412}
+[10:27:00] e7_k_a_r2: 220/333 last=cedarb|LeakyReLU|280c5647 ok runs=True errs=0 models={'glm-5.3': 438}
+[10:28:25] e7_k_a_r2: 230/333 last=cedarb|LeakyReLU|c878545a ok runs=True errs=0 models={'glm-5.3': 462}
+[10:30:28] e7_k_a_r2: 240/333 last=cedarb|SpatialDropout1D|088b23b2 ok runs=True errs=0 models={'glm-5.3': 487}
+[10:32:06] e7_k_a_r2: 250/333 last=cedarb|SpatialDropout1D|7a14b351 ok runs=True errs=0 models={'glm-5.3': 509}
+[10:34:15] e7_k_a_r2: 260/333 last=cedarb|SpatialDropout1D|a727588b still_invalid runs=False errs=0 models={'glm-5.3': 537}
+[10:36:17] e7_k_a_r2: 270/333 last=cedarb|SpatialDropout2D|41d1702d still_invalid runs=False errs=0 models={'glm-5.3': 566}
+[10:38:52] e7_k_a_r2: 280/333 last=cedarb|SpatialDropout2D|bb7b12ee still_invalid runs=False errs=0 models={'glm-5.3': 595}
+[10:40:20] e7_k_a_r2: 290/333 last=cedarb|ThresholdedReLU|0b4c7754 ok runs=True errs=0 models={'glm-5.3': 617}
+[10:41:53] e7_k_a_r2: 300/333 last=cedarb|UpSampling3D|19064e56 ok runs=True errs=0 models={'glm-5.3': 635}
+[10:43:04] e7_k_a_r2: 310/333 last=cedarb|ZeroPadding1D|844d213b ok runs=True errs=0 models={'glm-5.3': 653}
+[10:45:02] e7_k_a_r2: 320/333 last=cedarb|RNNCellDeviceWrapper|6e127758 still_invalid runs=False errs=0 models={'glm-5.3': 677}
+[10:47:26] e7_k_a_r2: 330/333 last=cedarb|RNNCellResidualWrapper|941cf225 still_invalid runs=False errs=0 models={'glm-5.3': 705}
+[10:48:18] e7_k_a_r2: 333/333 last=cedarb|RNNCellResidualWrapper|e58d61fa still_invalid runs=False errs=0 models={'glm-5.3': 714}
+[10:48:19] === e7_k_a_r2 done: 333/333 errors=0 53.6min quota None -> None models={'glm-5.3': 714}
+[10:48:25] === e2_k_a_seq: items=1 todo=1 max_tokens=1500 thinking=None workers=4
+[10:49:18] e2_k_a_seq: 1/1 last=cedarb|AveragePooling3D|9e8e4f1d still_invalid runs=False errs=0 models={'glm-5.3': 3}
+[10:49:18] === e2_k_a_seq done: 1/1 errors=0 0.9min quota None -> None models={'glm-5.3': 3}
+[10:50:23] === e2_f_a_seq: items=10 todo=10 max_tokens=1500 thinking=None workers=4
+[10:52:41] e2_f_a_seq: 10/10 last=t|metrics_kl_divergence|10 still_invalid runs=False errs=0 models={'glm-5.3': 24}
+[10:52:42] === e2_f_a_seq done: 10/10 errors=0 2.3min quota None -> None models={'glm-5.3': 24}
+[10:52:42] === e2_t_a_seq: items=0 todo=0 max_tokens=1500 thinking=None workers=4
+[10:52:42] === e1_k_c_b1500: items=60 todo=60 max_tokens=1500 thinking=None workers=4
+[10:55:32] e1_k_c_b1500: 10/60 last=cedarb|ActivityRegularization|cf2576b0 refused_after_attempts runs=False errs=0 models={'glm-5.3': 30}
+[10:57:50] e1_k_c_b1500: 20/60 last=cedarb|Attention|b1181608 refused_after_attempts runs=False errs=0 models={'glm-5.3': 60}
+[10:59:29] e1_k_c_b1500: 30/60 last=cedarb|InputSpec|74d8c080 refused_after_attempts runs=False errs=0 models={'glm-5.3': 86}
+[11:01:44] e1_k_c_b1500: 40/60 last=cedarb|SpatialDropout1D|0aeebc62 refused_after_attempts runs=False errs=0 models={'glm-5.3': 116}
+[11:03:45] e1_k_c_b1500: 50/60 last=cedarb|ThresholdedReLU|06aca5cb refused_after_attempts runs=False errs=0 models={'glm-5.3': 146}
+[11:05:30] e1_k_c_b1500: 60/60 last=cedarb|RNNCellResidualWrapper|93b0709a refused_after_attempts runs=False errs=0 models={'glm-5.3': 172}
+[11:05:30] === e1_k_c_b1500 done: 60/60 errors=0 12.8min quota None -> (669, 28000, 24976, 140000) models={'glm-5.3': 172}
+[11:05:31] === e1_f_c_b1500: items=30 todo=30 max_tokens=1500 thinking=None workers=4
+[11:09:10] e1_f_c_b1500: 10/30 last=t|keras_layers_LocallyConnected2D|1 refused_after_attempts runs=False errs=0 models={'glm-5.3': 30}
+[11:11:13] e1_f_c_b1500: 20/30 last=t|keras_metrics_MeanRelativeError|2 refused_after_attempts runs=False errs=0 models={'glm-5.3': 56}
+[11:13:13] e1_f_c_b1500: 30/30 last=t|optimizers_get|1 refused_after_attempts runs=False errs=0 models={'glm-5.3': 80}
+[11:13:13] === e1_f_c_b1500 done: 30/30 errors=0 7.7min quota (669, 28000, 24976, 140000) -> (1098, 28000, 25404, 140000) models={'glm-5.3': 80}
+[11:13:13] === e8_k_a_nothink: items=333 todo=0 max_tokens=1500 thinking=disabled workers=4
+[11:13:19] === e3_k_x_b1500: items=292 todo=0 max_tokens=1500 thinking=None workers=4
+[11:13:20] === e3_t_x_b1500: items=2 todo=0 max_tokens=1500 thinking=None workers=4
+[11:13:20] === e7_k_a_r1: items=333 todo=0 max_tokens=1500 thinking=None workers=4
+[11:13:22] === e3_f_x_b1500: items=102 todo=0 max_tokens=1500 thinking=None workers=4
+[11:13:22] === e7_k_a_r2: items=333 todo=0 max_tokens=1500 thinking=None workers=4
+[11:13:28] === e2_k_a_seq: items=1 todo=0 max_tokens=1500 thinking=None workers=4
+[11:14:33] === e2_f_a_seq: items=10 todo=0 max_tokens=1500 thinking=None workers=4
+[11:14:33] === e2_t_a_seq: items=0 todo=0 max_tokens=1500 thinking=None workers=4
+[11:14:33] === e1_k_c_b1500: items=60 todo=0 max_tokens=1500 thinking=None workers=4
+[11:14:33] === e1_f_c_b1500: items=30 todo=0 max_tokens=1500 thinking=None workers=4
+[11:14:33] === e8_k_a_nothink: items=333 todo=0 max_tokens=1500 thinking=disabled workers=4
+[11:14:33] === e3_k_x_b1500: items=292 todo=0 max_tokens=1500 thinking=None workers=4
+[11:14:33] === e3_t_x_b1500: items=2 todo=0 max_tokens=1500 thinking=None workers=4
+[11:14:33] e_run end

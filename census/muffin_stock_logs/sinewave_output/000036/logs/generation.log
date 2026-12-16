@@ -1,0 +1,73 @@
+[ERROR] Fail when generating model with tensorflow
+Traceback (most recent call last):
+  File "<TOOLS>/py36\lib\site-packages\tensorflow\python\framework\ops.py", line 1864, in _create_c_op
+    c_op = c_api.TF_FinishOperation(op_desc)
+tensorflow.python.framework.errors_impl.InvalidArgumentError: Dimensions must be equal, but are 3 and 1 for '16_dot_normal/MatMul' (op: 'BatchMatMulV2') with input shapes: [?,5,3,4], [?,3,1,1].
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File ".\tools\Muffin\src\cases_generation\generate_one.py", line 88, in <module>
+    model = __generate_model(flags.json_path, (flags.weight_minv, flags.weight_maxv))
+  File ".\tools\Muffin\src\cases_generation\generate_one.py", line 53, in __generate_model
+    layer_dict[layer_id] = layer(inbound_layers[0] if len(inbound_layers) == 1 else inbound_layers)  # 对layers进行连接
+  File "<TOOLS>/py36\lib\site-packages\keras\engine\base_layer.py", line 457, in __call__
+    output = self.call(inputs, **kwargs)
+  File "<TOOLS>/py36\lib\site-packages\keras\layers\merge.py", line 161, in call
+    return self._merge_function(inputs)
+  File "<TOOLS>/py36\lib\site-packages\keras\layers\merge.py", line 494, in _merge_function
+    output = K.batch_dot(x1, x2, axes)
+  File "<TOOLS>/py36\lib\site-packages\keras\backend\tensorflow_backend.py", line 1171, in batch_dot
+    out = tf.matmul(x, y, adjoint_a=adj_x, adjoint_b=adj_y)
+  File "<TOOLS>/py36\lib\site-packages\tensorflow\python\util\dispatch.py", line 180, in wrapper
+    return target(*args, **kwargs)
+  File "<TOOLS>/py36\lib\site-packages\tensorflow\python\ops\math_ops.py", line 2609, in matmul
+    return batch_mat_mul_fn(a, b, adj_x=adjoint_a, adj_y=adjoint_b, name=name)
+  File "<TOOLS>/py36\lib\site-packages\tensorflow\python\ops\gen_math_ops.py", line 1805, in batch_mat_mul_v2
+    "BatchMatMulV2", x=x, y=y, adj_x=adj_x, adj_y=adj_y, name=name)
+  File "<TOOLS>/py36\lib\site-packages\tensorflow\python\framework\op_def_library.py", line 788, in _apply_op_helper
+    op_def=op_def)
+  File "<TOOLS>/py36\lib\site-packages\tensorflow\python\util\deprecation.py", line 507, in new_func
+    return func(*args, **kwargs)
+  File "<TOOLS>/py36\lib\site-packages\tensorflow\python\framework\ops.py", line 3616, in create_op
+    op_def=op_def)
+  File "<TOOLS>/py36\lib\site-packages\tensorflow\python\framework\ops.py", line 2027, in __init__
+    control_input_ops)
+  File "<TOOLS>/py36\lib\site-packages\tensorflow\python\framework\ops.py", line 1867, in _create_c_op
+    raise ValueError(str(e))
+ValueError: Dimensions must be equal, but are 3 and 1 for '16_dot_normal/MatMul' (op: 'BatchMatMulV2') with input shapes: [?,5,3,4], [?,3,1,1].
+
+
+[ERROR] Fail when generating model with cntk
+Traceback (most recent call last):
+  File ".\tools\Muffin\src\cases_generation\generate_other.py", line 78, in <module>
+    switch_backend(flags.backend)  # 切换后端
+  File ".\tools\Muffin\utils\utils.py", line 52, in switch_backend
+    try_set_default_device(gpu(0))
+  File "<TOOLS>/py36-venv-cntk\lib\site-packages\cntk\internal\swig_helper.py", line 69, in wrapper
+    result = f(*args, **kwds)
+  File "<TOOLS>/py36-venv-cntk\lib\site-packages\cntk\device.py", line 96, in gpu
+    return cntk_py.DeviceDescriptor.gpu_device(device_id)
+ValueError: Specified GPU device id (0) is invalid.
+
+[CALL STACK]
+    > CNTK::Parameter::  SetValue
+    - CNTK::DeviceDescriptor::  GPUDevice
+    - PyInit__cntk_py
+    - PyCFunction_FastCallDict
+    - PyObject_GetAttr
+    - PyEval_EvalFrameDefault
+    - PyObject_Free
+    - PyCompile_OpcodeStackEffect
+    - PyObject_IsSubclass
+    - PyEval_EvalFrameDefault
+    - PyObject_Free
+    - PyObject_GetAttr
+    - PyEval_EvalFrameDefault
+    - PyObject_GetAttr
+    - PyEval_EvalFrameDefault
+    - PyObject_Free
+
+
+
+

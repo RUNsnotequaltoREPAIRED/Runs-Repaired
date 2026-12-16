@@ -1,0 +1,41 @@
+[ERROR] Crash when training model with theano
+Traceback (most recent call last):
+  File ".\tools\Muffin\src\incons_detection\train.py", line 236, in <module>
+    __get_gradients(model, input_objects_names, ins, ins_value, layers_outputs_value, y, flags.gradients_dir, flags.model_info_path)
+  File ".\tools\Muffin\src\incons_detection\train.py", line 106, in __get_gradients
+    K.gradients(model.total_loss, layer_outputs)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\keras\backend\theano_backend.py", line 1397, in function
+    return Function(inputs, outputs, updates=updates, **kwargs)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\keras\backend\theano_backend.py", line 1383, in __init__
+    **kwargs)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\compile\function.py", line 317, in function
+    output_keys=output_keys)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\compile\pfunc.py", line 486, in pfunc
+    output_keys=output_keys)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\compile\function_module.py", line 1839, in orig_function
+    name=name)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\compile\function_module.py", line 1519, in __init__
+    optimizer_profile = optimizer(fgraph)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\gof\opt.py", line 108, in __call__
+    return self.optimize(fgraph)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\gof\opt.py", line 97, in optimize
+    ret = self.apply(fgraph, *args, **kwargs)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\gof\opt.py", line 251, in apply
+    sub_prof = optimizer.optimize(fgraph)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\gof\opt.py", line 97, in optimize
+    ret = self.apply(fgraph, *args, **kwargs)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\gof\opt.py", line 2143, in apply
+    nb += self.process_node(fgraph, node)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\gof\opt.py", line 2039, in process_node
+    lopt, node)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\gof\opt.py", line 1933, in warn_inplace
+    return NavigatorOptimizer.warn(exc, nav, repl_pairs, local_opt, node)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\gof\opt.py", line 1919, in warn
+    raise exc
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\gof\opt.py", line 2034, in process_node
+    replacements = lopt.transform(node)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\theano\tensor\nnet\opt.py", line 500, in local_abstractconv_check
+    node.op.__class__.__name__)
+theano.gof.opt.LocalMetaOptimizerSkipAssertionError: AbstractConv2d_gradInputs Theano optimization failed: there is no implementation available supporting the requested options. Did you exclude both "conv_dnn" and "conv_gemm" from the optimizer? If on GPU, is cuDNN available and does the GPU support it? If on CPU, do you have a BLAS library installed Theano can link against? On the CPU we do not support float16.
+
+

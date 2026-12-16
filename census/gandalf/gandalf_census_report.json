@@ -1,0 +1,3518 @@
+{
+ "history_medium_cifar10/meta/tf/0.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.1s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/1.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/10.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/100.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/101.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/102.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/103.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/104.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/105.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/106.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/107.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/108.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/109.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/11.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/110.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/111.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/112.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/113.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/114.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/115.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/116.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/117.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/118.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/119.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/12.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/120.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/121.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/122.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/123.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/124.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/125.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/126.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/127.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/128.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/129.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/13.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/130.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/131.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/132.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/133.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/134.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/135.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/136.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/137.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/138.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/139.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/14.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/140.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/141.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/142.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/143.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.5s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/144.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/145.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/146.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/147.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/148.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/149.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/15.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/150.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/151.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/152.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/153.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/154.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/155.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/156.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/157.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/158.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/159.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/16.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/160.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/161.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/162.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/163.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/164.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/165.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/166.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/167.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/168.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/169.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/17.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/170.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/171.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/172.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/173.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/174.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/175.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/176.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/177.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/178.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/179.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/18.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/180.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/181.json": {
+  "status": "build_fail",
+  "out": "  • kwargs=<class 'inspect._empty'>"
+ },
+ "history_medium_cifar10/meta/tf/182.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/183.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/184.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/185.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/186.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/187.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/188.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/189.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/19.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/190.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/191.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/192.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/193.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/194.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/195.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/196.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/197.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/198.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/199.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/2.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/20.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/200.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/201.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/202.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/203.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/204.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/205.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/206.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/207.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/208.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/209.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/21.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/210.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/211.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/212.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/213.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/214.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/215.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/216.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/217.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/218.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/219.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/22.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/220.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/221.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/222.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/223.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/224.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/225.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/226.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/227.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/228.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/229.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/23.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/230.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/231.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/232.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/233.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/234.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/235.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/236.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/237.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/238.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/239.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/24.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/240.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/241.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/242.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/243.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/244.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/245.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/246.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/247.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/248.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/249.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/25.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/250.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/251.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/252.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/253.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/254.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/255.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/256.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/257.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/258.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/259.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/26.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/260.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/261.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/262.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/263.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/264.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/265.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/266.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/267.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/268.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/269.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/27.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/270.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/271.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/272.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/273.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/274.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/275.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/276.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/277.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/278.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/279.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/28.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/280.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/281.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/282.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/283.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/284.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/285.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/286.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/287.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/288.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/289.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/29.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/290.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/291.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/292.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/293.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/3.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/30.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/31.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/32.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/33.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/34.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/35.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/36.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/37.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.5s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/38.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/39.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/4.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/40.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/41.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/42.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/43.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/44.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/45.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/46.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/47.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/48.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/49.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/5.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/50.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/51.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/52.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/53.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/54.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/55.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/56.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/57.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/58.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/59.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/6.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/60.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/61.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/62.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/63.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/64.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/65.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/66.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/67.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/68.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/69.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/7.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/70.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/71.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/72.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/73.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/74.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/75.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/76.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/77.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/78.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/79.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/8.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/80.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/81.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/82.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/83.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/84.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/85.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/86.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/87.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/88.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/89.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/9.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/90.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/91.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/92.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/93.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/94.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/95.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/96.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/97.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/98.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_medium_cifar10/meta/tf/99.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/0.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/1.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/10.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/100.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/101.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/102.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/103.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/104.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/105.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/106.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/107.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/108.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/109.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/11.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/110.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/111.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/112.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/113.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/114.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/115.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/116.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/117.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/118.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/119.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/12.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/120.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/121.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/122.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/123.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/124.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/125.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/126.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/127.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/128.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/129.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/13.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/130.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/131.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/132.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/133.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/14.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/15.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/16.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/17.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/18.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/19.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/2.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/20.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/21.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/22.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/23.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/24.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/25.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/26.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/27.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/28.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/29.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/3.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/30.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/31.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/32.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/33.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/34.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/35.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/36.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/37.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/38.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/39.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/4.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/40.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/41.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/42.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/43.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/44.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/45.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/46.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/47.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/48.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/49.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/5.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/50.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/51.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/52.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/53.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/54.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/55.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/56.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/57.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/58.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/59.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/6.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/60.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/61.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/62.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/63.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/64.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/65.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/66.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/67.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/68.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/69.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/7.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/70.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/71.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/72.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/73.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/74.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/75.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/76.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/77.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/78.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/79.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/8.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/80.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/81.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/82.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/83.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/84.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/85.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/86.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/87.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/88.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/89.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/9.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/90.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/91.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/92.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/93.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/94.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/95.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/96.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/97.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/98.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar10/meta/tf/99.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/0.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/1.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/10.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/100.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/101.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/102.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/103.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/104.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/105.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/106.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/107.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/108.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/109.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/11.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/110.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/111.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/112.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/113.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/114.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/115.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/116.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/117.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/118.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/119.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/12.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/120.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/121.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.4s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/122.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/13.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.3s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/14.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/15.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/16.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/17.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/18.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/19.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/2.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/20.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/21.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/22.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/23.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/24.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/25.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/26.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/27.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/28.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/29.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/3.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/30.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/31.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/32.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/33.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/34.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/35.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/36.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/37.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.4s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/38.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/39.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/4.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/40.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/41.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/42.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/43.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/44.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/45.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/46.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/47.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/48.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/49.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/5.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/50.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/51.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/52.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/53.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.4s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/54.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/55.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/56.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/57.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/58.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/59.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/6.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/60.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/61.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/62.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/63.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/64.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/65.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/66.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/67.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/68.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/69.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/7.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/70.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/71.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/72.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/73.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/74.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/75.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/76.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/77.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.4s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/78.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/79.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/8.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/80.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/81.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.1s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/82.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/83.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/84.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/85.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/86.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/87.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.1s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/88.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/89.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/9.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/90.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/91.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/92.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/93.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/94.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/95.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/96.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/97.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/98.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.0s fwd=0.0s"
+ },
+ "history_new_cifar100/meta/tf/99.json": {
+  "status": "ok",
+  "out": "[1, 100] build=0.1s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/0.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/1.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/10.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/100.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/101.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/102.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/103.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/104.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/105.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/106.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/107.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/108.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/109.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/11.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/110.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/111.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/112.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/113.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/114.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/115.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/116.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/117.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/118.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/119.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/12.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/120.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/13.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/14.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/15.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/16.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/17.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/18.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/19.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/2.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/20.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/21.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/22.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/23.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/24.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/25.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/26.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/27.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/28.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/29.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/3.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/30.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/31.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/32.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/33.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/34.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/35.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/36.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/37.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/38.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/39.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/4.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/40.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/41.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/42.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/43.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/44.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/45.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/46.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/47.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/48.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/49.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/5.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/50.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/51.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/52.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/53.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/54.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/55.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/56.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/57.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/58.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/59.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/6.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/60.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/61.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/62.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/63.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/64.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/65.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/66.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/67.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/68.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/69.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/7.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/70.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/71.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/72.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/73.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/74.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/75.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/76.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/77.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/78.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/79.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/8.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/80.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/81.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/82.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/83.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/84.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/85.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/86.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/87.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/88.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/89.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/9.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/90.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/91.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/92.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/93.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/94.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/95.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/96.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/97.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/98.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_fashion_mnist/meta/tf/99.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/0.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/1.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/10.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/100.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/101.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/102.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/103.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/104.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/105.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/106.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/107.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/108.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/109.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/11.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/110.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/111.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/112.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/113.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/114.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/115.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/116.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/117.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/118.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/119.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/12.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/120.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/121.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/122.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/13.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.5s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/14.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/15.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/16.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/17.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/18.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/19.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/2.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/20.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/21.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/22.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/23.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/24.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/25.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/26.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/27.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/28.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/29.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/3.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/30.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/31.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/32.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/33.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/34.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/35.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/36.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.5s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/37.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/38.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/39.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/4.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/40.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/41.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/42.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/43.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/44.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/45.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/46.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/47.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/48.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/49.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/5.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/50.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/51.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/52.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/53.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/54.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/55.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/56.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/57.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/58.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/59.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.5s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/6.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/60.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/61.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/62.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/63.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/64.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/65.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/66.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/67.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/68.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/69.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/7.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/70.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/71.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/72.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/73.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/74.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/75.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/76.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/77.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/78.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/79.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/8.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/80.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/81.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/82.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/83.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/84.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/85.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/86.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/87.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/88.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/89.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/9.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/90.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/91.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/92.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/93.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/94.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/95.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/96.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/97.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/98.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_mnist/meta/tf/99.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/0.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/1.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/10.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/11.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/12.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/13.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/14.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/15.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/16.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/17.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/18.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/19.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/2.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/20.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/21.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/22.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/23.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/24.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/25.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/26.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/27.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/28.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/29.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/3.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/30.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/31.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/32.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/33.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/34.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/35.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/36.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/37.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.1s"
+ },
+ "history_new_random_mnist/meta/tf/38.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/39.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/4.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/40.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/41.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/42.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/43.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/44.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/45.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/46.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/47.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/48.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/49.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/5.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/50.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/51.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/52.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/53.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/54.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/55.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/56.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/57.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/58.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/59.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/6.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/60.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/61.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/62.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/63.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/64.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/65.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/66.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/67.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/68.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/69.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/7.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/70.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/71.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/72.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/73.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/74.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/75.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/76.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/77.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/78.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/79.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/8.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/80.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/81.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.4s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/82.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/83.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ },
+ "history_new_random_mnist/meta/tf/9.json": {
+  "status": "ok",
+  "out": "[1, 10] build=0.0s fwd=0.0s"
+ }
+}

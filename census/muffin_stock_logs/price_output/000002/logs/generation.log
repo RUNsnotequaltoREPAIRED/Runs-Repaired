@@ -1,0 +1,33 @@
+[ERROR] Fail when generating model with cntk
+Traceback (most recent call last):
+  File ".\tools\Muffin\src\cases_generation\generate_other.py", line 78, in <module>
+    switch_backend(flags.backend)  # 切换后端
+  File ".\tools\Muffin\utils\utils.py", line 52, in switch_backend
+    try_set_default_device(gpu(0))
+  File "<TOOLS>/py36-venv-cntk\lib\site-packages\cntk\internal\swig_helper.py", line 69, in wrapper
+    result = f(*args, **kwds)
+  File "<TOOLS>/py36-venv-cntk\lib\site-packages\cntk\device.py", line 96, in gpu
+    return cntk_py.DeviceDescriptor.gpu_device(device_id)
+ValueError: Specified GPU device id (0) is invalid.
+
+[CALL STACK]
+    > CNTK::Parameter::  SetValue
+    - CNTK::DeviceDescriptor::  GPUDevice
+    - PyInit__cntk_py
+    - PyCFunction_FastCallDict
+    - PyObject_GetAttr
+    - PyEval_EvalFrameDefault
+    - PyObject_Free
+    - PyCompile_OpcodeStackEffect
+    - PyObject_IsSubclass
+    - PyEval_EvalFrameDefault
+    - PyObject_Free
+    - PyObject_GetAttr
+    - PyEval_EvalFrameDefault
+    - PyObject_GetAttr
+    - PyEval_EvalFrameDefault
+    - PyObject_Free
+
+
+
+

@@ -1,0 +1,25 @@
+% Table 2 of the paper (hand-built). Numbers verified against the census records under
+% census/ (LEMON, Muffin, TitanFuzz, GANDALF) and rules/constraint_quality_attribution.json (CEDAR).
+\begin{table*}[htbp]\scriptsize
+\caption{Differential census of five corpus sources; \emph{apparent-invalid} vs.\
+\emph{cross-version invalid} (source-valid \emph{and} target-failing) as defined in
+\S\ref{sec:problem-invalid} --- the population a repair pipeline should be allowed
+to touch. TitanFuzz's two halves count as one source. Rates are of the row's corpus
+(the $N$ in the Corpus column) unless a cell shows its own base as a fraction;
+stacked entries list each half (GANDALF) or each run (CEDAR: the curated re-run and
+the full Phase-B run).}
+\label{tab:census}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}p{2.9cm} p{1.8cm} r r p{5.5cm}@{}}\toprule
+Source & Corpus & Apparent & Cross-version & Dominant mechanism \\ \midrule
+LEMON~\cite{wang2020lemon} & 348 rebuilt specs & 253 (72.7\%) & \begin{tabular}[t]{r}251/346\\ (72.5\%)\end{tabular} & legacy-artifact loading, wholesale-recoverable: spec re-instantiation (346/346 parseable; multisets and weights preserved) \\
+Muffin~\cite{gu2022muffin} & 290 models (stock re-run) & \begin{tabular}[t]{r}198/232\\ (85.3\%)\end{tabular}$^{\dag}$ & \begin{tabular}[t]{r}151/179\\ (84.4\%)\end{tabular} & layer-face removal and legacy nesting: 113 contain a class Keras~3 removed (\texttt{LocallyConnected1D/2D}, \texttt{ThresholdedReLU}), 38 a wrapper whose nested config the loader no longer resolves \\
+CEDAR / DocTer~\cite{xie2024cedar,xie2022docter}\newline (embedded generator) & 489 + 1{,}472 seeds & \begin{tabular}[t]{r}53 (10.8\%)\\ 333 (22.6\%)\end{tabular} & \begin{tabular}[t]{r}331/333\\ (99.4\%)\end{tabular}$^{\ddag}$ & parameter-face tightening: layout flags, restored defaults, renamed aliases, enforced value domains \\
+TitanFuzz-tf~\cite{deng2023titanfuzz} & 3{,}972 scripts (both versions) & 283 (7.1\%) & 231 (5.8\%) & module-face migration: moved/deleted modules, did-you-mean renames; 52 artifacts excluded \\
+TitanFuzz-torch~\cite{deng2023titanfuzz} & 6{,}317 scripts (6{,}267 on both) & 591 (9.4\%) & \begin{tabular}[t]{r}66/6{,}267\\ (1.05\%)\end{tabular} & deprecations with official migration directives; 517 corpus-inherent (8.2\% of the 6{,}267) \\
+GANDALF~\cite{liu2023gandalf} & 1{,}758 specs (879 TF + 879 torch) & \begin{tabular}[t]{r}1/879 (0.1\%)\\ 32/879 (3.6\%)\end{tabular} & \textbf{0} & none: differential corpus by construction \\
+\bottomrule
+\end{tabular}
+
+\raggedright\scriptsize $^{\dag}$Of 290 generated models the stock pipeline's TensorFlow backend brings 179 through both stock phases (58 fail at generation, 25 crash in detection training, 28 incomplete); the 232 with a stock artifact form the apparent base, the 179 the cross-version base. Of LEMON's 348 rebuilt specs, 346 load under the source; the other 2 are truncated artifacts that fail on both ends. $^{\ddag}$Confirmed valid under TF~2.1 by source-side replay (2 items time out). CEDAR's stacked lines are the hand-curated EAGLE constraint set (489 seeds) and the Phase-B census (1{,}472 seeds: 1{,}296 auto-extracted and a 176-seed subset of the curated set); the 53 curated-set invalids fall inside the 333, not additional (\S\ref{sec:census-constraint}). All five sources were re-executed by us under pinned environments (\S\ref{sec:design}).
+\end{table*}

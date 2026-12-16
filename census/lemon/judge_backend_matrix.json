@@ -1,0 +1,1366 @@
+[
+ {
+  "backend": "cntk",
+  "file": "alexnet-cifar10_origin.h5",
+  "family": "alexnet-cifar10_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "densenet121-imagenet_origin.h5",
+  "family": "densenet121-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "inception.v3-imagenet_origin.h5",
+  "family": "inception.v3-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "lenet5-fashion-mnist_origin.h5",
+  "family": "lenet5-fashion-mnist_origin",
+  "ok": null,
+  "reason": "rc=3228369022 WARNING: Detected asymmetric padding issue with lowerPad != higherPad, not supported by MKL. Switching to GEMM convolution engine. ",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "lenet5-mnist_origin.h5",
+  "family": "lenet5-mnist_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "lstm0-sinewave_origin.h5",
+  "family": "lstm0-sinewave_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "lstm2-price_origin.h5",
+  "family": "lstm2-price_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "mobilenet.1.00.224-imagenet_origin.h5",
+  "family": "mobilenet.1.00.224-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "resnet50-imagenet_origin.h5",
+  "family": "resnet50-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "vgg16-imagenet_origin.h5",
+  "family": "vgg16-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "vgg19-imagenet_origin.h5",
+  "family": "vgg19-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "xception-imagenet_origin.h5",
+  "family": "xception-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "alexnet-cifar10_origin.h5",
+  "family": "alexnet-cifar10_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "alexnet-cifar10_origin_ARem.h5",
+  "family": "alexnet-cifar10_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "alexnet-cifar10_origin_ARem~LC2.h5",
+  "family": "alexnet-cifar10_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "lenet5-mnist_origin.h5",
+  "family": "lenet5-mnist_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "lenet5-mnist_origin_ARem.h5",
+  "family": "lenet5-mnist_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "lenet5-mnist_origin_ARem~LC2.h5",
+  "family": "lenet5-mnist_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "lenet5-fashion-mnist_origin.h5",
+  "family": "lenet5-fashion-mnist_origin",
+  "ok": null,
+  "reason": "rc=3228369022 WARNING: Detected asymmetric padding issue with lowerPad != higherPad, not supported by MKL. Switching to GEMM convolution engine. ",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "lenet5-fashion-mnist_origin_ARem.h5",
+  "family": "lenet5-fashion-mnist_origin",
+  "ok": null,
+  "reason": "rc=3228369022 WARNING: Detected asymmetric padding issue with lowerPad != higherPad, not supported by MKL. Switching to GEMM convolution engine. ",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "lenet5-fashion-mnist_origin_ARem~GF1.h5",
+  "family": "lenet5-fashion-mnist_origin",
+  "ok": null,
+  "reason": "rc=3228369022 WARNING: Detected asymmetric padding issue with lowerPad != higherPad, not supported by MKL. Switching to GEMM convolution engine. ",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "lstm0-sinewave_origin.h5",
+  "family": "lstm0-sinewave_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "lstm0-sinewave_origin_GF.h5",
+  "family": "lstm0-sinewave_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "lstm0-sinewave_origin_LA.h5",
+  "family": "lstm0-sinewave_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "lstm2-price_origin.h5",
+  "family": "lstm2-price_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "lstm2-price_origin_GF.h5",
+  "family": "lstm2-price_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "lstm2-price_origin_LA.h5",
+  "family": "lstm2-price_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "densenet121-imagenet_origin.h5",
+  "family": "densenet121-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "densenet121-imagenet_origin_ARem.h5",
+  "family": "densenet121-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "densenet121-imagenet_origin_ARep.h5",
+  "family": "densenet121-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "mobilenet.1.00.224-imagenet_origin.h5",
+  "family": "mobilenet.1.00.224-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "mobilenet.1.00.224-imagenet_origin_ARem.h5",
+  "family": "mobilenet.1.00.224-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "mobilenet.1.00.224-imagenet_origin_ARem~ARep1.h5",
+  "family": "mobilenet.1.00.224-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "resnet50-imagenet_origin.h5",
+  "family": "resnet50-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "resnet50-imagenet_origin_ARem.h5",
+  "family": "resnet50-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "resnet50-imagenet_origin_ARep.h5",
+  "family": "resnet50-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "inception.v3-imagenet_origin.h5",
+  "family": "inception.v3-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "inception.v3-imagenet_origin_ARem.h5",
+  "family": "inception.v3-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "inception.v3-imagenet_origin_ARep.h5",
+  "family": "inception.v3-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "xception-imagenet_origin.h5",
+  "family": "xception-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "xception-imagenet_origin_ARem.h5",
+  "family": "xception-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "xception-imagenet_origin_ARem~NAI1.h5",
+  "family": "xception-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "vgg16-imagenet_origin.h5",
+  "family": "vgg16-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "vgg16-imagenet_origin_ARem.h5",
+  "family": "vgg16-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "vgg16-imagenet_origin_ARep.h5",
+  "family": "vgg16-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "vgg19-imagenet_origin.h5",
+  "family": "vgg19-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "vgg19-imagenet_origin_ARem.h5",
+  "family": "vgg19-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "vgg19-imagenet_origin_ARem~LS3.h5",
+  "family": "vgg19-imagenet_origin",
+  "ok": null,
+  "reason": "rc=3228369022   warnings.warn('No training configuration found in save file: '",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "lenet5-fashion-mnist_origin0-ARem1.h5",
+  "family": "lenet5-fashion-mnist_origin0",
+  "ok": null,
+  "reason": "rc=3228369022 WARNING: Detected asymmetric padding issue with lowerPad != higherPad, not supported by MKL. Switching to GEMM convolution engine. ",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "lenet5-fashion-mnist_origin0-ARep1.h5",
+  "family": "lenet5-fashion-mnist_origin0",
+  "ok": null,
+  "reason": "rc=3228369022 WARNING: Detected asymmetric padding issue with lowerPad != higherPad, not supported by MKL. Switching to GEMM convolution engine. ",
+  "out_shape": []
+ },
+ {
+  "backend": "cntk",
+  "file": "lenet5-fashion-mnist_origin0-GF1.h5",
+  "family": "lenet5-fashion-mnist_origin0",
+  "ok": null,
+  "reason": "rc=3228369022 WARNING: Detected asymmetric padding issue with lowerPad != higherPad, not supported by MKL. Switching to GEMM convolution engine. ",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "alexnet-cifar10_origin.h5",
+  "family": "alexnet-cifar10_origin",
+  "ok": null,
+  "reason": "TimeoutExpired(300s)",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "densenet121-imagenet_origin.h5",
+  "family": "densenet121-imagenet_origin",
+  "ok": false,
+  "reason": "theano.gof.opt.LocalMetaOptimizerSkipAssertionError: AbstractConv2d Theano optimization failed: there is no implementation available supporting the requested options. Did you exclude both \"conv_dnn\" a",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "inception.v3-imagenet_origin.h5",
+  "family": "inception.v3-imagenet_origin",
+  "ok": null,
+  "reason": "TimeoutExpired(300s)",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "lenet5-fashion-mnist_origin.h5",
+  "family": "lenet5-fashion-mnist_origin",
+  "ok": false,
+  "reason": "theano.gof.opt.LocalMetaOptimizerSkipAssertionError: AbstractConv2d Theano optimization failed: there is no implementation available supporting the requested options. Did you exclude both \"conv_dnn\" a",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "lenet5-mnist_origin.h5",
+  "family": "lenet5-mnist_origin",
+  "ok": false,
+  "reason": "theano.gof.opt.LocalMetaOptimizerSkipAssertionError: AbstractConv2d Theano optimization failed: there is no implementation available supporting the requested options. Did you exclude both \"conv_dnn\" a",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "lstm0-sinewave_origin.h5",
+  "family": "lstm0-sinewave_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1
+  ]
+ },
+ {
+  "backend": "theano",
+  "file": "lstm2-price_origin.h5",
+  "family": "lstm2-price_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1
+  ]
+ },
+ {
+  "backend": "theano",
+  "file": "mobilenet.1.00.224-imagenet_origin.h5",
+  "family": "mobilenet.1.00.224-imagenet_origin",
+  "ok": false,
+  "reason": "theano.gof.opt.LocalMetaOptimizerSkipAssertionError: AbstractConv2d Theano optimization failed: there is no implementation available supporting the requested options. Did you exclude both \"conv_dnn\" a",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "resnet50-imagenet_origin.h5",
+  "family": "resnet50-imagenet_origin",
+  "ok": null,
+  "reason": "TimeoutExpired(300s)",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "vgg16-imagenet_origin.h5",
+  "family": "vgg16-imagenet_origin",
+  "ok": null,
+  "reason": "TimeoutExpired(300s)",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "vgg19-imagenet_origin.h5",
+  "family": "vgg19-imagenet_origin",
+  "ok": null,
+  "reason": "TimeoutExpired(300s)",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "xception-imagenet_origin.h5",
+  "family": "xception-imagenet_origin",
+  "ok": null,
+  "reason": "TimeoutExpired(300s)",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "alexnet-cifar10_origin_ARem.h5",
+  "family": "alexnet-cifar10_origin",
+  "ok": null,
+  "reason": "TimeoutExpired(300s)",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "alexnet-cifar10_origin_ARem~LC2.h5",
+  "family": "alexnet-cifar10_origin",
+  "ok": null,
+  "reason": "TimeoutExpired(300s)",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "lenet5-mnist_origin.h5",
+  "family": "lenet5-mnist_origin",
+  "ok": false,
+  "reason": "theano.gof.opt.LocalMetaOptimizerSkipAssertionError: AbstractConv2d Theano optimization failed: there is no implementation available supporting the requested options. Did you exclude both \"conv_dnn\" a",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "lenet5-mnist_origin_ARem.h5",
+  "family": "lenet5-mnist_origin",
+  "ok": false,
+  "reason": "theano.gof.opt.LocalMetaOptimizerSkipAssertionError: AbstractConv2d Theano optimization failed: there is no implementation available supporting the requested options. Did you exclude both \"conv_dnn\" a",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "lenet5-mnist_origin_ARem~LC2.h5",
+  "family": "lenet5-mnist_origin",
+  "ok": false,
+  "reason": "theano.gof.opt.LocalMetaOptimizerSkipAssertionError: AbstractConv2d Theano optimization failed: there is no implementation available supporting the requested options. Did you exclude both \"conv_dnn\" a",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "lenet5-fashion-mnist_origin.h5",
+  "family": "lenet5-fashion-mnist_origin",
+  "ok": false,
+  "reason": "theano.gof.opt.LocalMetaOptimizerSkipAssertionError: AbstractConv2d Theano optimization failed: there is no implementation available supporting the requested options. Did you exclude both \"conv_dnn\" a",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "lenet5-fashion-mnist_origin_ARem.h5",
+  "family": "lenet5-fashion-mnist_origin",
+  "ok": false,
+  "reason": "theano.gof.opt.LocalMetaOptimizerSkipAssertionError: AbstractConv2d Theano optimization failed: there is no implementation available supporting the requested options. Did you exclude both \"conv_dnn\" a",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "lenet5-fashion-mnist_origin_ARem~GF1.h5",
+  "family": "lenet5-fashion-mnist_origin",
+  "ok": false,
+  "reason": "theano.gof.opt.LocalMetaOptimizerSkipAssertionError: AbstractConv2d Theano optimization failed: there is no implementation available supporting the requested options. Did you exclude both \"conv_dnn\" a",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "lstm0-sinewave_origin.h5",
+  "family": "lstm0-sinewave_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1
+  ]
+ },
+ {
+  "backend": "theano",
+  "file": "lstm0-sinewave_origin_GF.h5",
+  "family": "lstm0-sinewave_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1
+  ]
+ },
+ {
+  "backend": "theano",
+  "file": "lstm0-sinewave_origin_LA.h5",
+  "family": "lstm0-sinewave_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1
+  ]
+ },
+ {
+  "backend": "theano",
+  "file": "lstm2-price_origin.h5",
+  "family": "lstm2-price_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1
+  ]
+ },
+ {
+  "backend": "theano",
+  "file": "lstm2-price_origin_GF.h5",
+  "family": "lstm2-price_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1
+  ]
+ },
+ {
+  "backend": "theano",
+  "file": "lstm2-price_origin_LA.h5",
+  "family": "lstm2-price_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1
+  ]
+ },
+ {
+  "backend": "theano",
+  "file": "densenet121-imagenet_origin_ARem.h5",
+  "family": "densenet121-imagenet_origin",
+  "ok": false,
+  "reason": "theano.gof.opt.LocalMetaOptimizerSkipAssertionError: AbstractConv2d Theano optimization failed: there is no implementation available supporting the requested options. Did you exclude both \"conv_dnn\" a",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "densenet121-imagenet_origin_ARep.h5",
+  "family": "densenet121-imagenet_origin",
+  "ok": false,
+  "reason": "theano.gof.opt.LocalMetaOptimizerSkipAssertionError: AbstractConv2d Theano optimization failed: there is no implementation available supporting the requested options. Did you exclude both \"conv_dnn\" a",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "mobilenet.1.00.224-imagenet_origin.h5",
+  "family": "mobilenet.1.00.224-imagenet_origin",
+  "ok": false,
+  "reason": "theano.gof.opt.LocalMetaOptimizerSkipAssertionError: AbstractConv2d Theano optimization failed: there is no implementation available supporting the requested options. Did you exclude both \"conv_dnn\" a",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "mobilenet.1.00.224-imagenet_origin_ARem.h5",
+  "family": "mobilenet.1.00.224-imagenet_origin",
+  "ok": false,
+  "reason": "theano.gof.opt.LocalMetaOptimizerSkipAssertionError: AbstractConv2d Theano optimization failed: there is no implementation available supporting the requested options. Did you exclude both \"conv_dnn\" a",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "mobilenet.1.00.224-imagenet_origin_ARem~ARep1.h5",
+  "family": "mobilenet.1.00.224-imagenet_origin",
+  "ok": false,
+  "reason": "theano.gof.opt.LocalMetaOptimizerSkipAssertionError: AbstractConv2d Theano optimization failed: there is no implementation available supporting the requested options. Did you exclude both \"conv_dnn\" a",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "resnet50-imagenet_origin.h5",
+  "family": "resnet50-imagenet_origin",
+  "ok": null,
+  "reason": "TimeoutExpired(300s)",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "resnet50-imagenet_origin_ARem.h5",
+  "family": "resnet50-imagenet_origin",
+  "ok": null,
+  "reason": "TimeoutExpired(300s)",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "resnet50-imagenet_origin_ARep.h5",
+  "family": "resnet50-imagenet_origin",
+  "ok": null,
+  "reason": "TimeoutExpired(300s)",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "inception.v3-imagenet_origin.h5",
+  "family": "inception.v3-imagenet_origin",
+  "ok": null,
+  "reason": "TimeoutExpired(300s)",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "inception.v3-imagenet_origin_ARem.h5",
+  "family": "inception.v3-imagenet_origin",
+  "ok": null,
+  "reason": "TimeoutExpired(300s)",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "inception.v3-imagenet_origin_ARep.h5",
+  "family": "inception.v3-imagenet_origin",
+  "ok": null,
+  "reason": "TimeoutExpired(300s)",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "xception-imagenet_origin.h5",
+  "family": "xception-imagenet_origin",
+  "ok": null,
+  "reason": "TimeoutExpired(300s)",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "xception-imagenet_origin_ARem.h5",
+  "family": "xception-imagenet_origin",
+  "ok": null,
+  "reason": "TimeoutExpired(300s)",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "xception-imagenet_origin_ARem~NAI1.h5",
+  "family": "xception-imagenet_origin",
+  "ok": null,
+  "reason": "TimeoutExpired(300s)",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "vgg16-imagenet_origin.h5",
+  "family": "vgg16-imagenet_origin",
+  "ok": null,
+  "reason": "TimeoutExpired(300s)",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "vgg16-imagenet_origin_ARem.h5",
+  "family": "vgg16-imagenet_origin",
+  "ok": null,
+  "reason": "TimeoutExpired(300s)",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "vgg16-imagenet_origin_ARep.h5",
+  "family": "vgg16-imagenet_origin",
+  "ok": null,
+  "reason": "TimeoutExpired(300s)",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "vgg19-imagenet_origin.h5",
+  "family": "vgg19-imagenet_origin",
+  "ok": null,
+  "reason": "TimeoutExpired(300s)",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "vgg19-imagenet_origin_ARem.h5",
+  "family": "vgg19-imagenet_origin",
+  "ok": null,
+  "reason": "TimeoutExpired(300s)",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "vgg19-imagenet_origin_ARem~LS3.h5",
+  "family": "vgg19-imagenet_origin",
+  "ok": null,
+  "reason": "TimeoutExpired(300s)",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "lenet5-fashion-mnist_origin0-ARem1.h5",
+  "family": "lenet5-fashion-mnist_origin0",
+  "ok": false,
+  "reason": "theano.gof.opt.LocalMetaOptimizerSkipAssertionError: AbstractConv2d Theano optimization failed: there is no implementation available supporting the requested options. Did you exclude both \"conv_dnn\" a",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "lenet5-fashion-mnist_origin0-ARep1.h5",
+  "family": "lenet5-fashion-mnist_origin0",
+  "ok": false,
+  "reason": "theano.gof.opt.LocalMetaOptimizerSkipAssertionError: AbstractConv2d Theano optimization failed: there is no implementation available supporting the requested options. Did you exclude both \"conv_dnn\" a",
+  "out_shape": []
+ },
+ {
+  "backend": "theano",
+  "file": "lenet5-fashion-mnist_origin0-GF1.h5",
+  "family": "lenet5-fashion-mnist_origin0",
+  "ok": false,
+  "reason": "theano.gof.opt.LocalMetaOptimizerSkipAssertionError: AbstractConv2d Theano optimization failed: there is no implementation available supporting the requested options. Did you exclude both \"conv_dnn\" a",
+  "out_shape": []
+ },
+ {
+  "backend": "mxnet",
+  "file": "alexnet-cifar10_origin.h5",
+  "family": "alexnet-cifar10_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   10
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "densenet121-imagenet_origin.h5",
+  "family": "densenet121-imagenet_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1000
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "inception.v3-imagenet_origin.h5",
+  "family": "inception.v3-imagenet_origin",
+  "ok": false,
+  "reason": "TypeError: must be str, not bytes",
+  "out_shape": []
+ },
+ {
+  "backend": "mxnet",
+  "file": "lenet5-fashion-mnist_origin.h5",
+  "family": "lenet5-fashion-mnist_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   10
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "lenet5-mnist_origin.h5",
+  "family": "lenet5-mnist_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   10
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "lstm0-sinewave_origin.h5",
+  "family": "lstm0-sinewave_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "lstm2-price_origin.h5",
+  "family": "lstm2-price_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "mobilenet.1.00.224-imagenet_origin.h5",
+  "family": "mobilenet.1.00.224-imagenet_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1000
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "resnet50-imagenet_origin.h5",
+  "family": "resnet50-imagenet_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1000
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "vgg16-imagenet_origin.h5",
+  "family": "vgg16-imagenet_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1000
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "vgg19-imagenet_origin.h5",
+  "family": "vgg19-imagenet_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1000
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "xception-imagenet_origin.h5",
+  "family": "xception-imagenet_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1000
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "alexnet-cifar10_origin.h5",
+  "family": "alexnet-cifar10_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   10
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "alexnet-cifar10_origin_ARem.h5",
+  "family": "alexnet-cifar10_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   10
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "alexnet-cifar10_origin_ARem~LC2.h5",
+  "family": "alexnet-cifar10_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   10
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "lenet5-mnist_origin.h5",
+  "family": "lenet5-mnist_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   10
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "lenet5-mnist_origin_ARem.h5",
+  "family": "lenet5-mnist_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   10
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "lenet5-mnist_origin_ARem~LC2.h5",
+  "family": "lenet5-mnist_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   10
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "lenet5-fashion-mnist_origin.h5",
+  "family": "lenet5-fashion-mnist_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   10
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "lenet5-fashion-mnist_origin_ARem.h5",
+  "family": "lenet5-fashion-mnist_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   10
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "lenet5-fashion-mnist_origin_ARem~GF1.h5",
+  "family": "lenet5-fashion-mnist_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   10
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "lstm0-sinewave_origin.h5",
+  "family": "lstm0-sinewave_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "lstm0-sinewave_origin_GF.h5",
+  "family": "lstm0-sinewave_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "lstm0-sinewave_origin_LA.h5",
+  "family": "lstm0-sinewave_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "lstm2-price_origin.h5",
+  "family": "lstm2-price_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "lstm2-price_origin_GF.h5",
+  "family": "lstm2-price_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "lstm2-price_origin_LA.h5",
+  "family": "lstm2-price_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "densenet121-imagenet_origin.h5",
+  "family": "densenet121-imagenet_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1000
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "densenet121-imagenet_origin_ARem.h5",
+  "family": "densenet121-imagenet_origin",
+  "ok": false,
+  "reason": "/input_21: [-1,224,224,3],",
+  "out_shape": []
+ },
+ {
+  "backend": "mxnet",
+  "file": "densenet121-imagenet_origin_ARep.h5",
+  "family": "densenet121-imagenet_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1000
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "mobilenet.1.00.224-imagenet_origin.h5",
+  "family": "mobilenet.1.00.224-imagenet_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1000
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "mobilenet.1.00.224-imagenet_origin_ARem.h5",
+  "family": "mobilenet.1.00.224-imagenet_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1000
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "mobilenet.1.00.224-imagenet_origin_ARem~ARep1.h5",
+  "family": "mobilenet.1.00.224-imagenet_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1000
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "resnet50-imagenet_origin.h5",
+  "family": "resnet50-imagenet_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1000
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "resnet50-imagenet_origin_ARem.h5",
+  "family": "resnet50-imagenet_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1000
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "resnet50-imagenet_origin_ARep.h5",
+  "family": "resnet50-imagenet_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1000
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "inception.v3-imagenet_origin.h5",
+  "family": "inception.v3-imagenet_origin",
+  "ok": false,
+  "reason": "TypeError: must be str, not bytes",
+  "out_shape": []
+ },
+ {
+  "backend": "mxnet",
+  "file": "inception.v3-imagenet_origin_ARem.h5",
+  "family": "inception.v3-imagenet_origin",
+  "ok": false,
+  "reason": "/input_61: [-1,299,299,3],",
+  "out_shape": []
+ },
+ {
+  "backend": "mxnet",
+  "file": "inception.v3-imagenet_origin_ARep.h5",
+  "family": "inception.v3-imagenet_origin",
+  "ok": false,
+  "reason": "TypeError: must be str, not bytes",
+  "out_shape": []
+ },
+ {
+  "backend": "mxnet",
+  "file": "xception-imagenet_origin.h5",
+  "family": "xception-imagenet_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1000
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "xception-imagenet_origin_ARem.h5",
+  "family": "xception-imagenet_origin",
+  "ok": false,
+  "reason": "/input_71: [-1,299,299,3],",
+  "out_shape": []
+ },
+ {
+  "backend": "mxnet",
+  "file": "xception-imagenet_origin_ARem~NAI1.h5",
+  "family": "xception-imagenet_origin",
+  "ok": false,
+  "reason": "/input_71: [-1,299,299,3],",
+  "out_shape": []
+ },
+ {
+  "backend": "mxnet",
+  "file": "vgg16-imagenet_origin.h5",
+  "family": "vgg16-imagenet_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1000
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "vgg16-imagenet_origin_ARem.h5",
+  "family": "vgg16-imagenet_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1000
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "vgg16-imagenet_origin_ARep.h5",
+  "family": "vgg16-imagenet_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1000
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "vgg19-imagenet_origin.h5",
+  "family": "vgg19-imagenet_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1000
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "vgg19-imagenet_origin_ARem.h5",
+  "family": "vgg19-imagenet_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1000
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "vgg19-imagenet_origin_ARem~LS3.h5",
+  "family": "vgg19-imagenet_origin",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   1000
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "lenet5-fashion-mnist_origin0-ARem1.h5",
+  "family": "lenet5-fashion-mnist_origin0",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   10
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "lenet5-fashion-mnist_origin0-ARep1.h5",
+  "family": "lenet5-fashion-mnist_origin0",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   10
+  ]
+ },
+ {
+  "backend": "mxnet",
+  "file": "lenet5-fashion-mnist_origin0-GF1.h5",
+  "family": "lenet5-fashion-mnist_origin0",
+  "ok": true,
+  "reason": "",
+  "out_shape": [
+   2,
+   10
+  ]
+ }
+]

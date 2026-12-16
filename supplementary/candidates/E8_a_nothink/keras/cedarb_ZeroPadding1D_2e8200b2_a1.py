@@ -1,0 +1,11 @@
+import pickle
+import numpy as np
+import tensorflow
+data = pickle.load(open('./tools/cedar_corpus/generated_input/args/tensorflow/2.1.0/tf.keras.layers.ZeroPadding1D/2e8200b28974f942a576d789273ad7024e6f9657.p', 'rb'))
+if 'padding' in data and data['padding'] is not None:
+    p = data['padding']
+    if isinstance(p, (tuple, list)):
+        data['padding'] = tuple(int(v) if v >= 0 else 0 for v in p)
+    else:
+        data['padding'] = int(p) if p >= 0 else 1
+tensorflow.keras.layers.ZeroPadding1D(**data)

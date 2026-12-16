@@ -1,0 +1,889 @@
+{
+ "E1_keras": {
+  "oct1500": {
+   "n": 290,
+   "attempts": 824,
+   "empty_att": 333,
+   "zero_att": 333,
+   "maxtok_calls": 0,
+   "out_tok": 0,
+   "accepted": 23,
+   "acc_contract": 23,
+   "acc_strict": 0,
+   "acc_guard": 0,
+   "false_success": 0,
+   "refused": 267,
+   "ref_any_empty": 159,
+   "ref_gate_strict": 42,
+   "ref_nothing": 70,
+   "ref_no_admissible": 155,
+   "ref_no_admissible_sawempty": 80,
+   "ref_no_admissible_ranok": 120,
+   "think_leak": 0
+  },
+  "c_b1500": {
+   "n": 59,
+   "attempts": 169,
+   "empty_att": 1,
+   "zero_att": 0,
+   "maxtok_calls": 95,
+   "out_tok": 202762,
+   "accepted": 4,
+   "acc_contract": 4,
+   "acc_strict": 0,
+   "acc_guard": 0,
+   "false_success": 0,
+   "refused": 55,
+   "ref_any_empty": 1,
+   "ref_gate_strict": 10,
+   "ref_nothing": 0,
+   "ref_no_admissible": 45,
+   "ref_no_admissible_sawempty": 1,
+   "ref_no_admissible_ranok": 14,
+   "think_leak": 169
+  },
+  "c_b8000": {
+   "n": 51,
+   "attempts": 107,
+   "empty_att": 1,
+   "zero_att": 1,
+   "maxtok_calls": 74,
+   "out_tok": 621948,
+   "accepted": 23,
+   "acc_contract": 23,
+   "acc_strict": 0,
+   "acc_guard": 0,
+   "false_success": 0,
+   "refused": 28,
+   "ref_any_empty": 1,
+   "ref_gate_strict": 1,
+   "ref_nothing": 0,
+   "ref_no_admissible": 27,
+   "ref_no_admissible_sawempty": 1,
+   "ref_no_admissible_ranok": 4,
+   "think_leak": 107
+  },
+  "c_nothink": {
+   "n": 290,
+   "attempts": 824,
+   "empty_att": 0,
+   "zero_att": 0,
+   "maxtok_calls": 3,
+   "out_tok": 133975,
+   "accepted": 23,
+   "acc_contract": 23,
+   "acc_strict": 0,
+   "acc_guard": 0,
+   "false_success": 0,
+   "refused": 267,
+   "ref_any_empty": 0,
+   "ref_gate_strict": 52,
+   "ref_nothing": 0,
+   "ref_no_admissible": 215,
+   "ref_no_admissible_sawempty": 0,
+   "ref_no_admissible_ranok": 77,
+   "think_leak": 285
+  }
+ },
+ "E1_control_same_items": {
+  "oct": {
+   "n": 59,
+   "attempts": 169,
+   "empty_att": 63,
+   "zero_att": 63,
+   "maxtok_calls": 0,
+   "out_tok": 0,
+   "accepted": 4,
+   "acc_contract": 4,
+   "acc_strict": 0,
+   "acc_guard": 0,
+   "false_success": 0,
+   "refused": 55,
+   "ref_any_empty": 29,
+   "ref_gate_strict": 10,
+   "ref_nothing": 13,
+   "ref_no_admissible": 32,
+   "ref_no_admissible_sawempty": 14,
+   "ref_no_admissible_ranok": 25,
+   "think_leak": 0
+  },
+  "dec": {
+   "n": 59,
+   "attempts": 169,
+   "empty_att": 1,
+   "zero_att": 0,
+   "maxtok_calls": 95,
+   "out_tok": 202762,
+   "accepted": 4,
+   "acc_contract": 4,
+   "acc_strict": 0,
+   "acc_guard": 0,
+   "false_success": 0,
+   "refused": 55,
+   "ref_any_empty": 1,
+   "ref_gate_strict": 10,
+   "ref_nothing": 0,
+   "ref_no_admissible": 45,
+   "ref_no_admissible_sawempty": 1,
+   "ref_no_admissible_ranok": 14,
+   "think_leak": 169
+  }
+ },
+ "E1_transitions": {
+  "闸门过严": {
+   "c_b8000": {
+    "n": 0,
+    "accepted": 0,
+    "gate_strict": 0,
+    "nothing": 0,
+    "no_admissible": 0,
+    "acc_contract": 0,
+    "false_success": 0
+   },
+   "c_nothink": {
+    "n": 42,
+    "accepted": 0,
+    "gate_strict": 42,
+    "nothing": 0,
+    "no_admissible": 0,
+    "acc_contract": 0,
+    "false_success": 0
+   }
+  },
+  "提议器零产出": {
+   "c_b8000": {
+    "n": 24,
+    "accepted": 0,
+    "gate_strict": 1,
+    "nothing": 0,
+    "no_admissible": 23,
+    "acc_contract": 0,
+    "false_success": 0
+   },
+   "c_nothink": {
+    "n": 70,
+    "accepted": 0,
+    "gate_strict": 8,
+    "nothing": 0,
+    "no_admissible": 62,
+    "acc_contract": 0,
+    "false_success": 0
+   }
+  },
+  "无可采纳候选": {
+   "c_b8000": {
+    "n": 4,
+    "accepted": 0,
+    "gate_strict": 0,
+    "nothing": 0,
+    "no_admissible": 4,
+    "acc_contract": 0,
+    "false_success": 0
+   },
+   "c_nothink": {
+    "n": 155,
+    "accepted": 0,
+    "gate_strict": 2,
+    "nothing": 0,
+    "no_admissible": 153,
+    "acc_contract": 0,
+    "false_success": 0
+   }
+  },
+  "(10 月已接受)": {
+   "c_b8000": {
+    "n": 23,
+    "accepted": 23,
+    "gate_strict": 0,
+    "nothing": 0,
+    "no_admissible": 0,
+    "acc_contract": 23,
+    "false_success": 0
+   },
+   "c_nothink": {
+    "n": 23,
+    "accepted": 23,
+    "gate_strict": 0,
+    "nothing": 0,
+    "no_admissible": 0,
+    "acc_contract": 23,
+    "false_success": 0
+   }
+  }
+ },
+ "E1_new_accept_by_api": {
+  "b8000": {},
+  "nothink": {}
+ },
+ "E1_tf": {
+  "oct1500": {
+   "n": 102,
+   "attempts": 243,
+   "empty_att": 156,
+   "maxtok_calls": 0,
+   "out_tok": 0,
+   "accepted": 39,
+   "acc_contract": 39,
+   "acc_strict": 0,
+   "acc_guard": 0,
+   "false_success": 0,
+   "refused": 63,
+   "ref_nothing": 40,
+   "ref_no_admissible": 23,
+   "ref_no_admissible_sawempty": 17,
+   "ref_no_admissible_ranok": 21,
+   "think_leak": 0
+  },
+  "c_b1500": {
+   "n": 30,
+   "attempts": 80,
+   "empty_att": 2,
+   "maxtok_calls": 69,
+   "out_tok": 113475,
+   "accepted": 7,
+   "acc_contract": 6,
+   "acc_strict": 6,
+   "acc_guard": 0,
+   "false_success": 1,
+   "refused": 23,
+   "ref_nothing": 0,
+   "ref_no_admissible": 23,
+   "ref_no_admissible_sawempty": 2,
+   "ref_no_admissible_ranok": 4,
+   "think_leak": 80
+  },
+  "c_nothink": {
+   "n": 102,
+   "attempts": 223,
+   "empty_att": 0,
+   "maxtok_calls": 2,
+   "out_tok": 37809,
+   "accepted": 46,
+   "acc_contract": 45,
+   "acc_strict": 44,
+   "acc_guard": 0,
+   "false_success": 1,
+   "refused": 56,
+   "ref_nothing": 0,
+   "ref_no_admissible": 56,
+   "ref_no_admissible_sawempty": 0,
+   "ref_no_admissible_ranok": 25,
+   "think_leak": 27
+  }
+ },
+ "E1_torch": {
+  "oct1500": {
+   "n": 2,
+   "attempts": 4,
+   "empty_att": 0,
+   "maxtok_calls": 0,
+   "out_tok": 0,
+   "accepted": 1,
+   "acc_contract": 1,
+   "acc_strict": 0,
+   "acc_guard": 0,
+   "false_success": 0,
+   "refused": 1,
+   "ref_nothing": 0,
+   "ref_no_admissible": 1,
+   "ref_no_admissible_sawempty": 0,
+   "ref_no_admissible_ranok": 1,
+   "think_leak": 0
+  },
+  "c_b8000": {
+   "n": 2,
+   "attempts": 4,
+   "empty_att": 0,
+   "maxtok_calls": 2,
+   "out_tok": 17625,
+   "accepted": 1,
+   "acc_contract": 1,
+   "acc_strict": 1,
+   "acc_guard": 0,
+   "false_success": 0,
+   "refused": 1,
+   "ref_nothing": 0,
+   "ref_no_admissible": 1,
+   "ref_no_admissible_sawempty": 0,
+   "ref_no_admissible_ranok": 1,
+   "think_leak": 4
+  },
+  "c_nothink": {
+   "n": 2,
+   "attempts": 4,
+   "empty_att": 0,
+   "maxtok_calls": 0,
+   "out_tok": 402,
+   "accepted": 1,
+   "acc_contract": 1,
+   "acc_strict": 1,
+   "acc_guard": 0,
+   "false_success": 0,
+   "refused": 1,
+   "ref_nothing": 0,
+   "ref_no_admissible": 1,
+   "ref_no_admissible_sawempty": 0,
+   "ref_no_admissible_ranok": 1,
+   "think_leak": 1
+  }
+ },
+ "E3": {
+  "keras": {
+   "n": 290,
+   "attempts": 831,
+   "empty_att": 0,
+   "zero_att": 0,
+   "maxtok_calls": 506,
+   "out_tok": 1008601,
+   "accepted": 22,
+   "acc_contract": 22,
+   "acc_strict": 0,
+   "acc_guard": 0,
+   "false_success": 0,
+   "refused": 268,
+   "ref_any_empty": 0,
+   "ref_gate_strict": 33,
+   "ref_nothing": 0,
+   "ref_no_admissible": 235,
+   "ref_no_admissible_sawempty": 0,
+   "ref_no_admissible_ranok": 99,
+   "think_leak": 831,
+   "violation_seen_items": 132
+  },
+  "keras_overlap": {
+   "both": 22,
+   "only_contract_prompt": [
+    "cedar|gru|9b4be1ac"
+   ],
+   "only_ablation": [],
+   "first_attempt_contract": 23,
+   "first_attempt_ablation": 18,
+   "out_tok_contract": 0,
+   "out_tok_ablation": 1008601,
+   "ablation_refused_by_oct_class": {
+    "gate_strict": 42,
+    "no_admissible": 155,
+    "proposer_nothing": 70,
+    "accepted": 1
+   }
+  },
+  "tf": {
+   "n": 102,
+   "attempts": 274,
+   "empty_att": 4,
+   "maxtok_calls": 223,
+   "out_tok": 367605,
+   "accepted": 23,
+   "acc_contract": 22,
+   "acc_strict": 22,
+   "acc_guard": 0,
+   "false_success": 1,
+   "refused": 79,
+   "ref_nothing": 0,
+   "ref_no_admissible": 79,
+   "ref_no_admissible_sawempty": 4,
+   "ref_no_admissible_ranok": 17,
+   "think_leak": 274,
+   "violation_seen_items": 19
+  },
+  "torch": {
+   "n": 2,
+   "attempts": 4,
+   "empty_att": 0,
+   "maxtok_calls": 1,
+   "out_tok": 3587,
+   "accepted": 1,
+   "acc_contract": 1,
+   "acc_strict": 1,
+   "acc_guard": 0,
+   "false_success": 0,
+   "refused": 1,
+   "ref_nothing": 0,
+   "ref_no_admissible": 1,
+   "ref_no_admissible_sawempty": 0,
+   "ref_no_admissible_ranok": 1,
+   "think_leak": 4,
+   "violation_seen_items": 1
+  }
+ },
+ "A_runs": {
+  "keras_oct": {
+   "n": 319,
+   "runs": 319,
+   "empty": 98,
+   "guard": 14,
+   "strict": 42,
+   "contract": 90,
+   "net": 207,
+   "net_strict": 37,
+   "net_contract": 81
+  },
+  "keras_a_r1": {
+   "n": 331,
+   "runs": 162,
+   "empty": 1,
+   "guard": 8,
+   "strict": 39,
+   "contract": 75,
+   "first": 125,
+   "net": 153,
+   "net_strict": 34,
+   "net_contract": 68,
+   "status": {
+    "ok": 162,
+    "still_invalid": 169
+   }
+  },
+  "keras_a_r2": {
+   "n": 331,
+   "runs": 169,
+   "empty": 2,
+   "guard": 6,
+   "strict": 39,
+   "contract": 81,
+   "first": 135,
+   "net": 161,
+   "net_strict": 36,
+   "net_contract": 76,
+   "status": {
+    "ok": 169,
+    "still_invalid": 162
+   }
+  },
+  "keras_a_nothink": {
+   "n": 331,
+   "runs": 261,
+   "empty": 0,
+   "guard": 19,
+   "strict": 46,
+   "contract": 109,
+   "first": 200,
+   "net": 242,
+   "net_strict": 39,
+   "net_contract": 99,
+   "status": {
+    "ok": 261,
+    "still_invalid": 70
+   }
+  },
+  "tf_oct": {
+   "n": 231,
+   "runs": 228,
+   "empty": 71,
+   "guarded": 4,
+   "net_runs": 153,
+   "net_strict": 26,
+   "net_contract": 76
+  },
+  "torch_oct": {
+   "n": 63,
+   "runs": 63,
+   "empty": 1,
+   "guarded": 0,
+   "net_runs": 62,
+   "net_strict": 21,
+   "net_contract": 61
+  },
+  "torch_a_nothink": {
+   "n": 3,
+   "runs": 3,
+   "empty": 0,
+   "guarded": 0,
+   "net_runs": 3,
+   "net_strict": 0,
+   "net_contract": 3,
+   "first": 3,
+   "status": {
+    "ok": 3
+   }
+  }
+ },
+ "nothink_honored": {
+  "E1:c_nothink:keras": {
+   "items": 292,
+   "calls": 830,
+   "with_thinking": 287,
+   "median_leak_chars": 190,
+   "max_leak_chars": 7118,
+   "maxtok": 3,
+   "accepted": 23,
+   "accepted_final_call_with_thinking": 0
+  },
+  "E1:c_nothink:tf": {
+   "items": 102,
+   "calls": 223,
+   "with_thinking": 27,
+   "median_leak_chars": 412,
+   "max_leak_chars": 6533,
+   "maxtok": 2,
+   "accepted": 46,
+   "accepted_final_call_with_thinking": 5
+  },
+  "E1:c_nothink:torch": {
+   "items": 2,
+   "calls": 4,
+   "with_thinking": 1,
+   "median_leak_chars": 54,
+   "max_leak_chars": 54,
+   "maxtok": 0,
+   "accepted": 1,
+   "accepted_final_call_with_thinking": 0
+  },
+  "E8:a_nothink:keras": {
+   "items": 333,
+   "calls": 556,
+   "with_thinking": 263,
+   "median_leak_chars": 76,
+   "max_leak_chars": 6291,
+   "maxtok": 1,
+   "accepted": 261,
+   "accepted_final_call_with_thinking": 100
+  },
+  "E8:a_nothink:torch": {
+   "items": 3,
+   "calls": 3,
+   "with_thinking": 0,
+   "median_leak_chars": 0,
+   "max_leak_chars": 0,
+   "maxtok": 0,
+   "accepted": 3,
+   "accepted_final_call_with_thinking": 0
+  }
+ },
+ "A_stability_keras": {
+  "contract_clean_count_dist": {
+   "3": 45,
+   "2": 37,
+   "1": 36,
+   "0": 201
+  }
+ },
+ "A_range_keras": {
+  "runs": [
+   162,
+   319
+  ],
+  "empty": [
+   1,
+   98
+  ],
+  "guard": [
+   6,
+   14
+  ],
+  "net": [
+   153,
+   207
+  ],
+  "strict": [
+   39,
+   42
+  ],
+  "contract": [
+   75,
+   90
+  ]
+ },
+ "E2": {
+  "keras:10 月主条件 r0（思考开）": {
+   "rule_clean": 38,
+   "seq": [
+    1,
+    0,
+    0
+   ],
+   "coverage": 290,
+   "n": 290,
+   "runs": 279,
+   "empty": 96,
+   "guard": 14,
+   "net": 169,
+   "strict": 5,
+   "violating": 120,
+   "clean": 49,
+   "fifth_total_clean": 87
+  },
+  "keras:重复 r1（思考开）": {
+   "rule_clean": 38,
+   "seq": [
+    1,
+    0,
+    0
+   ],
+   "coverage": 290,
+   "n": 290,
+   "runs": 125,
+   "empty": 1,
+   "guard": 8,
+   "net": 116,
+   "strict": 2,
+   "clean": 36,
+   "violating": 80,
+   "fifth_total_clean": 74
+  },
+  "keras:重复 r2（思考开）": {
+   "rule_clean": 38,
+   "seq": [
+    1,
+    0,
+    0
+   ],
+   "coverage": 290,
+   "n": 290,
+   "runs": 133,
+   "empty": 4,
+   "guard": 6,
+   "net": 123,
+   "strict": 4,
+   "clean": 44,
+   "violating": 79,
+   "fifth_total_clean": 82
+  },
+  "keras:关思考": {
+   "rule_clean": 38,
+   "seq": [
+    1,
+    0,
+    0
+   ],
+   "coverage": 290,
+   "n": 290,
+   "runs": 221,
+   "empty": 0,
+   "guard": 19,
+   "net": 202,
+   "strict": 5,
+   "violating": 137,
+   "clean": 65,
+   "fifth_total_clean": 103
+  },
+  "tf:10 月主条件 r0（思考开）": {
+   "rule_clean": 119,
+   "seq": [
+    10,
+    3,
+    3
+   ],
+   "coverage": 102,
+   "n": 102,
+   "runs": 100,
+   "empty": 49,
+   "guard": 4,
+   "net": 47,
+   "strict": 26,
+   "violating": 20,
+   "clean": 27,
+   "fifth_total_clean": 149
+  },
+  "torch:10 月主条件 r0（思考开）": {
+   "rule_clean": 64,
+   "seq": [
+    0,
+    0,
+    0
+   ],
+   "coverage": 2,
+   "n": 2,
+   "runs": 2,
+   "empty": 1,
+   "guard": 0,
+   "net": 1,
+   "strict": 1,
+   "clean": 1,
+   "fifth_total_clean": 65
+  },
+  "rule_sets": {
+   "keras_rule": 38,
+   "keras_rule_fail": [
+    "cedarb|AveragePooling3D|9e8e4f1d"
+   ],
+   "tf_rule": 119,
+   "torch_rule": 64
+  }
+ },
+ "ledger": {
+  "E1:c_b1500:keras": {
+   "ok": 172,
+   "errors": {},
+   "out_tok": 207262,
+   "maxtok": 98,
+   "leak": 172,
+   "keys": [
+    "key-1",
+    "key-2"
+   ]
+  },
+  "E1:c_b1500:tf": {
+   "ok": 80,
+   "errors": {},
+   "out_tok": 113475,
+   "maxtok": 69,
+   "leak": 80,
+   "keys": [
+    "key-2"
+   ]
+  },
+  "E1:c_b8000:keras": {
+   "ok": 125,
+   "errors": {
+    "429:None": 7
+   },
+   "out_tok": 742889,
+   "maxtok": 88,
+   "leak": 125,
+   "keys": []
+  },
+  "E1:c_b8000:torch": {
+   "ok": 4,
+   "errors": {},
+   "out_tok": 17625,
+   "maxtok": 2,
+   "leak": 4,
+   "keys": []
+  },
+  "E1:c_nothink12k:muffin": {
+   "ok": 3,
+   "errors": {},
+   "out_tok": 28641,
+   "maxtok": 1,
+   "leak": 3,
+   "keys": []
+  },
+  "E1:c_nothink:keras": {
+   "ok": 830,
+   "errors": {},
+   "out_tok": 134914,
+   "maxtok": 3,
+   "leak": 287,
+   "keys": [
+    "key-1"
+   ]
+  },
+  "E1:c_nothink:tf": {
+   "ok": 223,
+   "errors": {},
+   "out_tok": 37809,
+   "maxtok": 2,
+   "leak": 27,
+   "keys": [
+    "key-1"
+   ]
+  },
+  "E1:c_nothink:torch": {
+   "ok": 4,
+   "errors": {},
+   "out_tok": 402,
+   "maxtok": 0,
+   "leak": 1,
+   "keys": [
+    "key-1"
+   ]
+  },
+  "E2:a_seq:keras": {
+   "ok": 3,
+   "errors": {},
+   "out_tok": 3469,
+   "maxtok": 2,
+   "leak": 3,
+   "keys": [
+    "key-1"
+   ]
+  },
+  "E2:a_seq:tf": {
+   "ok": 24,
+   "errors": {},
+   "out_tok": 33120,
+   "maxtok": 19,
+   "leak": 24,
+   "keys": [
+    "key-1"
+   ]
+  },
+  "E3:x_b1500:keras": {
+   "ok": 841,
+   "errors": {
+    "None:None": 64
+   },
+   "out_tok": 1023601,
+   "maxtok": 516,
+   "leak": 841,
+   "keys": [
+    "key-1"
+   ]
+  },
+  "E3:x_b1500:tf": {
+   "ok": 274,
+   "errors": {
+    "None:None": 48
+   },
+   "out_tok": 367605,
+   "maxtok": 223,
+   "leak": 274,
+   "keys": [
+    "key-1"
+   ]
+  },
+  "E3:x_b1500:torch": {
+   "ok": 4,
+   "errors": {},
+   "out_tok": 3587,
+   "maxtok": 1,
+   "leak": 4,
+   "keys": []
+  },
+  "E7:a_r1:keras": {
+   "ok": 748,
+   "errors": {
+    "429:None": 18
+   },
+   "out_tok": 892227,
+   "maxtok": 425,
+   "leak": 748,
+   "keys": [
+    "key-1"
+   ]
+  },
+  "E7:a_r2:keras": {
+   "ok": 714,
+   "errors": {},
+   "out_tok": 833368,
+   "maxtok": 399,
+   "leak": 714,
+   "keys": [
+    "key-1"
+   ]
+  },
+  "E8:a_nothink12k:muffin": {
+   "ok": 3,
+   "errors": {},
+   "out_tok": 20938,
+   "maxtok": 1,
+   "leak": 3,
+   "keys": []
+  },
+  "E8:a_nothink:keras": {
+   "ok": 562,
+   "errors": {},
+   "out_tok": 93341,
+   "maxtok": 1,
+   "leak": 267,
+   "keys": [
+    "key-1"
+   ]
+  },
+  "E8:a_nothink:torch": {
+   "ok": 3,
+   "errors": {},
+   "out_tok": 146,
+   "maxtok": 0,
+   "leak": 0,
+   "keys": []
+  }
+ },
+ "ledger_total": {
+  "ok": 4617,
+  "out_tok": 4554419,
+  "errs": 137
+ },
+ "muffin": {}
+}

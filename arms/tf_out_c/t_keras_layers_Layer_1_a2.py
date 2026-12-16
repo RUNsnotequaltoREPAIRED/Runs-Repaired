@@ -1,0 +1,15 @@
+import tensorflow as tf
+import numpy as np
+
+# Task 1: import TensorFlow 2.10.0
+# Task 2: Generate input data
+inputs = np.random.random([32, 10, 8]).astype(np.float32)
+
+# Task 3: Call the API tf.keras.layers.Layer
+# tf.keras.layers.Layer(trainable=True, name=None, dtype=None, dynamic=False, **kwargs)
+class MyLayer(tf.keras.layers.Layer):
+    def call(self, inputs):
+        return inputs
+
+layer = MyLayer(trainable=True, name='my_layer', dtype=tf.float32)
+outputs = layer(inputs)

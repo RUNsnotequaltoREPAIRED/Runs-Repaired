@@ -1,0 +1,516 @@
+{
+ "cedarb|Dropout|07f0603a|V0": {
+  "status": "ok",
+  "llm_s": 14.3,
+  "out_bytes": 421,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedarb|Dropout|07f0603a|V1": {
+  "status": "fail",
+  "llm_s": 20.3,
+  "out_bytes": 476,
+  "empty": false,
+  "runs": false
+ },
+ "cedarb|Dropout|07f0603a|V2": {
+  "status": "ok",
+  "llm_s": 19.5,
+  "out_bytes": 425,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedarb|manual_variable_initialization|c47338e1|V0": {
+  "status": "ok",
+  "llm_s": 17.5,
+  "out_bytes": 692,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedarb|manual_variable_initialization|c47338e1|V1": {
+  "status": "ok",
+  "llm_s": 13.7,
+  "out_bytes": 388,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedarb|manual_variable_initialization|c47338e1|V2": {
+  "status": "ok",
+  "llm_s": 12.6,
+  "out_bytes": 388,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedarb|Layer|36b9d550|V0": {
+  "status": "ok",
+  "llm_s": 8.0,
+  "out_bytes": 431,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedarb|Layer|36b9d550|V1": {
+  "status": "ok",
+  "llm_s": 18.8,
+  "out_bytes": 447,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedarb|Layer|36b9d550|V2": {
+  "status": "ok",
+  "llm_s": 4.7,
+  "out_bytes": 286,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedar|gru|1452736a|V0": {
+  "status": "ok",
+  "llm_s": 4.0,
+  "out_bytes": 308,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedar|gru|1452736a|V1": {
+  "status": "ok",
+  "llm_s": 4.8,
+  "out_bytes": 285,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedar|gru|1452736a|V2": {
+  "status": "ok",
+  "llm_s": 6.9,
+  "out_bytes": 285,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedar|gru|9b4be1ac|V0": {
+  "status": "ok",
+  "llm_s": 8.7,
+  "out_bytes": 285,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedar|gru|9b4be1ac|V1": {
+  "status": "ok",
+  "llm_s": 7.1,
+  "out_bytes": 285,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedar|gru|9b4be1ac|V2": {
+  "status": "ok",
+  "llm_s": 5.0,
+  "out_bytes": 285,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedarb|SpatialDropout2D|a48d8f87|V0": {
+  "status": "ok",
+  "llm_s": 15.6,
+  "out_bytes": 521,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedarb|SpatialDropout2D|a48d8f87|V1": {
+  "status": "fail",
+  "llm_s": 9.6,
+  "out_bytes": 448,
+  "empty": false,
+  "runs": false
+ },
+ "cedarb|SpatialDropout2D|a48d8f87|V2": {
+  "status": "fail",
+  "llm_s": 23.2,
+  "out_bytes": 397,
+  "empty": false,
+  "runs": false
+ },
+ "cedar|AveragePooling2D|b9228ff4|V0": {
+  "status": "ok",
+  "llm_s": 4.2,
+  "out_bytes": 319,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedar|AveragePooling2D|b9228ff4|V1": {
+  "status": "ok",
+  "llm_s": 7.4,
+  "out_bytes": 314,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedar|AveragePooling2D|b9228ff4|V2": {
+  "status": "ok",
+  "llm_s": 18.6,
+  "out_bytes": 319,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedarb|Dropout|ceb00b9f|V0": {
+  "status": "fail",
+  "llm_s": 10.2,
+  "out_bytes": 503,
+  "empty": false,
+  "runs": false
+ },
+ "cedarb|Dropout|ceb00b9f|V1": {
+  "status": "fail",
+  "llm_s": 26.7,
+  "out_bytes": 380,
+  "empty": false,
+  "runs": false
+ },
+ "cedarb|Dropout|ceb00b9f|V2": {
+  "status": "fail",
+  "llm_s": 13.8,
+  "out_bytes": 376,
+  "empty": false,
+  "runs": false
+ },
+ "cedarb|UpSampling2D|b5998b3f|V0": {
+  "status": "ok",
+  "llm_s": 12.7,
+  "out_bytes": 463,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedarb|UpSampling2D|b5998b3f|V1": {
+  "status": "ok",
+  "llm_s": 8.0,
+  "out_bytes": 516,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedarb|UpSampling2D|b5998b3f|V2": {
+  "status": "ok",
+  "llm_s": 11.6,
+  "out_bytes": 382,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedar|gru|63a07e89|V0": {
+  "status": "ok",
+  "llm_s": 5.6,
+  "out_bytes": 285,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedar|gru|63a07e89|V1": {
+  "status": "ok",
+  "llm_s": 9.3,
+  "out_bytes": 285,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedar|gru|63a07e89|V2": {
+  "status": "ok",
+  "llm_s": 5.2,
+  "out_bytes": 285,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedarb|SpatialDropout1D|a727588b|V0": {
+  "status": "ok",
+  "llm_s": 19.5,
+  "out_bytes": 599,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedarb|SpatialDropout1D|a727588b|V1": {
+  "status": "ok",
+  "llm_s": 29.9,
+  "out_bytes": 0,
+  "empty": true,
+  "runs": true,
+  "api_preserved": false,
+  "kwargs_trackable": false
+ },
+ "cedarb|SpatialDropout1D|a727588b|V2": {
+  "status": "fail",
+  "llm_s": 10.2,
+  "out_bytes": 394,
+  "empty": false,
+  "runs": false
+ },
+ "cedarb|AdditiveAttention|73c1a271|V0": {
+  "status": "fail",
+  "llm_s": 22.2,
+  "out_bytes": 224,
+  "empty": false,
+  "runs": false
+ },
+ "cedarb|AdditiveAttention|73c1a271|V1": {
+  "status": "ok",
+  "llm_s": 15.6,
+  "out_bytes": 371,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedarb|AdditiveAttention|73c1a271|V2": {
+  "status": "ok",
+  "llm_s": 9.9,
+  "out_bytes": 309,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedar|LSTM|ec3c6f72|V0": {
+  "status": "ok",
+  "llm_s": 5.2,
+  "out_bytes": 287,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedar|LSTM|ec3c6f72|V1": {
+  "status": "ok",
+  "llm_s": 18.5,
+  "out_bytes": 611,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedar|LSTM|ec3c6f72|V2": {
+  "status": "ok",
+  "llm_s": 4.4,
+  "out_bytes": 287,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedar|AveragePooling2D|00d3977e|V0": {
+  "status": "ok",
+  "llm_s": 14.3,
+  "out_bytes": 474,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedar|AveragePooling2D|00d3977e|V1": {
+  "status": "ok",
+  "llm_s": 21.3,
+  "out_bytes": 644,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedar|AveragePooling2D|00d3977e|V2": {
+  "status": "ok",
+  "llm_s": 8.3,
+  "out_bytes": 421,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedarb|LeakyReLU|472d1afe|V0": {
+  "status": "fail",
+  "llm_s": 11.7,
+  "out_bytes": 489,
+  "empty": false,
+  "runs": false
+ },
+ "cedarb|LeakyReLU|472d1afe|V1": {
+  "status": "fail",
+  "llm_s": 7.0,
+  "out_bytes": 399,
+  "empty": false,
+  "runs": false
+ },
+ "cedarb|LeakyReLU|472d1afe|V2": {
+  "status": "fail",
+  "llm_s": 7.5,
+  "out_bytes": 389,
+  "empty": false,
+  "runs": false
+ },
+ "cedarb|Layer|d4057c76|V0": {
+  "status": "ok",
+  "llm_s": 13.8,
+  "out_bytes": 424,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedarb|Layer|d4057c76|V1": {
+  "status": "ok",
+  "llm_s": 9.9,
+  "out_bytes": 286,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedarb|Layer|d4057c76|V2": {
+  "status": "ok",
+  "llm_s": 5.3,
+  "out_bytes": 286,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedar|gru|99a5ea2b|V0": {
+  "status": "ok",
+  "llm_s": 5.6,
+  "out_bytes": 285,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedar|gru|99a5ea2b|V1": {
+  "status": "ok",
+  "llm_s": 8.6,
+  "out_bytes": 447,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedar|gru|99a5ea2b|V2": {
+  "status": "ok",
+  "llm_s": 4.4,
+  "out_bytes": 285,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedarb|AlphaDropout|91fa6e9f|V0": {
+  "status": "ok",
+  "llm_s": 34.7,
+  "out_bytes": 0,
+  "empty": true,
+  "runs": true,
+  "api_preserved": false,
+  "kwargs_trackable": false
+ },
+ "cedarb|AlphaDropout|91fa6e9f|V1": {
+  "status": "ok",
+  "llm_s": 42.2,
+  "out_bytes": 0,
+  "empty": true,
+  "runs": true,
+  "api_preserved": false,
+  "kwargs_trackable": false
+ },
+ "cedarb|AlphaDropout|91fa6e9f|V2": {
+  "status": "ok",
+  "llm_s": 27.7,
+  "out_bytes": 0,
+  "empty": true,
+  "runs": true,
+  "api_preserved": false,
+  "kwargs_trackable": false
+ },
+ "cedar|AveragePooling2D|730d2122|V0": {
+  "status": "ok",
+  "llm_s": 6.7,
+  "out_bytes": 319,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedar|AveragePooling2D|730d2122|V1": {
+  "status": "ok",
+  "llm_s": 5.8,
+  "out_bytes": 319,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedar|AveragePooling2D|730d2122|V2": {
+  "status": "ok",
+  "llm_s": 5.9,
+  "out_bytes": 319,
+  "empty": false,
+  "runs": true,
+  "api_preserved": true,
+  "kwargs_trackable": true
+ },
+ "cedarb|SpatialDropout3D|0d47a37b|V0": {
+  "status": "fail",
+  "llm_s": 19.8,
+  "out_bytes": 941,
+  "empty": false,
+  "runs": false
+ },
+ "cedarb|SpatialDropout3D|0d47a37b|V1": {
+  "status": "fail",
+  "llm_s": 10.0,
+  "out_bytes": 387,
+  "empty": false,
+  "runs": false
+ },
+ "cedarb|SpatialDropout3D|0d47a37b|V2": {
+  "status": "ok",
+  "llm_s": 28.3,
+  "out_bytes": 0,
+  "empty": true,
+  "runs": true,
+  "api_preserved": false,
+  "kwargs_trackable": false
+ }
+}

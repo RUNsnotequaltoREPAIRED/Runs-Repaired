@@ -1,0 +1,8 @@
+{
+ "cifar10_45": {
+  "error": "LLM call failed after 3 tries: HTTP Error 504: Gateway Timeout"
+ },
+ "sinewave_42": {
+  "error": "LLM call failed after 3 tries: HTTP Error 504: Gateway Timeout"
+ }
+}

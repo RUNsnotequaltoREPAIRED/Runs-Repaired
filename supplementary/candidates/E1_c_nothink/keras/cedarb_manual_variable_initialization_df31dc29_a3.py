@@ -1,0 +1,6 @@
+import pickle
+import numpy as np
+import tensorflow
+data = pickle.load(open('./tools/cedar_corpus/generated_input/args/tensorflow/2.1.0/tf.keras.backend.manual_variable_initialization/df31dc29f88eef795c1d55e07493dba9edca8822.p', 'rb'))
+# manual_variable_initialization has no runtime layout semantics affected by removed arguments; no layout implications for downstream users.
+tensorflow.keras.backend.manual_variable_initialization(**data)

@@ -1,0 +1,16 @@
+% tables/t12_envs.tex — 五源普查环境 pin 表（HAND-BUILT，1018）。
+% 数字验源：internal notes1/5-9/5-15/5-19/5-22/5-27；TOOLS 9/12/15/19/21/22/25。
+\begin{table}[t]\footnotesize
+\caption{Census execution environments and scale (TF: TensorFlow, K: Keras, PT: PyTorch, Py: Python). TitanFuzz-torch: of 6{,}655 sampled scripts, 6{,}317 settled target-end and 6{,}267 both-end (residual 338 without a target verdict, 50 more without a source verdict); TitanFuzz-tf: 3{,}972 = both-version-executed scripts; CEDAR: 489 curated re-run + 1{,}472 Phase-B, the 176 curated seeds appearing in both.}
+\label{tab:envs}
+\begin{tabular}{@{}p{1.35cm}p{2.35cm}p{2.3cm}r@{}}\toprule
+Source & Source env. & Target env. & Replayed \\ \midrule
+LEMON & Py3.6, TF~1.14, K~2.2.4 & K~3.9 / TF~2.19, Py~3.12 & 348 \\
+Muffin & Py3.6, TF~1.14 (stock) & K~3.9 / TF~2.19, Py~3.12 & 256 \\
+CEDAR & Py3.7, TF~2.1 (DocTer pipeline) & K~3.9 / TF~2.19, Py~3.12 & 1{,}961 \\
+TitanFuzz-tf & Py3.7, TF~2.10.1 & TF~2.19.1, Py~3.12 & 3{,}972 \\
+TitanFuzz-torch & PyTorch~1.12.1 (CPU) & PyTorch~2.14.1 (CPU) & 6{,}317 \\
+GANDALF & spec$\to$build (K~3.9 / PT~1.12.1{+}2.14.1) & same stacks, dual replay & 1{,}758 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,219 @@
+{
+ "tf.image.non_max_suppression_overlaps": {
+  "overlap_threshold": 0.5,
+  "score_threshold": -Infinity,
+  "name": null
+ },
+ "tf.keras.backend.manual_variable_initialization": {},
+ "tf.keras.layers.ActivityRegularization": {
+  "l1": 0.0,
+  "l2": 0.0
+ },
+ "tf.keras.layers.AdditiveAttention": {
+  "use_scale": true
+ },
+ "tf.keras.layers.AlphaDropout": {
+  "noise_shape": null,
+  "seed": null
+ },
+ "tf.keras.layers.Attention": {
+  "use_scale": false
+ },
+ "tf.keras.layers.AveragePooling1D": {
+  "pool_size": 2,
+  "strides": null,
+  "padding": "valid",
+  "data_format": "channels_last"
+ },
+ "tf.keras.layers.AveragePooling2D": {
+  "pool_size": [
+   2,
+   2
+  ],
+  "strides": null,
+  "padding": "valid",
+  "data_format": null
+ },
+ "tf.keras.layers.AveragePooling3D": {
+  "pool_size": [
+   2,
+   2,
+   2
+  ],
+  "strides": null,
+  "padding": "valid",
+  "data_format": null
+ },
+ "tf.keras.layers.Cropping1D": {
+  "cropping": [
+   1,
+   1
+  ]
+ },
+ "tf.keras.layers.Dropout": {
+  "noise_shape": null,
+  "seed": null
+ },
+ "tf.keras.layers.InputLayer": {
+  "input_shape": null,
+  "batch_size": null,
+  "dtype": null,
+  "input_tensor": null,
+  "sparse": false,
+  "name": null,
+  "ragged": false
+ },
+ "tf.keras.layers.InputSpec": {
+  "dtype": null,
+  "shape": null,
+  "ndim": null,
+  "max_ndim": null,
+  "min_ndim": null,
+  "axes": null
+ },
+ "tf.keras.layers.LSTM": {
+  "activation": "tanh",
+  "recurrent_activation": "sigmoid",
+  "use_bias": true,
+  "kernel_initializer": "glorot_uniform",
+  "recurrent_initializer": "orthogonal",
+  "bias_initializer": "zeros",
+  "unit_forget_bias": true,
+  "kernel_regularizer": null,
+  "recurrent_regularizer": null,
+  "bias_regularizer": null,
+  "activity_regularizer": null,
+  "kernel_constraint": null,
+  "recurrent_constraint": null,
+  "bias_constraint": null,
+  "dropout": 0.0,
+  "recurrent_dropout": 0.0,
+  "implementation": 2,
+  "return_sequences": false,
+  "return_state": false,
+  "go_backwards": false,
+  "stateful": false,
+  "time_major": false,
+  "unroll": false
+ },
+ "tf.keras.layers.Layer": {
+  "trainable": true,
+  "name": null,
+  "dtype": null,
+  "dynamic": false
+ },
+ "tf.keras.layers.LeakyReLU": {
+  "alpha": 0.3
+ },
+ "tf.keras.layers.MaxPool1D": {
+  "pool_size": 2,
+  "strides": null,
+  "padding": "valid",
+  "data_format": "channels_last"
+ },
+ "tf.keras.layers.ReLU": {
+  "max_value": null,
+  "negative_slope": 0,
+  "threshold": 0
+ },
+ "tf.keras.layers.SeparableConv2D": {
+  "strides": [
+   1,
+   1
+  ],
+  "padding": "valid",
+  "data_format": null,
+  "dilation_rate": [
+   1,
+   1
+  ],
+  "depth_multiplier": 1,
+  "activation": null,
+  "use_bias": true,
+  "depthwise_initializer": "glorot_uniform",
+  "pointwise_initializer": "glorot_uniform",
+  "bias_initializer": "zeros",
+  "depthwise_regularizer": null,
+  "pointwise_regularizer": null,
+  "bias_regularizer": null,
+  "activity_regularizer": null,
+  "depthwise_constraint": null,
+  "pointwise_constraint": null,
+  "bias_constraint": null
+ },
+ "tf.keras.layers.SpatialDropout1D": {},
+ "tf.keras.layers.SpatialDropout2D": {
+  "data_format": null
+ },
+ "tf.keras.layers.SpatialDropout3D": {
+  "data_format": null
+ },
+ "tf.keras.layers.ThresholdedReLU": {
+  "theta": 1.0
+ },
+ "tf.keras.layers.UpSampling2D": {
+  "size": [
+   2,
+   2
+  ],
+  "data_format": null,
+  "interpolation": "nearest"
+ },
+ "tf.keras.layers.UpSampling3D": {
+  "size": [
+   2,
+   2,
+   2
+  ],
+  "data_format": null
+ },
+ "tf.keras.layers.ZeroPadding1D": {
+  "padding": 1
+ },
+ "tf.keras.layers.experimental.preprocessing.Normalization": {
+  "axis": -1,
+  "dtype": null
+ },
+ "tf.keras.layers.experimental.preprocessing.PreprocessingLayer": {
+  "trainable": true,
+  "name": null,
+  "dtype": null,
+  "dynamic": false
+ },
+ "tf.keras.layers.experimental.preprocessing.TextVectorization": {
+  "max_tokens": null,
+  "standardize": "lower_and_strip_punctuation",
+  "split": "whitespace",
+  "ngrams": null,
+  "output_mode": "int",
+  "output_sequence_length": null,
+  "pad_to_max_tokens": true
+ },
+ "tf.keras.layers.gru": {
+  "activation": "tanh",
+  "recurrent_activation": "sigmoid",
+  "use_bias": true,
+  "kernel_initializer": "glorot_uniform",
+  "recurrent_initializer": "orthogonal",
+  "bias_initializer": "zeros",
+  "kernel_regularizer": null,
+  "recurrent_regularizer": null,
+  "bias_regularizer": null,
+  "activity_regularizer": null,
+  "kernel_constraint": null,
+  "recurrent_constraint": null,
+  "bias_constraint": null,
+  "dropout": 0.0,
+  "recurrent_dropout": 0.0,
+  "implementation": 2,
+  "return_sequences": false,
+  "return_state": false,
+  "go_backwards": false,
+  "stateful": false,
+  "unroll": false,
+  "time_major": false,
+  "reset_after": true
+ },
+ "tf.nn.RNNCellDeviceWrapper": {},
+ "tf.nn.RNNCellResidualWrapper": {}
+}

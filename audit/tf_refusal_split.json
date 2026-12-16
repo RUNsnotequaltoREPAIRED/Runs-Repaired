@@ -1,0 +1,960 @@
+{
+ "_doc": "tf axis, contract arm (C): the 63 refused items, split by what the arm's last runnable candidate did. Contract-clean candidates are those the decision-time gate refused although they satisfy the contract under the final post-hoc calibers (metric v2).",
+ "counts": {
+  "violates_callee_replaced_or_dropped": 57,
+  "no_runnable_candidate": 2,
+  "contract_clean_gate_too_strict": 1,
+  "violates_argument_added": 2,
+  "violates_argument_removed": 1
+ },
+ "total": 63,
+ "rows": [
+  {
+   "key": "C|t|RaggedTensorSpec|2",
+   "api": "tf.RaggedTensorSpec",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_RaggedTensorSpec_2_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|experimental_numpy_isinf|2",
+   "api": "tf.experimental.numpy.isinf",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_experimental_numpy_isinf_2_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|experimental_numpy_isneginf|1",
+   "api": "tf.experimental.numpy.isneginf",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_experimental_numpy_isneginf_1_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|experimental_numpy_isneginf|2",
+   "api": "tf.experimental.numpy.isneginf",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_experimental_numpy_isneginf_2_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|experimental_numpy_isposinf|1",
+   "api": "tf.experimental.numpy.isposinf",
+   "attempts": [
+    "fail",
+    "ok",
+    "fail"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_experimental_numpy_isposinf_1_a3.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_Sequential|10",
+   "api": "tf.keras.Sequential",
+   "attempts": [
+    "fail",
+    "fail",
+    "fail"
+   ],
+   "class": "no_runnable_candidate"
+  },
+  {
+   "key": "C|t|keras_backend_reset_uids|1",
+   "api": "tf.keras.backend.reset_uids",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_backend_reset_uids_1_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_backend_reset_uids|10",
+   "api": "tf.keras.backend.reset_uids",
+   "attempts": [
+    "fail",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_backend_reset_uids_10_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_callbacks_CallbackList|1",
+   "api": "tf.keras.callbacks.CallbackList",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_callbacks_CallbackList_1_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_callbacks_ProgbarLogger|1",
+   "api": "tf.keras.callbacks.ProgbarLogger",
+   "attempts": [
+    "ok",
+    "fail",
+    "ok"
+   ],
+   "class": "contract_clean_gate_too_strict",
+   "candidate": "threearm_tf\\out_c\\t_keras_callbacks_ProgbarLogger_1_a4.py",
+   "kwargs_removed": [
+    "count_mode"
+   ],
+   "kwargs_added": [],
+   "value_changed": [],
+   "positional_count_ok": true
+  },
+  {
+   "key": "C|t|keras_callbacks_ProgbarLogger|10",
+   "api": "tf.keras.callbacks.ProgbarLogger",
+   "attempts": [
+    "fail",
+    "fail",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_callbacks_ProgbarLogger_10_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_estimator_model_to_estimator|1",
+   "api": "tf.keras.estimator.model_to_estimator",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_estimator_model_to_estimator_1_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_estimator_model_to_estimator|2",
+   "api": "tf.keras.estimator.model_to_estimator",
+   "attempts": [
+    "fail",
+    "fail",
+    "fail"
+   ],
+   "class": "no_runnable_candidate"
+  },
+  {
+   "key": "C|t|keras_experimental_LinearModel|1",
+   "api": "tf.keras.experimental.LinearModel",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_experimental_LinearModel_1_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_experimental_LinearModel|10",
+   "api": "tf.keras.experimental.LinearModel",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_experimental_LinearModel_10_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_experimental_SequenceFeatures|1",
+   "api": "tf.keras.experimental.SequenceFeatures",
+   "attempts": [
+    "ok",
+    "ok",
+    "fail"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_experimental_SequenceFeatures_1_a3.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_experimental_SidecarEvaluator|1",
+   "api": "tf.keras.experimental.SidecarEvaluator",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_experimental_SidecarEvaluator_1_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_experimental_SidecarEvaluator|2",
+   "api": "tf.keras.experimental.SidecarEvaluator",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_experimental_SidecarEvaluator_2_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_experimental_WideDeepModel|1",
+   "api": "tf.keras.experimental.WideDeepModel",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_experimental_WideDeepModel_1_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_layers_AbstractRNNCell|1",
+   "api": "tf.keras.layers.AbstractRNNCell",
+   "attempts": [
+    "ok",
+    "ok",
+    "fail"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_layers_AbstractRNNCell_1_a3.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_layers_Discretization|10",
+   "api": "tf.keras.layers.Discretization",
+   "attempts": [
+    "fail",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_argument_added",
+   "candidate": "threearm_tf\\out_c\\t_keras_layers_Discretization_10_a4.py",
+   "kwargs_removed": [],
+   "kwargs_added": [
+    "bin_boundaries"
+   ],
+   "value_changed": [],
+   "positional_count_ok": true
+  },
+  {
+   "key": "C|t|keras_layers_InputLayer|1",
+   "api": "tf.keras.layers.InputLayer",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_layers_InputLayer_1_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_layers_LSTMCell|2",
+   "api": "tf.keras.layers.LSTMCell",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_layers_LSTMCell_2_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_layers_Layer|1",
+   "api": "tf.keras.layers.Layer",
+   "attempts": [
+    "ok",
+    "ok",
+    "fail"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_layers_Layer_1_a3.py",
+   "kwargs_removed": [
+    "dtype",
+    "name",
+    "trainable"
+   ],
+   "kwargs_added": [],
+   "value_changed": [],
+   "positional_count_ok": true
+  },
+  {
+   "key": "C|t|keras_layers_Layer|2",
+   "api": "tf.keras.layers.Layer",
+   "attempts": [
+    "fail",
+    "ok",
+    "fail"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_layers_Layer_2_a3.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_layers_LocallyConnected1D|1",
+   "api": "tf.keras.layers.LocallyConnected1D",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_layers_LocallyConnected1D_1_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_layers_LocallyConnected1D|2",
+   "api": "tf.keras.layers.LocallyConnected1D",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_layers_LocallyConnected1D_2_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_layers_LocallyConnected2D|1",
+   "api": "tf.keras.layers.LocallyConnected2D",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_layers_LocallyConnected2D_1_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_layers_LocallyConnected2D|10",
+   "api": "tf.keras.layers.LocallyConnected2D",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_layers_LocallyConnected2D_10_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_layers_Wrapper|1",
+   "api": "tf.keras.layers.Wrapper",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_layers_Wrapper_1_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_layers_deserialize|1",
+   "api": "tf.keras.layers.deserialize",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_layers_deserialize_1_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_layers_deserialize|2",
+   "api": "tf.keras.layers.deserialize",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_layers_deserialize_2_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_layers_experimental_RandomFourierFeatures|1",
+   "api": "tf.keras.layers.experimental.RandomFourierFeatures",
+   "attempts": [
+    "ok",
+    "ok",
+    "fail"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_layers_experimental_RandomFourierFeatures_1_a3.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_layers_experimental_RandomFourierFeatures|10",
+   "api": "tf.keras.layers.experimental.RandomFourierFeatures",
+   "attempts": [
+    "ok",
+    "fail",
+    "fail"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_layers_experimental_RandomFourierFeatures_10_a2.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_layers_experimental_SyncBatchNormalization|1",
+   "api": "tf.keras.layers.experimental.SyncBatchNormalization",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_layers_experimental_SyncBatchNormalization_1_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_layers_experimental_SyncBatchNormalization|10",
+   "api": "tf.keras.layers.experimental.SyncBatchNormalization",
+   "attempts": [
+    "fail",
+    "fail",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_layers_experimental_SyncBatchNormalization_10_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_metrics_CosineSimilarity|1",
+   "api": "tf.keras.metrics.CosineSimilarity",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_metrics_CosineSimilarity_1_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_metrics_LogCoshError|1",
+   "api": "tf.keras.metrics.LogCoshError",
+   "attempts": [
+    "fail",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_metrics_LogCoshError_1_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_metrics_MeanRelativeError|1",
+   "api": "tf.keras.metrics.MeanRelativeError",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_metrics_MeanRelativeError_1_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_metrics_MeanRelativeError|2",
+   "api": "tf.keras.metrics.MeanRelativeError",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_metrics_MeanRelativeError_2_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_metrics_MeanTensor|1",
+   "api": "tf.keras.metrics.MeanTensor",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_metrics_MeanTensor_1_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_metrics_MeanTensor|10",
+   "api": "tf.keras.metrics.MeanTensor",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_metrics_MeanTensor_10_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_metrics_SparseCategoricalCrossentropy|2",
+   "api": "tf.keras.metrics.SparseCategoricalCrossentropy",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_metrics_SparseCategoricalCrossentropy_2_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_metrics_poisson|10",
+   "api": "tf.keras.metrics.poisson",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_metrics_poisson_10_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_optimizers_Optimizer|1",
+   "api": "tf.keras.optimizers.Optimizer",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_argument_added",
+   "candidate": "threearm_tf\\out_c\\t_keras_optimizers_Optimizer_1_a4.py",
+   "kwargs_removed": [],
+   "kwargs_added": [
+    "learning_rate"
+   ],
+   "value_changed": [],
+   "positional_count_ok": true
+  },
+  {
+   "key": "C|t|keras_optimizers_Optimizer|2",
+   "api": "tf.keras.optimizers.Optimizer",
+   "attempts": [
+    "ok",
+    "ok",
+    "fail"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_optimizers_Optimizer_2_a3.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_utils_GeneratorEnqueuer|1",
+   "api": "tf.keras.utils.GeneratorEnqueuer",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_utils_GeneratorEnqueuer_1_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_utils_GeneratorEnqueuer|10",
+   "api": "tf.keras.utils.GeneratorEnqueuer",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_utils_GeneratorEnqueuer_10_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_utils_OrderedEnqueuer|1",
+   "api": "tf.keras.utils.OrderedEnqueuer",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_utils_OrderedEnqueuer_1_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_utils_OrderedEnqueuer|2",
+   "api": "tf.keras.utils.OrderedEnqueuer",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_utils_OrderedEnqueuer_2_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_utils_SequenceEnqueuer|1",
+   "api": "tf.keras.utils.SequenceEnqueuer",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_utils_SequenceEnqueuer_1_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_utils_SequenceEnqueuer|2",
+   "api": "tf.keras.utils.SequenceEnqueuer",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_utils_SequenceEnqueuer_2_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_utils_experimental_DatasetCreator|1",
+   "api": "tf.keras.utils.experimental.DatasetCreator",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_utils_experimental_DatasetCreator_1_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|keras_utils_experimental_DatasetCreator|2",
+   "api": "tf.keras.utils.experimental.DatasetCreator",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_keras_utils_experimental_DatasetCreator_2_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|metrics_Hinge|10",
+   "api": "tf.metrics.Hinge",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_metrics_Hinge_10_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|metrics_MeanRelativeError|1",
+   "api": "tf.metrics.MeanRelativeError",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_metrics_MeanRelativeError_1_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|metrics_MeanRelativeError|2",
+   "api": "tf.metrics.MeanRelativeError",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_metrics_MeanRelativeError_2_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|metrics_MeanTensor|1",
+   "api": "tf.metrics.MeanTensor",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_metrics_MeanTensor_1_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|metrics_MeanTensor|10",
+   "api": "tf.metrics.MeanTensor",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_metrics_MeanTensor_10_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|nn_RNNCellDropoutWrapper|1",
+   "api": "tf.nn.RNNCellDropoutWrapper",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_nn_RNNCellDropoutWrapper_1_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|optimizers_Optimizer|1",
+   "api": "tf.optimizers.Optimizer",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_optimizers_Optimizer_1_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|optimizers_get|10",
+   "api": "tf.optimizers.get",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_callee_replaced_or_dropped",
+   "candidate": "threearm_tf\\out_c\\t_optimizers_get_10_a4.py",
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "positional_count_ok": null
+  },
+  {
+   "key": "C|t|optimizers_schedules_CosineDecayRestarts|10",
+   "api": "tf.optimizers.schedules.CosineDecayRestarts",
+   "attempts": [
+    "ok",
+    "ok",
+    "ok"
+   ],
+   "class": "violates_argument_removed",
+   "candidate": "threearm_tf\\out_c\\t_optimizers_schedules_CosineDecayRestarts_10_a4.py",
+   "kwargs_removed": [
+    "name"
+   ],
+   "kwargs_added": [],
+   "value_changed": [],
+   "positional_count_ok": true
+  }
+ ]
+}

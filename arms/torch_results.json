@@ -1,0 +1,6774 @@
+{
+ "meta": {
+  "started": "2026-10-14 15:22:38",
+  "llm_endpoint": "cc-switch 127.0.0.1:15721 (upstream glm-5.3)",
+  "axis": "torch 1.12.1+cpu -> 2.14.1+cpu",
+  "corpus": "TitanFuzz codex seeds, 66 true-drift (census_diff_torch.json)",
+  "rerun_20261213": "B/C/D records of t|eig|1, t|stft|1, t|symeig|1 regenerated deterministically (rules / stored cluster templates, zero LLM calls): the earlier records under these keys predated the id migration and belonged to the torch.Tensor.* seeds"
+ },
+ "records": {
+  "B|t|cholesky|1": {
+   "arm": "B",
+   "api": "torch.cholesky",
+   "cluster": "mig:cholesky",
+   "t_start": "15:23:59",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 4.7
+  },
+  "B|t|cholesky|10": {
+   "arm": "B",
+   "api": "torch.cholesky",
+   "cluster": "mig:cholesky",
+   "t_start": "15:24:04",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 4.7
+  },
+  "B|t|cholesky|11": {
+   "arm": "B",
+   "api": "torch.cholesky",
+   "cluster": "mig:cholesky",
+   "t_start": "15:24:08",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 4.5
+  },
+  "B|t|cholesky|2": {
+   "arm": "B",
+   "api": "torch.cholesky",
+   "cluster": "mig:cholesky",
+   "t_start": "15:24:13",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 4.4
+  },
+  "B|t|cholesky|3": {
+   "arm": "B",
+   "api": "torch.cholesky",
+   "cluster": "mig:cholesky",
+   "t_start": "15:24:17",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 4.7
+  },
+  "B|t|eig|10": {
+   "arm": "B",
+   "api": "torch.eig",
+   "cluster": "mig:eig",
+   "t_start": "15:24:22",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "wall_s": 4.2
+  },
+  "B|t|eig|11": {
+   "arm": "B",
+   "api": "torch.eig",
+   "cluster": "mig:eig",
+   "t_start": "15:24:26",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "wall_s": 4.7
+  },
+  "B|t|eig|12": {
+   "arm": "B",
+   "api": "torch.eig",
+   "cluster": "mig:eig",
+   "t_start": "15:24:31",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "wall_s": 4.3
+  },
+  "B|t|eig|13": {
+   "arm": "B",
+   "api": "torch.eig",
+   "cluster": "mig:eig",
+   "t_start": "15:24:35",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [
+    "eigenvectors"
+   ],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "wall_s": 4.3
+  },
+  "B|t|lstsq|1": {
+   "arm": "B",
+   "api": "torch.lstsq",
+   "cluster": "mig:lstsq",
+   "t_start": "15:24:39",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 4.3
+  },
+  "B|t|lstsq|10": {
+   "arm": "B",
+   "api": "torch.lstsq",
+   "cluster": "mig:lstsq",
+   "t_start": "15:24:44",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 4.3
+  },
+  "B|t|lstsq|11": {
+   "arm": "B",
+   "api": "torch.lstsq",
+   "cluster": "mig:lstsq",
+   "t_start": "15:24:48",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 4.5
+  },
+  "B|t|lstsq|12": {
+   "arm": "B",
+   "api": "torch.lstsq",
+   "cluster": "mig:lstsq",
+   "t_start": "15:24:52",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 4.9
+  },
+  "B|t|lstsq|13": {
+   "arm": "B",
+   "api": "torch.lstsq",
+   "cluster": "mig:lstsq",
+   "t_start": "15:24:57",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 5.2
+  },
+  "B|t|matrix_rank|1": {
+   "arm": "B",
+   "api": "torch.matrix_rank",
+   "cluster": "mig:matrix_rank",
+   "t_start": "15:25:03",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 4.7
+  },
+  "B|t|matrix_rank|10": {
+   "arm": "B",
+   "api": "torch.matrix_rank",
+   "cluster": "mig:matrix_rank",
+   "t_start": "15:25:07",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 4.5
+  },
+  "B|t|matrix_rank|11": {
+   "arm": "B",
+   "api": "torch.matrix_rank",
+   "cluster": "mig:matrix_rank",
+   "t_start": "15:25:12",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 4.4
+  },
+  "B|t|matrix_rank|12": {
+   "arm": "B",
+   "api": "torch.matrix_rank",
+   "cluster": "mig:matrix_rank",
+   "t_start": "15:25:16",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 4.2
+  },
+  "B|t|matrix_rank|13": {
+   "arm": "B",
+   "api": "torch.matrix_rank",
+   "cluster": "mig:matrix_rank",
+   "t_start": "15:25:20",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 4.6
+  },
+  "B|t|poisson|3": {
+   "arm": "B",
+   "api": "torch.poisson",
+   "cluster": "misc:poisson",
+   "t_start": "15:26:05",
+   "status": "not_auto",
+   "runs": false,
+   "reason": "no mechanical rule covers this failure (data-domain/type-semantics family)",
+   "wall_s": 0.0
+  },
+  "B|t|qr|1": {
+   "arm": "B",
+   "api": "torch.qr",
+   "cluster": "mig:qr",
+   "t_start": "15:26:05",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 4.6
+  },
+  "B|t|qr|10": {
+   "arm": "B",
+   "api": "torch.qr",
+   "cluster": "mig:qr",
+   "t_start": "15:26:09",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 4.5
+  },
+  "B|t|qr|11": {
+   "arm": "B",
+   "api": "torch.qr",
+   "cluster": "mig:qr",
+   "t_start": "15:26:14",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 4.8
+  },
+  "B|t|qr|12": {
+   "arm": "B",
+   "api": "torch.qr",
+   "cluster": "mig:qr",
+   "t_start": "15:26:19",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 4.5
+  },
+  "B|t|qr|13": {
+   "arm": "B",
+   "api": "torch.qr",
+   "cluster": "mig:qr",
+   "t_start": "15:26:23",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 4.3
+  },
+  "B|t|symeig|10": {
+   "arm": "B",
+   "api": "torch.symeig",
+   "cluster": "mig:symeig",
+   "t_start": "08:42:36",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [
+    "eigenvectors"
+   ],
+   "kwargs_added": [
+    "UPLO"
+   ],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "wall_s": 5.4,
+   "t_start_orig": "15:26:27",
+   "_rerun_1214": "symeig rule fixed (upper -> UPLO); candidate regenerated and replayed"
+  },
+  "B|t|symeig|11": {
+   "arm": "B",
+   "api": "torch.symeig",
+   "cluster": "mig:symeig",
+   "t_start": "08:42:39",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [
+    "eigenvectors"
+   ],
+   "kwargs_added": [
+    "UPLO"
+   ],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "wall_s": 5.9,
+   "t_start_orig": "15:26:32",
+   "_rerun_1214": "symeig rule fixed (upper -> UPLO); candidate regenerated and replayed"
+  },
+  "B|t|symeig|12": {
+   "arm": "B",
+   "api": "torch.symeig",
+   "cluster": "mig:symeig",
+   "t_start": "08:42:42",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [
+    "eigenvectors"
+   ],
+   "kwargs_added": [
+    "UPLO"
+   ],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "wall_s": 5.9,
+   "t_start_orig": "15:26:37",
+   "_rerun_1214": "symeig rule fixed (upper -> UPLO); candidate regenerated and replayed"
+  },
+  "B|t|symeig|13": {
+   "arm": "B",
+   "api": "torch.symeig",
+   "cluster": "mig:symeig",
+   "t_start": "08:42:45",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [
+    "eigenvectors"
+   ],
+   "kwargs_added": [
+    "UPLO"
+   ],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "wall_s": 5.3,
+   "t_start_orig": "15:26:42",
+   "_rerun_1214": "symeig rule fixed (upper -> UPLO); candidate regenerated and replayed"
+  },
+  "A|t|eig|1": {
+   "arm": "A",
+   "api": "torch.Tensor.eig",
+   "cluster": "mig:eig",
+   "t_start": "15:30:17",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 3.9,
+     "out_bytes": 358,
+     "status": "fail"
+    },
+    {
+     "att": 2,
+     "llm_s": 8.5,
+     "out_bytes": 341,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 2,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [
+    "eigenvectors"
+   ],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 16.9,
+   "invalid": "pre-migration record: written before the 2026-10-14 id change and belonging to seed torch.Tensor.eig (current id t|Tensor_eig|1); the current item has no free-form run (the October model snapshot was no longer served when this was found on 2026-12-13) -- excluded from every count"
+  },
+  "A|t|stft|1": {
+   "arm": "A",
+   "api": "torch.Tensor.stft",
+   "cluster": "rdefault:stft",
+   "t_start": "15:32:56",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 5.2,
+     "out_bytes": 92,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [
+    "return_complex"
+   ],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 9.4,
+   "invalid": "pre-migration record: written before the 2026-10-14 id change and belonging to seed torch.Tensor.stft (current id t|Tensor_stft|1); the current item has no free-form run (the October model snapshot was no longer served when this was found on 2026-12-13) -- excluded from every count"
+  },
+  "A|t|symeig|1": {
+   "arm": "A",
+   "api": "torch.Tensor.symeig",
+   "cluster": "misc:symeig",
+   "t_start": "15:33:05",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 9.4,
+     "out_bytes": 322,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [
+    "eigenvectors",
+    "upper"
+   ],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 13.6,
+   "invalid": "pre-migration record: written before the 2026-10-14 id change and belonging to seed torch.Tensor.symeig (current id t|Tensor_symeig|1); the current item has no free-form run (the October model snapshot was no longer served when this was found on 2026-12-13) -- excluded from every count"
+  },
+  "A|t|cholesky|1": {
+   "arm": "A",
+   "api": "torch.cholesky",
+   "cluster": "mig:cholesky",
+   "t_start": "15:33:19",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 2.9,
+     "out_bytes": 161,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 7.1
+  },
+  "A|t|cholesky|10": {
+   "arm": "A",
+   "api": "torch.cholesky",
+   "cluster": "mig:cholesky",
+   "t_start": "15:33:26",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 4.3,
+     "out_bytes": 339,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 8.5
+  },
+  "A|t|cholesky|11": {
+   "arm": "A",
+   "api": "torch.cholesky",
+   "cluster": "mig:cholesky",
+   "t_start": "15:33:34",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 4.1,
+     "out_bytes": 121,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 8.4
+  },
+  "A|t|cholesky|2": {
+   "arm": "A",
+   "api": "torch.cholesky",
+   "cluster": "mig:cholesky",
+   "t_start": "15:33:43",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 7.3,
+     "out_bytes": 285,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 11.6
+  },
+  "A|t|cholesky|3": {
+   "arm": "A",
+   "api": "torch.cholesky",
+   "cluster": "mig:cholesky",
+   "t_start": "15:33:54",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 7.4,
+     "out_bytes": 133,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 11.6
+  },
+  "A|t|eig|10": {
+   "arm": "A",
+   "api": "torch.eig",
+   "cluster": "mig:eig",
+   "t_start": "15:34:06",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 3.7,
+     "out_bytes": 260,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 7.9
+  },
+  "A|t|eig|11": {
+   "arm": "A",
+   "api": "torch.eig",
+   "cluster": "mig:eig",
+   "t_start": "15:34:14",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 11.0,
+     "out_bytes": 813,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 15.2
+  },
+  "A|t|eig|12": {
+   "arm": "A",
+   "api": "torch.eig",
+   "cluster": "mig:eig",
+   "t_start": "15:34:29",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 7.4,
+     "out_bytes": 345,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 11.6
+  },
+  "A|t|eig|13": {
+   "arm": "A",
+   "api": "torch.eig",
+   "cluster": "mig:eig",
+   "t_start": "15:34:41",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 10.7,
+     "out_bytes": 796,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [
+    "eigenvectors"
+   ],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 14.9
+  },
+  "A|t|lstsq|1": {
+   "arm": "A",
+   "api": "torch.lstsq",
+   "cluster": "mig:lstsq",
+   "t_start": "15:35:12",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 8.4,
+     "out_bytes": 274,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 12.8
+  },
+  "A|t|lstsq|10": {
+   "arm": "A",
+   "api": "torch.lstsq",
+   "cluster": "mig:lstsq",
+   "t_start": "15:35:25",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 9.5,
+     "out_bytes": 245,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 13.8
+  },
+  "A|t|lstsq|11": {
+   "arm": "A",
+   "api": "torch.lstsq",
+   "cluster": "mig:lstsq",
+   "t_start": "15:35:39",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 3.0,
+     "out_bytes": 310,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 7.3
+  },
+  "A|t|lstsq|12": {
+   "arm": "A",
+   "api": "torch.lstsq",
+   "cluster": "mig:lstsq",
+   "t_start": "15:35:46",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 7.0,
+     "out_bytes": 260,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 11.3
+  },
+  "A|t|lstsq|13": {
+   "arm": "A",
+   "api": "torch.lstsq",
+   "cluster": "mig:lstsq",
+   "t_start": "15:35:57",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 15.9,
+     "out_bytes": 440,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 20.1
+  },
+  "A|t|matrix_rank|1": {
+   "arm": "A",
+   "api": "torch.matrix_rank",
+   "cluster": "mig:matrix_rank",
+   "t_start": "15:36:17",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 2.8,
+     "out_bytes": 81,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 7.1
+  },
+  "A|t|matrix_rank|10": {
+   "arm": "A",
+   "api": "torch.matrix_rank",
+   "cluster": "mig:matrix_rank",
+   "t_start": "15:36:24",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 3.2,
+     "out_bytes": 164,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 7.4
+  },
+  "A|t|matrix_rank|11": {
+   "arm": "A",
+   "api": "torch.matrix_rank",
+   "cluster": "mig:matrix_rank",
+   "t_start": "15:36:32",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 3.4,
+     "out_bytes": 79,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 7.6
+  },
+  "A|t|matrix_rank|12": {
+   "arm": "A",
+   "api": "torch.matrix_rank",
+   "cluster": "mig:matrix_rank",
+   "t_start": "15:36:39",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 2.8,
+     "out_bytes": 119,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 7.1
+  },
+  "A|t|matrix_rank|13": {
+   "arm": "A",
+   "api": "torch.matrix_rank",
+   "cluster": "mig:matrix_rank",
+   "t_start": "15:36:47",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 5.2,
+     "out_bytes": 127,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 9.4
+  },
+  "A|t|poisson|3": {
+   "arm": "A",
+   "api": "torch.poisson",
+   "cluster": "misc:poisson",
+   "t_start": "15:39:48",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 3.7,
+     "out_bytes": 258,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "llm_model": "glm-5.3",
+   "wall_s": 8.0
+  },
+  "A|t|qr|1": {
+   "arm": "A",
+   "api": "torch.qr",
+   "cluster": "mig:qr",
+   "t_start": "15:40:24",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 3.4,
+     "out_bytes": 239,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [
+    "mode"
+   ],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 9.9
+  },
+  "A|t|qr|10": {
+   "arm": "A",
+   "api": "torch.qr",
+   "cluster": "mig:qr",
+   "t_start": "15:40:34",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 2.5,
+     "out_bytes": 151,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [
+    "mode"
+   ],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 8.3
+  },
+  "A|t|qr|11": {
+   "arm": "A",
+   "api": "torch.qr",
+   "cluster": "mig:qr",
+   "t_start": "15:40:42",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 3.9,
+     "out_bytes": 264,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [
+    "mode"
+   ],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 9.6
+  },
+  "A|t|qr|12": {
+   "arm": "A",
+   "api": "torch.qr",
+   "cluster": "mig:qr",
+   "t_start": "15:40:51",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 3.0,
+     "out_bytes": 285,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [
+    "mode"
+   ],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 8.5
+  },
+  "A|t|qr|13": {
+   "arm": "A",
+   "api": "torch.qr",
+   "cluster": "mig:qr",
+   "t_start": "15:41:00",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 10.0,
+     "out_bytes": 328,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [
+    "mode"
+   ],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 15.6
+  },
+  "A|t|symeig|10": {
+   "arm": "A",
+   "api": "torch.symeig",
+   "cluster": "mig:symeig",
+   "t_start": "15:41:16",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 7.9,
+     "out_bytes": 320,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [
+    "eigenvectors"
+   ],
+   "kwargs_added": [
+    "UPLO"
+   ],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 13.3
+  },
+  "A|t|symeig|11": {
+   "arm": "A",
+   "api": "torch.symeig",
+   "cluster": "mig:symeig",
+   "t_start": "15:41:29",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 4.5,
+     "out_bytes": 240,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [
+    "eigenvectors"
+   ],
+   "kwargs_added": [
+    "UPLO"
+   ],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 10.1
+  },
+  "A|t|symeig|12": {
+   "arm": "A",
+   "api": "torch.symeig",
+   "cluster": "mig:symeig",
+   "t_start": "15:41:39",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 4.8,
+     "out_bytes": 419,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [
+    "eigenvectors"
+   ],
+   "kwargs_added": [
+    "UPLO"
+   ],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 10.4
+  },
+  "A|t|symeig|13": {
+   "arm": "A",
+   "api": "torch.symeig",
+   "cluster": "mig:symeig",
+   "t_start": "15:41:49",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 4.8,
+     "out_bytes": 356,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [
+    "eigenvectors"
+   ],
+   "kwargs_added": [
+    "UPLO"
+   ],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 10.7
+  },
+  "C|t|cholesky|1": {
+   "arm": "C",
+   "api": "torch.cholesky",
+   "cluster": "mig:cholesky",
+   "t_start": "15:45:50",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 5.9
+  },
+  "C|t|cholesky|10": {
+   "arm": "C",
+   "api": "torch.cholesky",
+   "cluster": "mig:cholesky",
+   "t_start": "15:45:56",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 6.4
+  },
+  "C|t|cholesky|11": {
+   "arm": "C",
+   "api": "torch.cholesky",
+   "cluster": "mig:cholesky",
+   "t_start": "15:46:02",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 6.1
+  },
+  "C|t|cholesky|2": {
+   "arm": "C",
+   "api": "torch.cholesky",
+   "cluster": "mig:cholesky",
+   "t_start": "15:46:08",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 6.5
+  },
+  "C|t|cholesky|3": {
+   "arm": "C",
+   "api": "torch.cholesky",
+   "cluster": "mig:cholesky",
+   "t_start": "15:46:15",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 6.2
+  },
+  "C|t|eig|10": {
+   "arm": "C",
+   "api": "torch.eig",
+   "cluster": "mig:eig",
+   "t_start": "15:46:21",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 6.1
+  },
+  "C|t|eig|11": {
+   "arm": "C",
+   "api": "torch.eig",
+   "cluster": "mig:eig",
+   "t_start": "15:46:27",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 5.9
+  },
+  "C|t|eig|12": {
+   "arm": "C",
+   "api": "torch.eig",
+   "cluster": "mig:eig",
+   "t_start": "15:46:33",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 6.2
+  },
+  "C|t|eig|13": {
+   "arm": "C",
+   "api": "torch.eig",
+   "cluster": "mig:eig",
+   "t_start": "15:46:39",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [
+    "eigenvectors"
+   ],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 5.7
+  },
+  "C|t|lstsq|1": {
+   "arm": "C",
+   "api": "torch.lstsq",
+   "cluster": "mig:lstsq",
+   "t_start": "15:46:49",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "C|t|lstsq|10": {
+   "arm": "C",
+   "api": "torch.lstsq",
+   "cluster": "mig:lstsq",
+   "t_start": "15:46:52",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "C|t|lstsq|11": {
+   "arm": "C",
+   "api": "torch.lstsq",
+   "cluster": "mig:lstsq",
+   "t_start": "15:46:54",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "C|t|lstsq|12": {
+   "arm": "C",
+   "api": "torch.lstsq",
+   "cluster": "mig:lstsq",
+   "t_start": "15:46:56",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "C|t|lstsq|13": {
+   "arm": "C",
+   "api": "torch.lstsq",
+   "cluster": "mig:lstsq",
+   "t_start": "15:46:58",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "C|t|matrix_rank|1": {
+   "arm": "C",
+   "api": "torch.matrix_rank",
+   "cluster": "mig:matrix_rank",
+   "t_start": "15:47:00",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "C|t|matrix_rank|10": {
+   "arm": "C",
+   "api": "torch.matrix_rank",
+   "cluster": "mig:matrix_rank",
+   "t_start": "15:47:02",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "C|t|matrix_rank|11": {
+   "arm": "C",
+   "api": "torch.matrix_rank",
+   "cluster": "mig:matrix_rank",
+   "t_start": "15:47:05",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "C|t|matrix_rank|12": {
+   "arm": "C",
+   "api": "torch.matrix_rank",
+   "cluster": "mig:matrix_rank",
+   "t_start": "15:47:07",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "C|t|matrix_rank|13": {
+   "arm": "C",
+   "api": "torch.matrix_rank",
+   "cluster": "mig:matrix_rank",
+   "t_start": "15:47:09",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 2.3
+  },
+  "C|t|poisson|3": {
+   "arm": "C",
+   "api": "torch.poisson",
+   "cluster": "misc:poisson",
+   "t_start": "15:47:40",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 10.2,
+     "out_bytes": 258,
+     "status": "ok",
+     "preserved": true
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "preserved": true,
+   "via": "llm_contract",
+   "attempts_used": 1,
+   "llm_model": "glm-5.3",
+   "guarded": false,
+   "empty": false,
+   "wall_s": 12.4
+  },
+  "C|t|qr|1": {
+   "arm": "C",
+   "api": "torch.qr",
+   "cluster": "mig:qr",
+   "t_start": "15:48:42",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "C|t|qr|10": {
+   "arm": "C",
+   "api": "torch.qr",
+   "cluster": "mig:qr",
+   "t_start": "15:48:44",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "C|t|qr|11": {
+   "arm": "C",
+   "api": "torch.qr",
+   "cluster": "mig:qr",
+   "t_start": "15:48:46",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "C|t|qr|12": {
+   "arm": "C",
+   "api": "torch.qr",
+   "cluster": "mig:qr",
+   "t_start": "15:48:48",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "C|t|qr|13": {
+   "arm": "C",
+   "api": "torch.qr",
+   "cluster": "mig:qr",
+   "t_start": "15:48:50",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "C|t|symeig|10": {
+   "arm": "C",
+   "api": "torch.symeig",
+   "cluster": "mig:symeig",
+   "t_start": "08:42:56",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [
+    "eigenvectors"
+   ],
+   "kwargs_added": [
+    "UPLO"
+   ],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 3.1,
+   "t_start_orig": "15:48:52",
+   "_rerun_1214": "symeig rule fixed (upper -> UPLO); candidate regenerated and replayed",
+   "api_ok_strict": false,
+   "api_ok_contract": true
+  },
+  "C|t|symeig|11": {
+   "arm": "C",
+   "api": "torch.symeig",
+   "cluster": "mig:symeig",
+   "t_start": "08:42:59",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [
+    "eigenvectors"
+   ],
+   "kwargs_added": [
+    "UPLO"
+   ],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 3.1,
+   "t_start_orig": "15:48:54",
+   "_rerun_1214": "symeig rule fixed (upper -> UPLO); candidate regenerated and replayed",
+   "api_ok_strict": false,
+   "api_ok_contract": true
+  },
+  "C|t|symeig|12": {
+   "arm": "C",
+   "api": "torch.symeig",
+   "cluster": "mig:symeig",
+   "t_start": "08:43:02",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [
+    "eigenvectors"
+   ],
+   "kwargs_added": [
+    "UPLO"
+   ],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 3.1,
+   "t_start_orig": "15:48:57",
+   "_rerun_1214": "symeig rule fixed (upper -> UPLO); candidate regenerated and replayed",
+   "api_ok_strict": false,
+   "api_ok_contract": true
+  },
+  "C|t|symeig|13": {
+   "arm": "C",
+   "api": "torch.symeig",
+   "cluster": "mig:symeig",
+   "t_start": "08:43:05",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [
+    "eigenvectors"
+   ],
+   "kwargs_added": [
+    "UPLO"
+   ],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 3.1,
+   "t_start_orig": "15:48:59",
+   "_rerun_1214": "symeig rule fixed (upper -> UPLO); candidate regenerated and replayed",
+   "api_ok_strict": false,
+   "api_ok_contract": true
+  },
+  "D|t|cholesky|1": {
+   "arm": "D",
+   "api": "torch.cholesky",
+   "cluster": "mig:cholesky",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. `torch.cholesky",
+   "cluster_size": 6,
+   "t_start": "15:59:13",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|cholesky|10": {
+   "arm": "D",
+   "api": "torch.cholesky",
+   "cluster": "mig:cholesky",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. `torch.cholesky",
+   "cluster_size": 6,
+   "t_start": "15:59:16",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|cholesky|11": {
+   "arm": "D",
+   "api": "torch.cholesky",
+   "cluster": "mig:cholesky",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. `torch.cholesky",
+   "cluster_size": 6,
+   "t_start": "15:59:18",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|cholesky|2": {
+   "arm": "D",
+   "api": "torch.cholesky",
+   "cluster": "mig:cholesky",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. `torch.cholesky",
+   "cluster_size": 6,
+   "t_start": "15:59:20",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|cholesky|3": {
+   "arm": "D",
+   "api": "torch.cholesky",
+   "cluster": "mig:cholesky",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. `torch.cholesky",
+   "cluster_size": 6,
+   "t_start": "15:59:22",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|eig|10": {
+   "arm": "D",
+   "api": "torch.eig",
+   "cluster": "mig:eig",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. `torch.linalg.e",
+   "cluster_size": 7,
+   "t_start": "15:59:26",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|eig|11": {
+   "arm": "D",
+   "api": "torch.eig",
+   "cluster": "mig:eig",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. `torch.linalg.e",
+   "cluster_size": 7,
+   "t_start": "15:59:28",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|eig|12": {
+   "arm": "D",
+   "api": "torch.eig",
+   "cluster": "mig:eig",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. `torch.linalg.e",
+   "cluster_size": 7,
+   "t_start": "15:59:30",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|eig|13": {
+   "arm": "D",
+   "api": "torch.eig",
+   "cluster": "mig:eig",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. `torch.linalg.e",
+   "cluster_size": 7,
+   "t_start": "15:59:33",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|lstsq|1": {
+   "arm": "D",
+   "api": "torch.lstsq",
+   "cluster": "mig:lstsq",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. `torch.lstsq` i",
+   "cluster_size": 7,
+   "t_start": "15:59:41",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|lstsq|10": {
+   "arm": "D",
+   "api": "torch.lstsq",
+   "cluster": "mig:lstsq",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. `torch.lstsq` i",
+   "cluster_size": 7,
+   "t_start": "15:59:43",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|lstsq|11": {
+   "arm": "D",
+   "api": "torch.lstsq",
+   "cluster": "mig:lstsq",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. `torch.lstsq` i",
+   "cluster_size": 7,
+   "t_start": "15:59:45",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|lstsq|12": {
+   "arm": "D",
+   "api": "torch.lstsq",
+   "cluster": "mig:lstsq",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. `torch.lstsq` i",
+   "cluster_size": 7,
+   "t_start": "15:59:48",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|lstsq|13": {
+   "arm": "D",
+   "api": "torch.lstsq",
+   "cluster": "mig:lstsq",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. `torch.lstsq` i",
+   "cluster_size": 7,
+   "t_start": "15:59:50",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|matrix_rank|1": {
+   "arm": "D",
+   "api": "torch.matrix_rank",
+   "cluster": "mig:matrix_rank",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. please use the ",
+   "cluster_size": 5,
+   "t_start": "16:00:16",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|matrix_rank|10": {
+   "arm": "D",
+   "api": "torch.matrix_rank",
+   "cluster": "mig:matrix_rank",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. please use the ",
+   "cluster_size": 5,
+   "t_start": "16:00:18",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|matrix_rank|11": {
+   "arm": "D",
+   "api": "torch.matrix_rank",
+   "cluster": "mig:matrix_rank",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. please use the ",
+   "cluster_size": 5,
+   "t_start": "16:00:21",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|matrix_rank|12": {
+   "arm": "D",
+   "api": "torch.matrix_rank",
+   "cluster": "mig:matrix_rank",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. please use the ",
+   "cluster_size": 5,
+   "t_start": "16:00:23",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|matrix_rank|13": {
+   "arm": "D",
+   "api": "torch.matrix_rank",
+   "cluster": "mig:matrix_rank",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. please use the ",
+   "cluster_size": 5,
+   "t_start": "16:00:25",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|poisson|3": {
+   "arm": "D",
+   "api": "torch.poisson",
+   "cluster": "misc:poisson",
+   "err_key": "runtimeerror: invalid poisson rate, expected rate to be non-negative",
+   "cluster_size": 1,
+   "t_start": "16:00:49",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|qr|1": {
+   "arm": "D",
+   "api": "torch.qr",
+   "cluster": "mig:qr",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. `torch.qr` is d",
+   "cluster_size": 5,
+   "t_start": "16:00:54",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|qr|10": {
+   "arm": "D",
+   "api": "torch.qr",
+   "cluster": "mig:qr",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. `torch.qr` is d",
+   "cluster_size": 5,
+   "t_start": "16:00:56",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|qr|11": {
+   "arm": "D",
+   "api": "torch.qr",
+   "cluster": "mig:qr",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. `torch.qr` is d",
+   "cluster_size": 5,
+   "t_start": "16:00:58",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|qr|12": {
+   "arm": "D",
+   "api": "torch.qr",
+   "cluster": "mig:qr",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. `torch.qr` is d",
+   "cluster_size": 5,
+   "t_start": "16:01:00",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|qr|13": {
+   "arm": "D",
+   "api": "torch.qr",
+   "cluster": "mig:qr",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. `torch.qr` is d",
+   "cluster_size": 5,
+   "t_start": "16:01:03",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|symeig|10": {
+   "arm": "D",
+   "api": "torch.symeig",
+   "cluster": "mig:symeig",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. the default beh",
+   "cluster_size": 5,
+   "t_start": "16:01:05",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|symeig|11": {
+   "arm": "D",
+   "api": "torch.symeig",
+   "cluster": "mig:symeig",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. the default beh",
+   "cluster_size": 5,
+   "t_start": "16:01:07",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|symeig|12": {
+   "arm": "D",
+   "api": "torch.symeig",
+   "cluster": "mig:symeig",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. the default beh",
+   "cluster_size": 5,
+   "t_start": "16:01:09",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|symeig|13": {
+   "arm": "D",
+   "api": "torch.symeig",
+   "cluster": "mig:symeig",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. the default beh",
+   "cluster_size": 5,
+   "t_start": "16:01:11",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "B|t|Tensor_cholesky|12": {
+   "arm": "B",
+   "api": "torch.Tensor.cholesky",
+   "cluster": "mig:cholesky",
+   "t_start": "16:03:35",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    0,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "wall_s": 2.3
+  },
+  "B|t|Tensor_eig|1": {
+   "arm": "B",
+   "api": "torch.Tensor.eig",
+   "cluster": "mig:eig",
+   "t_start": "16:03:37",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [
+    "eigenvectors"
+   ],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "wall_s": 2.2
+  },
+  "B|t|Tensor_lstsq|2": {
+   "arm": "B",
+   "api": "torch.Tensor.lstsq",
+   "cluster": "mig:lstsq",
+   "t_start": "16:03:40",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "wall_s": 2.2
+  },
+  "B|t|Tensor_lstsq|3": {
+   "arm": "B",
+   "api": "torch.Tensor.lstsq",
+   "cluster": "mig:lstsq",
+   "t_start": "16:03:42",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "wall_s": 2.2
+  },
+  "B|t|Tensor_masked_fill|10": {
+   "arm": "B",
+   "api": "torch.Tensor.masked_fill",
+   "cluster": "mask",
+   "t_start": "16:03:44",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-MASK-BOOL"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 2.2
+  },
+  "B|t|Tensor_masked_fill|12": {
+   "arm": "B",
+   "api": "torch.Tensor.masked_fill",
+   "cluster": "mask",
+   "t_start": "16:03:46",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-MASK-BOOL"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 2.2
+  },
+  "B|t|Tensor_masked_fill|13": {
+   "arm": "B",
+   "api": "torch.Tensor.masked_fill",
+   "cluster": "mask",
+   "t_start": "16:03:48",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-MASK-BOOL"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 2.2
+  },
+  "B|t|Tensor_masked_fill_|1": {
+   "arm": "B",
+   "api": "torch.Tensor.masked_fill_",
+   "cluster": "mask",
+   "t_start": "16:03:51",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-MASK-BOOL"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 2.2
+  },
+  "B|t|Tensor_masked_fill_|10": {
+   "arm": "B",
+   "api": "torch.Tensor.masked_fill_",
+   "cluster": "mask",
+   "t_start": "16:03:53",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-MASK-BOOL"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    3,
+    3
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 2.2
+  },
+  "B|t|Tensor_masked_fill_|11": {
+   "arm": "B",
+   "api": "torch.Tensor.masked_fill_",
+   "cluster": "mask",
+   "t_start": "16:03:55",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-MASK-BOOL"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 2.2
+  },
+  "B|t|Tensor_masked_scatter_|10": {
+   "arm": "B",
+   "api": "torch.Tensor.masked_scatter_",
+   "cluster": "mask",
+   "t_start": "16:03:57",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-MASK-BOOL"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    3,
+    3
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 2.2
+  },
+  "B|t|Tensor_masked_scatter_|13": {
+   "arm": "B",
+   "api": "torch.Tensor.masked_scatter_",
+   "cluster": "mask",
+   "t_start": "16:03:59",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-MASK-BOOL"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    3,
+    3
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 2.2
+  },
+  "B|t|Tensor_masked_select|11": {
+   "arm": "B",
+   "api": "torch.Tensor.masked_select",
+   "cluster": "mask",
+   "t_start": "16:04:01",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-MASK-BOOL"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 2.2
+  },
+  "B|t|Tensor_masked_select|12": {
+   "arm": "B",
+   "api": "torch.Tensor.masked_select",
+   "cluster": "mask",
+   "t_start": "16:04:04",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-MASK-BOOL"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 2.1
+  },
+  "B|t|Tensor_masked_select|2": {
+   "arm": "B",
+   "api": "torch.Tensor.masked_select",
+   "cluster": "mask",
+   "t_start": "16:04:06",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-MASK-BOOL"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 2.1
+  },
+  "B|t|Tensor_stft|1": {
+   "arm": "B",
+   "api": "torch.Tensor.stft",
+   "cluster": "rdefault:stft",
+   "t_start": "16:04:08",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-DEFAULT-ADD"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [
+    "return_complex"
+   ],
+   "value_changed": [],
+   "args_len": [
+    0,
+    0
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "wall_s": 2.2
+  },
+  "B|t|Tensor_symeig|1": {
+   "arm": "B",
+   "api": "torch.Tensor.symeig",
+   "cluster": "misc:symeig",
+   "t_start": "08:42:30",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-ARG-DEL",
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [
+    "eigenvectors",
+    "upper"
+   ],
+   "kwargs_added": [
+    "UPLO"
+   ],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "wall_s": 5.3,
+   "t_start_orig": "16:04:10",
+   "_rerun_1214": "symeig rule fixed (upper -> UPLO); candidate regenerated and replayed"
+  },
+  "D|t|Tensor_cholesky|12": {
+   "arm": "D",
+   "api": "torch.Tensor.cholesky",
+   "cluster": "mig:cholesky",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. `torch.cholesky",
+   "cluster_size": 6,
+   "t_start": "16:04:15",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|Tensor_eig|1": {
+   "arm": "D",
+   "api": "torch.Tensor.eig",
+   "cluster": "mig:eig",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. `torch.linalg.e",
+   "cluster_size": 7,
+   "t_start": "16:04:17",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|linalg_pinv|1": {
+   "arm": "D",
+   "api": "torch.linalg.pinv",
+   "cluster": "mig:pinv",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. `torch.linalg.e",
+   "cluster_size": 7,
+   "t_start": "16:04:19",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|Tensor_lstsq|2": {
+   "arm": "D",
+   "api": "torch.Tensor.lstsq",
+   "cluster": "mig:lstsq",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. `torch.lstsq` i",
+   "cluster_size": 7,
+   "t_start": "16:04:21",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|Tensor_lstsq|3": {
+   "arm": "D",
+   "api": "torch.Tensor.lstsq",
+   "cluster": "mig:lstsq",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. `torch.lstsq` i",
+   "cluster_size": 7,
+   "t_start": "16:04:23",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|Tensor_masked_fill|10": {
+   "arm": "D",
+   "api": "torch.Tensor.masked_fill",
+   "cluster": "mask",
+   "err_key": "runtimeerror: masked_fill_ only supports boolean masks, but got mask with dtype unsigned char",
+   "cluster_size": 4,
+   "t_start": "16:04:26",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|Tensor_masked_fill_|1": {
+   "arm": "D",
+   "api": "torch.Tensor.masked_fill_",
+   "cluster": "mask",
+   "err_key": "runtimeerror: masked_fill_ only supports boolean masks, but got mask with dtype unsigned char",
+   "cluster_size": 4,
+   "t_start": "16:04:28",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|Tensor_masked_fill_|10": {
+   "arm": "D",
+   "api": "torch.Tensor.masked_fill_",
+   "cluster": "mask",
+   "err_key": "runtimeerror: masked_fill_ only supports boolean masks, but got mask with dtype unsigned char",
+   "cluster_size": 4,
+   "t_start": "16:04:30",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|Tensor_masked_fill_|11": {
+   "arm": "D",
+   "api": "torch.Tensor.masked_fill_",
+   "cluster": "mask",
+   "err_key": "runtimeerror: masked_fill_ only supports boolean masks, but got mask with dtype unsigned char",
+   "cluster_size": 4,
+   "t_start": "16:04:32",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|Tensor_masked_scatter_|10": {
+   "arm": "D",
+   "api": "torch.Tensor.masked_scatter_",
+   "cluster": "mask",
+   "err_key": "runtimeerror: masked_scatter_ only supports boolean masks, but got mask with dtype byte",
+   "cluster_size": 1,
+   "t_start": "16:04:34",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|Tensor_masked_scatter_|13": {
+   "arm": "D",
+   "api": "torch.Tensor.masked_scatter_",
+   "cluster": "mask",
+   "err_key": "runtimeerror: masked_scatter_ only supports boolean masks, but got mask with dtype long",
+   "cluster_size": 1,
+   "t_start": "16:04:37",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|Tensor_masked_select|11": {
+   "arm": "D",
+   "api": "torch.Tensor.masked_select",
+   "cluster": "mask",
+   "err_key": "runtimeerror: masked_select: expected booltensor for mask",
+   "cluster_size": 3,
+   "t_start": "16:04:39",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|Tensor_masked_select|12": {
+   "arm": "D",
+   "api": "torch.Tensor.masked_select",
+   "cluster": "mask",
+   "err_key": "runtimeerror: masked_select: expected booltensor for mask",
+   "cluster_size": 3,
+   "t_start": "16:04:41",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.3,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.3
+  },
+  "D|t|Tensor_masked_select|2": {
+   "arm": "D",
+   "api": "torch.Tensor.masked_select",
+   "cluster": "mask",
+   "err_key": "runtimeerror: masked_select: expected booltensor for mask",
+   "cluster_size": 3,
+   "t_start": "16:04:43",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.4,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.4
+  },
+  "D|t|Tensor_stft|1": {
+   "arm": "D",
+   "api": "torch.Tensor.stft",
+   "cluster": "rdefault:stft",
+   "err_key": "runtimeerror: stft requires the return_complex parameter be given for real inputs, and will further ",
+   "cluster_size": 2,
+   "t_start": "16:04:46",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.3,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.3
+  },
+  "D|t|Tensor_symeig|1": {
+   "arm": "D",
+   "api": "torch.Tensor.symeig",
+   "cluster": "misc:symeig",
+   "err_key": "typeerror: tensor.symeig() got an unexpected keyword argument 'upper'",
+   "cluster_size": 1,
+   "t_start": "16:04:48",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.3,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.3
+  },
+  "D|t|nn_TransformerDecoder|5": {
+   "arm": "D",
+   "api": "torch.nn.TransformerDecoder",
+   "cluster": "mask",
+   "err_key": "assertionerror: only bool and floating types of key_padding_mask are supported",
+   "cluster_size": 1,
+   "t_start": "16:04:50",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|utils_clip_grad_value_|1": {
+   "arm": "D",
+   "api": "torch.nn.utils.clip_grad_value_",
+   "cluster": "ctor:iter",
+   "err_key": "runtimeerror: expected !nested_tensorlist[<n>].empty() to be true, but got false. (could this error ",
+   "cluster_size": 5,
+   "t_start": "16:04:53",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|utils_clip_grad_value_|10": {
+   "arm": "D",
+   "api": "torch.nn.utils.clip_grad_value_",
+   "cluster": "ctor:iter",
+   "err_key": "runtimeerror: expected !nested_tensorlist[<n>].empty() to be true, but got false. (could this error ",
+   "cluster_size": 5,
+   "t_start": "16:04:55",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|utils_clip_grad_value_|11": {
+   "arm": "D",
+   "api": "torch.nn.utils.clip_grad_value_",
+   "cluster": "ctor:iter",
+   "err_key": "runtimeerror: expected !nested_tensorlist[<n>].empty() to be true, but got false. (could this error ",
+   "cluster_size": 5,
+   "t_start": "16:04:57",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|utils_clip_grad_value_|12": {
+   "arm": "D",
+   "api": "torch.nn.utils.clip_grad_value_",
+   "cluster": "ctor:iter",
+   "err_key": "runtimeerror: expected !nested_tensorlist[<n>].empty() to be true, but got false. (could this error ",
+   "cluster_size": 5,
+   "t_start": "16:04:59",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|utils_clip_grad_value_|13": {
+   "arm": "D",
+   "api": "torch.nn.utils.clip_grad_value_",
+   "cluster": "ctor:iter",
+   "err_key": "runtimeerror: expected !nested_tensorlist[<n>].empty() to be true, but got false. (could this error ",
+   "cluster_size": 5,
+   "t_start": "16:05:01",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|optim_SparseAdam|10": {
+   "arm": "D",
+   "api": "torch.optim.SparseAdam",
+   "cluster": "ctor:iter",
+   "err_key": "typeerror: params argument given to the optimizer should be an iterable of tensors or dicts, but got",
+   "cluster_size": 2,
+   "t_start": "16:05:03",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|optim_SparseAdam|2": {
+   "arm": "D",
+   "api": "torch.optim.SparseAdam",
+   "cluster": "ctor:iter",
+   "err_key": "typeerror: params argument given to the optimizer should be an iterable of tensors or dicts, but got",
+   "cluster_size": 2,
+   "t_start": "16:05:06",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|lr_scheduler_ReduceLROnPlateau|3": {
+   "arm": "D",
+   "api": "torch.optim.lr_scheduler.ReduceLROnPlateau",
+   "cluster": "rarg:verbose",
+   "err_key": "typeerror: reducelronplateau.__init__() got an unexpected keyword argument 'verbose'",
+   "cluster_size": 2,
+   "t_start": "16:05:08",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|lr_scheduler_ReduceLROnPlateau|4": {
+   "arm": "D",
+   "api": "torch.optim.lr_scheduler.ReduceLROnPlateau",
+   "cluster": "rarg:verbose",
+   "err_key": "typeerror: reducelronplateau.__init__() got an unexpected keyword argument 'verbose'",
+   "cluster_size": 2,
+   "t_start": "16:05:10",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|profiler_profile|1": {
+   "arm": "D",
+   "api": "torch.profiler.profile",
+   "cluster": "misc:profile",
+   "err_key": "typeerror: expected profileractivity or dict, got <class 'str'>",
+   "cluster_size": 1,
+   "t_start": "16:05:12",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|data_Sampler|1": {
+   "arm": "D",
+   "api": "torch.utils.data.Sampler",
+   "cluster": "ctor:sampler",
+   "err_key": "typeerror: sampler() takes no arguments",
+   "cluster_size": 5,
+   "t_start": "16:05:14",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|data_Sampler|10": {
+   "arm": "D",
+   "api": "torch.utils.data.Sampler",
+   "cluster": "ctor:sampler",
+   "err_key": "typeerror: sampler() takes no arguments",
+   "cluster_size": 5,
+   "t_start": "16:05:16",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|data_Sampler|11": {
+   "arm": "D",
+   "api": "torch.utils.data.Sampler",
+   "cluster": "ctor:sampler",
+   "err_key": "typeerror: sampler() takes no arguments",
+   "cluster_size": 5,
+   "t_start": "16:05:19",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "D|t|data_Sampler|12": {
+   "arm": "D",
+   "api": "torch.utils.data.Sampler",
+   "cluster": "ctor:sampler",
+   "err_key": "typeerror: sampler() takes no arguments",
+   "cluster_size": 5,
+   "t_start": "16:05:21",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|data_Sampler|2": {
+   "arm": "D",
+   "api": "torch.utils.data.Sampler",
+   "cluster": "ctor:sampler",
+   "err_key": "typeerror: sampler() takes no arguments",
+   "cluster_size": 5,
+   "t_start": "16:05:23",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "B|t|utils_clip_grad_value_|1": {
+   "arm": "B",
+   "api": "torch.nn.utils.clip_grad_value_",
+   "cluster": "ctor:iter",
+   "t_start": "15:25:25",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-GRAD-SETUP"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 4.4
+  },
+  "B|t|utils_clip_grad_value_|10": {
+   "arm": "B",
+   "api": "torch.nn.utils.clip_grad_value_",
+   "cluster": "ctor:iter",
+   "t_start": "15:25:29",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-GRAD-SETUP"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 4.6
+  },
+  "B|t|utils_clip_grad_value_|11": {
+   "arm": "B",
+   "api": "torch.nn.utils.clip_grad_value_",
+   "cluster": "ctor:iter",
+   "t_start": "15:25:34",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-GRAD-SETUP"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 4.9
+  },
+  "B|t|utils_clip_grad_value_|12": {
+   "arm": "B",
+   "api": "torch.nn.utils.clip_grad_value_",
+   "cluster": "ctor:iter",
+   "t_start": "15:25:39",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-GRAD-SETUP"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 4.6
+  },
+  "B|t|utils_clip_grad_value_|13": {
+   "arm": "B",
+   "api": "torch.nn.utils.clip_grad_value_",
+   "cluster": "ctor:iter",
+   "t_start": "15:25:44",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-GRAD-SETUP"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 4.7
+  },
+  "B|t|optim_SparseAdam|10": {
+   "arm": "B",
+   "api": "torch.optim.SparseAdam",
+   "cluster": "ctor:iter",
+   "t_start": "15:25:48",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-ITER-PARAMS"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 8.1
+  },
+  "B|t|optim_SparseAdam|2": {
+   "arm": "B",
+   "api": "torch.optim.SparseAdam",
+   "cluster": "ctor:iter",
+   "t_start": "15:25:56",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-ITER-PARAMS"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 8.3
+  },
+  "B|t|profiler_profile|1": {
+   "arm": "B",
+   "api": "torch.profiler.profile",
+   "cluster": "misc:profile",
+   "t_start": "15:26:05",
+   "status": "not_auto",
+   "runs": false,
+   "reason": "no mechanical rule covers this failure (data-domain/type-semantics family)",
+   "wall_s": 0.0
+  },
+  "B|t|data_Sampler|1": {
+   "arm": "B",
+   "api": "torch.utils.data.Sampler",
+   "cluster": "ctor:sampler",
+   "t_start": "15:26:46",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-CTOR-SAMPLER"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    0
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "wall_s": 4.3
+  },
+  "B|t|data_Sampler|10": {
+   "arm": "B",
+   "api": "torch.utils.data.Sampler",
+   "cluster": "ctor:sampler",
+   "t_start": "15:26:50",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-CTOR-SAMPLER"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    0
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "wall_s": 4.3
+  },
+  "B|t|data_Sampler|11": {
+   "arm": "B",
+   "api": "torch.utils.data.Sampler",
+   "cluster": "ctor:sampler",
+   "t_start": "15:26:54",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-CTOR-SAMPLER"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    0
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "wall_s": 4.1
+  },
+  "B|t|data_Sampler|12": {
+   "arm": "B",
+   "api": "torch.utils.data.Sampler",
+   "cluster": "ctor:sampler",
+   "t_start": "15:26:59",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-CTOR-SAMPLER"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    0
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "wall_s": 4.1
+  },
+  "B|t|data_Sampler|2": {
+   "arm": "B",
+   "api": "torch.utils.data.Sampler",
+   "cluster": "ctor:sampler",
+   "t_start": "15:27:03",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-CTOR-SAMPLER"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [
+    "data_source"
+   ],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    0,
+    0
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "wall_s": 4.6
+  },
+  "B|t|linalg_pinv|1": {
+   "arm": "B",
+   "api": "torch.linalg.pinv",
+   "cluster": "mig:pinv",
+   "t_start": "15:28:11",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG:eig"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 4.2
+  },
+  "B|t|lr_scheduler_ReduceLROnPlateau|3": {
+   "arm": "B",
+   "api": "torch.optim.lr_scheduler.ReduceLROnPlateau",
+   "cluster": "rarg:verbose",
+   "t_start": "15:28:29",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-ARG-DEL"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [
+    "verbose"
+   ],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "wall_s": 7.3
+  },
+  "B|t|lr_scheduler_ReduceLROnPlateau|4": {
+   "arm": "B",
+   "api": "torch.optim.lr_scheduler.ReduceLROnPlateau",
+   "cluster": "rarg:verbose",
+   "t_start": "15:28:36",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-ARG-DEL"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [
+    "verbose"
+   ],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "wall_s": 7.3
+  },
+  "B|t|nn_TransformerDecoder|5": {
+   "arm": "B",
+   "api": "torch.nn.TransformerDecoder",
+   "cluster": "mask",
+   "t_start": "15:29:24",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-MASK-BOOL"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "wall_s": 6.4
+  },
+  "A|t|Tensor_cholesky|12": {
+   "arm": "A",
+   "api": "torch.Tensor.cholesky",
+   "cluster": "mig:cholesky",
+   "t_start": "15:30:08",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 5.1,
+     "out_bytes": 320,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 9.6
+  },
+  "A|t|Tensor_lstsq|2": {
+   "arm": "A",
+   "api": "torch.Tensor.lstsq",
+   "cluster": "mig:lstsq",
+   "t_start": "15:30:34",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 5.1,
+     "out_bytes": 248,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 9.4
+  },
+  "A|t|Tensor_lstsq|3": {
+   "arm": "A",
+   "api": "torch.Tensor.lstsq",
+   "cluster": "mig:lstsq",
+   "t_start": "15:30:44",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 13.7,
+     "out_bytes": 253,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 18.4
+  },
+  "A|t|Tensor_masked_fill|10": {
+   "arm": "A",
+   "api": "torch.Tensor.masked_fill",
+   "cluster": "mask",
+   "t_start": "15:31:02",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 7.1,
+     "out_bytes": 653,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "llm_model": "glm-5.3",
+   "wall_s": 11.4
+  },
+  "A|t|Tensor_masked_fill|12": {
+   "arm": "A",
+   "api": "torch.Tensor.masked_fill",
+   "cluster": "mask",
+   "t_start": "15:31:13",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 3.6,
+     "out_bytes": 200,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "llm_model": "glm-5.3",
+   "wall_s": 7.8
+  },
+  "A|t|Tensor_masked_fill|13": {
+   "arm": "A",
+   "api": "torch.Tensor.masked_fill",
+   "cluster": "mask",
+   "t_start": "15:31:21",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 7.2,
+     "out_bytes": 488,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "llm_model": "glm-5.3",
+   "wall_s": 11.5
+  },
+  "A|t|Tensor_masked_fill_|1": {
+   "arm": "A",
+   "api": "torch.Tensor.masked_fill_",
+   "cluster": "mask",
+   "t_start": "15:31:33",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 3.2,
+     "out_bytes": 225,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "llm_model": "glm-5.3",
+   "wall_s": 7.4
+  },
+  "A|t|Tensor_masked_fill_|10": {
+   "arm": "A",
+   "api": "torch.Tensor.masked_fill_",
+   "cluster": "mask",
+   "t_start": "15:31:40",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 9.9,
+     "out_bytes": 496,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "llm_model": "glm-5.3",
+   "wall_s": 14.2
+  },
+  "A|t|Tensor_masked_fill_|11": {
+   "arm": "A",
+   "api": "torch.Tensor.masked_fill_",
+   "cluster": "mask",
+   "t_start": "15:31:54",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 5.7,
+     "out_bytes": 488,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "llm_model": "glm-5.3",
+   "wall_s": 9.9
+  },
+  "A|t|Tensor_masked_scatter_|10": {
+   "arm": "A",
+   "api": "torch.Tensor.masked_scatter_",
+   "cluster": "mask",
+   "t_start": "15:32:04",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 7.1,
+     "out_bytes": 486,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "llm_model": "glm-5.3",
+   "wall_s": 11.4
+  },
+  "A|t|Tensor_masked_scatter_|13": {
+   "arm": "A",
+   "api": "torch.Tensor.masked_scatter_",
+   "cluster": "mask",
+   "t_start": "15:32:16",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 9.5,
+     "out_bytes": 607,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "llm_model": "glm-5.3",
+   "wall_s": 13.9
+  },
+  "A|t|Tensor_masked_select|11": {
+   "arm": "A",
+   "api": "torch.Tensor.masked_select",
+   "cluster": "mask",
+   "t_start": "15:32:30",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 4.2,
+     "out_bytes": 376,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "llm_model": "glm-5.3",
+   "wall_s": 8.4
+  },
+  "A|t|Tensor_masked_select|12": {
+   "arm": "A",
+   "api": "torch.Tensor.masked_select",
+   "cluster": "mask",
+   "t_start": "15:32:38",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 5.4,
+     "out_bytes": 279,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "llm_model": "glm-5.3",
+   "wall_s": 9.7
+  },
+  "A|t|Tensor_masked_select|2": {
+   "arm": "A",
+   "api": "torch.Tensor.masked_select",
+   "cluster": "mask",
+   "t_start": "15:32:48",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 3.7,
+     "out_bytes": 201,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "llm_model": "glm-5.3",
+   "wall_s": 7.9
+  },
+  "A|t|linalg_pinv|1": {
+   "arm": "A",
+   "api": "torch.linalg.pinv",
+   "cluster": "mig:pinv",
+   "t_start": "15:34:56",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 12.2,
+     "out_bytes": 642,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "llm_model": "glm-5.3",
+   "wall_s": 16.5
+  },
+  "A|t|nn_TransformerDecoder|5": {
+   "arm": "A",
+   "api": "torch.nn.TransformerDecoder",
+   "cluster": "mask",
+   "t_start": "15:36:56",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 4.8,
+     "out_bytes": 706,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "llm_model": "glm-5.3",
+   "wall_s": 11.1
+  },
+  "A|t|utils_clip_grad_value_|1": {
+   "arm": "A",
+   "api": "torch.nn.utils.clip_grad_value_",
+   "cluster": "ctor:iter",
+   "t_start": "15:37:07",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 5.6,
+     "out_bytes": 266,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "llm_model": "glm-5.3",
+   "wall_s": 9.8
+  },
+  "A|t|utils_clip_grad_value_|10": {
+   "arm": "A",
+   "api": "torch.nn.utils.clip_grad_value_",
+   "cluster": "ctor:iter",
+   "t_start": "15:37:17",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 16.5,
+     "out_bytes": 515,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "llm_model": "glm-5.3",
+   "wall_s": 21.8
+  },
+  "A|t|utils_clip_grad_value_|11": {
+   "arm": "A",
+   "api": "torch.nn.utils.clip_grad_value_",
+   "cluster": "ctor:iter",
+   "t_start": "15:37:39",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 8.9,
+     "out_bytes": 218,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "llm_model": "glm-5.3",
+   "wall_s": 13.4
+  },
+  "A|t|utils_clip_grad_value_|12": {
+   "arm": "A",
+   "api": "torch.nn.utils.clip_grad_value_",
+   "cluster": "ctor:iter",
+   "t_start": "15:37:52",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 19.9,
+     "out_bytes": 569,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "llm_model": "glm-5.3",
+   "wall_s": 24.2
+  },
+  "A|t|utils_clip_grad_value_|13": {
+   "arm": "A",
+   "api": "torch.nn.utils.clip_grad_value_",
+   "cluster": "ctor:iter",
+   "t_start": "15:38:16",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 15.2,
+     "out_bytes": 313,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "llm_model": "glm-5.3",
+   "wall_s": 19.5
+  },
+  "A|t|optim_SparseAdam|10": {
+   "arm": "A",
+   "api": "torch.optim.SparseAdam",
+   "cluster": "ctor:iter",
+   "t_start": "15:38:36",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 15.8,
+     "out_bytes": 352,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "llm_model": "glm-5.3",
+   "wall_s": 23.6
+  },
+  "A|t|optim_SparseAdam|2": {
+   "arm": "A",
+   "api": "torch.optim.SparseAdam",
+   "cluster": "ctor:iter",
+   "t_start": "15:38:59",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 10.0,
+     "out_bytes": 310,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": true,
+   "preserved_contract": true,
+   "preserved": true,
+   "llm_model": "glm-5.3",
+   "wall_s": 17.7
+  },
+  "A|t|lr_scheduler_ReduceLROnPlateau|3": {
+   "arm": "A",
+   "api": "torch.optim.lr_scheduler.ReduceLROnPlateau",
+   "cluster": "rarg:verbose",
+   "t_start": "15:39:17",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 8.6,
+     "out_bytes": 783,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [
+    "verbose"
+   ],
+   "kwargs_added": [
+    "cooldown",
+    "eps",
+    "min_lr",
+    "mode",
+    "threshold",
+    "threshold_mode"
+   ],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 16.4
+  },
+  "A|t|lr_scheduler_ReduceLROnPlateau|4": {
+   "arm": "A",
+   "api": "torch.optim.lr_scheduler.ReduceLROnPlateau",
+   "cluster": "rarg:verbose",
+   "t_start": "15:39:33",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 6.9,
+     "out_bytes": 961,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [
+    "verbose"
+   ],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 14.6
+  },
+  "A|t|data_Sampler|1": {
+   "arm": "A",
+   "api": "torch.utils.data.Sampler",
+   "cluster": "ctor:sampler",
+   "t_start": "15:42:00",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 4.6,
+     "out_bytes": 255,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 10.3
+  },
+  "A|t|data_Sampler|10": {
+   "arm": "A",
+   "api": "torch.utils.data.Sampler",
+   "cluster": "ctor:sampler",
+   "t_start": "15:42:11",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 11.8,
+     "out_bytes": 210,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 17.7
+  },
+  "A|t|data_Sampler|11": {
+   "arm": "A",
+   "api": "torch.utils.data.Sampler",
+   "cluster": "ctor:sampler",
+   "t_start": "15:42:28",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 7.9,
+     "out_bytes": 307,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 13.7
+  },
+  "A|t|data_Sampler|12": {
+   "arm": "A",
+   "api": "torch.utils.data.Sampler",
+   "cluster": "ctor:sampler",
+   "t_start": "15:42:42",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 21.1,
+     "out_bytes": 704,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 27.0
+  },
+  "A|t|data_Sampler|2": {
+   "arm": "A",
+   "api": "torch.utils.data.Sampler",
+   "cluster": "ctor:sampler",
+   "t_start": "15:43:09",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 5.4,
+     "out_bytes": 259,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [
+    "data_source"
+   ],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 11.3
+  },
+  "C|t|Tensor_cholesky|12": {
+   "arm": "C",
+   "api": "torch.Tensor.cholesky",
+   "cluster": "mig:cholesky",
+   "t_start": "15:44:11",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    0,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 5.4
+  },
+  "C|t|Tensor_lstsq|2": {
+   "arm": "C",
+   "api": "torch.Tensor.lstsq",
+   "cluster": "mig:lstsq",
+   "t_start": "15:44:22",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "fail_tail": "",
+   "wall_s": 5.3
+  },
+  "C|t|Tensor_lstsq|3": {
+   "arm": "C",
+   "api": "torch.Tensor.lstsq",
+   "cluster": "mig:lstsq",
+   "t_start": "15:44:27",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "fail_tail": "",
+   "wall_s": 5.3
+  },
+  "C|t|Tensor_masked_fill|10": {
+   "arm": "C",
+   "api": "torch.Tensor.masked_fill",
+   "cluster": "mask",
+   "t_start": "15:44:33",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-MASK-BOOL"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": true,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "fail_tail": "",
+   "wall_s": 5.2
+  },
+  "C|t|Tensor_masked_fill|12": {
+   "arm": "C",
+   "api": "torch.Tensor.masked_fill",
+   "cluster": "mask",
+   "t_start": "15:44:38",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-MASK-BOOL"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": true,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "fail_tail": "",
+   "wall_s": 5.3
+  },
+  "C|t|Tensor_masked_fill|13": {
+   "arm": "C",
+   "api": "torch.Tensor.masked_fill",
+   "cluster": "mask",
+   "t_start": "15:44:43",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-MASK-BOOL"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": true,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "fail_tail": "",
+   "wall_s": 5.2
+  },
+  "C|t|Tensor_masked_fill_|1": {
+   "arm": "C",
+   "api": "torch.Tensor.masked_fill_",
+   "cluster": "mask",
+   "t_start": "15:44:48",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-MASK-BOOL"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": true,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "fail_tail": "",
+   "wall_s": 5.2
+  },
+  "C|t|Tensor_masked_fill_|10": {
+   "arm": "C",
+   "api": "torch.Tensor.masked_fill_",
+   "cluster": "mask",
+   "t_start": "15:44:53",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-MASK-BOOL"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": true,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    3,
+    3
+   ],
+   "fail_tail": "",
+   "wall_s": 5.3
+  },
+  "C|t|Tensor_masked_fill_|11": {
+   "arm": "C",
+   "api": "torch.Tensor.masked_fill_",
+   "cluster": "mask",
+   "t_start": "15:44:59",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-MASK-BOOL"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": true,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "fail_tail": "",
+   "wall_s": 5.6
+  },
+  "C|t|Tensor_masked_scatter_|10": {
+   "arm": "C",
+   "api": "torch.Tensor.masked_scatter_",
+   "cluster": "mask",
+   "t_start": "15:45:04",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-MASK-BOOL"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": true,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    3,
+    3
+   ],
+   "fail_tail": "",
+   "wall_s": 5.6
+  },
+  "C|t|Tensor_masked_scatter_|13": {
+   "arm": "C",
+   "api": "torch.Tensor.masked_scatter_",
+   "cluster": "mask",
+   "t_start": "15:45:10",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-MASK-BOOL"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": true,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    3,
+    3
+   ],
+   "fail_tail": "",
+   "wall_s": 5.5
+  },
+  "C|t|Tensor_masked_select|11": {
+   "arm": "C",
+   "api": "torch.Tensor.masked_select",
+   "cluster": "mask",
+   "t_start": "15:45:15",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-MASK-BOOL"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": true,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "fail_tail": "",
+   "wall_s": 5.5
+  },
+  "C|t|Tensor_masked_select|12": {
+   "arm": "C",
+   "api": "torch.Tensor.masked_select",
+   "cluster": "mask",
+   "t_start": "15:45:21",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-MASK-BOOL"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": true,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "fail_tail": "",
+   "wall_s": 5.6
+  },
+  "C|t|Tensor_masked_select|2": {
+   "arm": "C",
+   "api": "torch.Tensor.masked_select",
+   "cluster": "mask",
+   "t_start": "15:45:27",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-MASK-BOOL"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": true,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "fail_tail": "",
+   "wall_s": 5.6
+  },
+  "C|t|linalg_pinv|1": {
+   "arm": "C",
+   "api": "torch.linalg.pinv",
+   "cluster": "mig:pinv",
+   "t_start": "15:46:45",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG:eig"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": true,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 4.3
+  },
+  "C|t|nn_TransformerDecoder|5": {
+   "arm": "C",
+   "api": "torch.nn.TransformerDecoder",
+   "cluster": "mask",
+   "t_start": "15:47:11",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-MASK-BOOL"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": true,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 3.2
+  },
+  "C|t|utils_clip_grad_value_|1": {
+   "arm": "C",
+   "api": "torch.nn.utils.clip_grad_value_",
+   "cluster": "ctor:iter",
+   "t_start": "15:47:14",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-GRAD-SETUP"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": true,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "C|t|utils_clip_grad_value_|10": {
+   "arm": "C",
+   "api": "torch.nn.utils.clip_grad_value_",
+   "cluster": "ctor:iter",
+   "t_start": "15:47:17",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-GRAD-SETUP"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": true,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "C|t|utils_clip_grad_value_|11": {
+   "arm": "C",
+   "api": "torch.nn.utils.clip_grad_value_",
+   "cluster": "ctor:iter",
+   "t_start": "15:47:19",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-GRAD-SETUP"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": true,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "C|t|utils_clip_grad_value_|12": {
+   "arm": "C",
+   "api": "torch.nn.utils.clip_grad_value_",
+   "cluster": "ctor:iter",
+   "t_start": "15:47:21",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-GRAD-SETUP"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": true,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "C|t|utils_clip_grad_value_|13": {
+   "arm": "C",
+   "api": "torch.nn.utils.clip_grad_value_",
+   "cluster": "ctor:iter",
+   "t_start": "15:47:23",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-GRAD-SETUP"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": true,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "C|t|optim_SparseAdam|10": {
+   "arm": "C",
+   "api": "torch.optim.SparseAdam",
+   "cluster": "ctor:iter",
+   "t_start": "15:47:25",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-ITER-PARAMS"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": true,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 3.7
+  },
+  "C|t|optim_SparseAdam|2": {
+   "arm": "C",
+   "api": "torch.optim.SparseAdam",
+   "cluster": "ctor:iter",
+   "t_start": "15:47:29",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-ITER-PARAMS"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": true,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 3.7
+  },
+  "C|t|lr_scheduler_ReduceLROnPlateau|3": {
+   "arm": "C",
+   "api": "torch.optim.lr_scheduler.ReduceLROnPlateau",
+   "cluster": "rarg:verbose",
+   "t_start": "15:47:33",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-ARG-DEL"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [
+    "verbose"
+   ],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "fail_tail": "",
+   "wall_s": 3.8
+  },
+  "C|t|lr_scheduler_ReduceLROnPlateau|4": {
+   "arm": "C",
+   "api": "torch.optim.lr_scheduler.ReduceLROnPlateau",
+   "cluster": "rarg:verbose",
+   "t_start": "15:47:36",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-ARG-DEL"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [
+    "verbose"
+   ],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 3.8
+  },
+  "C|t|profiler_profile|1": {
+   "arm": "C",
+   "api": "torch.profiler.profile",
+   "cluster": "misc:profile",
+   "t_start": "15:47:53",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 22.4,
+     "out_bytes": 302,
+     "status": "ok",
+     "preserved": false
+    },
+    {
+     "att": 2,
+     "llm_s": 12.7,
+     "out_bytes": 702,
+     "status": "ok",
+     "preserved": false
+    },
+    {
+     "att": 3,
+     "llm_s": 7.4,
+     "out_bytes": 404,
+     "status": "ok",
+     "preserved": false
+    }
+   ],
+   "contract_violation_seen": true,
+   "status": "refused_after_attempts",
+   "runs": false,
+   "preserved": false,
+   "wall_s": 49.0
+  },
+  "C|t|data_Sampler|1": {
+   "arm": "C",
+   "api": "torch.utils.data.Sampler",
+   "cluster": "ctor:sampler",
+   "t_start": "15:49:01",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-CTOR-SAMPLER"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    0
+   ],
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "C|t|data_Sampler|10": {
+   "arm": "C",
+   "api": "torch.utils.data.Sampler",
+   "cluster": "ctor:sampler",
+   "t_start": "15:49:03",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-CTOR-SAMPLER"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    0
+   ],
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "C|t|data_Sampler|11": {
+   "arm": "C",
+   "api": "torch.utils.data.Sampler",
+   "cluster": "ctor:sampler",
+   "t_start": "15:49:05",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-CTOR-SAMPLER"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    0
+   ],
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "C|t|data_Sampler|12": {
+   "arm": "C",
+   "api": "torch.utils.data.Sampler",
+   "cluster": "ctor:sampler",
+   "t_start": "15:49:07",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-CTOR-SAMPLER"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    0
+   ],
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "C|t|data_Sampler|2": {
+   "arm": "C",
+   "api": "torch.utils.data.Sampler",
+   "cluster": "ctor:sampler",
+   "t_start": "15:49:09",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-CTOR-SAMPLER"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [
+    "data_source"
+   ],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    0,
+    0
+   ],
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "A|t|profiler_profile|1": {
+   "arm": "A",
+   "api": "torch.profiler.profile",
+   "cluster": "misc:profile",
+   "t_start": "15:51:57",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 24.3,
+     "out_bytes": 0,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": true,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "kwargs_removed": null,
+   "kwargs_added": null,
+   "value_changed": null,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 24.3
+  },
+  "A|t|Tensor_eig|1": {
+   "arm": "A",
+   "api": "torch.Tensor.eig",
+   "cluster": "mig:eig",
+   "t_start": "16:06:31",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 4.8,
+     "out_bytes": 327,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [
+    "eigenvectors"
+   ],
+   "kwargs_added": [],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 7.0
+  },
+  "A|t|Tensor_symeig|1": {
+   "arm": "A",
+   "api": "torch.Tensor.symeig",
+   "cluster": "misc:symeig",
+   "t_start": "16:06:39",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 6.3,
+     "out_bytes": 342,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [
+    "eigenvectors",
+    "upper"
+   ],
+   "kwargs_added": [
+    "UPLO"
+   ],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 8.5
+  },
+  "A|t|Tensor_stft|1": {
+   "arm": "A",
+   "api": "torch.Tensor.stft",
+   "cluster": "rdefault:stft",
+   "t_start": "16:06:47",
+   "attempts": [
+    {
+     "att": 1,
+     "llm_s": 3.3,
+     "out_bytes": 94,
+     "status": "ok"
+    }
+   ],
+   "status": "ok",
+   "runs": true,
+   "attempts_used": 1,
+   "empty": false,
+   "guarded": false,
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [
+    "return_complex"
+   ],
+   "value_changed": [],
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "llm_model": "glm-5.3",
+   "wall_s": 5.5
+  },
+  "C|t|Tensor_eig|1": {
+   "arm": "C",
+   "api": "torch.Tensor.eig",
+   "cluster": "mig:eig",
+   "t_start": "16:06:53",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [
+    "eigenvectors"
+   ],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "C|t|Tensor_symeig|1": {
+   "arm": "C",
+   "api": "torch.Tensor.symeig",
+   "cluster": "misc:symeig",
+   "t_start": "08:42:51",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-ARG-DEL",
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [
+    "eigenvectors",
+    "upper"
+   ],
+   "kwargs_added": [
+    "UPLO"
+   ],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 5.4,
+   "t_start_orig": "16:06:55",
+   "_rerun_1214": "symeig rule fixed (upper -> UPLO); candidate regenerated and replayed",
+   "api_ok_strict": false,
+   "api_ok_contract": true
+  },
+  "C|t|Tensor_stft|1": {
+   "arm": "C",
+   "api": "torch.Tensor.stft",
+   "cluster": "rdefault:stft",
+   "t_start": "16:07:00",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-DEFAULT-ADD"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [
+    "return_complex"
+   ],
+   "value_changed": [],
+   "args_len": [
+    0,
+    0
+   ],
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|Tensor_masked_fill|12": {
+   "arm": "D",
+   "api": "torch.Tensor.masked_fill",
+   "cluster": "mask",
+   "err_key": "runtimeerror: masked_fill_ only supports boolean masks, but got mask with dtype __int<n>",
+   "cluster_size": 2,
+   "t_start": "16:14:44",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.1,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.1
+  },
+  "D|t|Tensor_masked_fill|13": {
+   "arm": "D",
+   "api": "torch.Tensor.masked_fill",
+   "cluster": "mask",
+   "err_key": "runtimeerror: masked_fill_ only supports boolean masks, but got mask with dtype __int<n>",
+   "cluster_size": 2,
+   "t_start": "16:14:46",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 2.2,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 2.2
+  },
+  "B|t|eig|1": {
+   "arm": "B",
+   "api": "torch.eig",
+   "cluster": "mig:eig",
+   "t_start": "12:04:56",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "wall_s": 3.3,
+   "rerun_note": "regenerated 2026-12-13 (deterministic: rules, no model call); replaces a record that predated the 10-14 id migration"
+  },
+  "C|t|eig|1": {
+   "arm": "C",
+   "api": "torch.eig",
+   "cluster": "mig:eig",
+   "t_start": "12:04:59",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [],
+   "value_changed": [],
+   "args_len": [
+    2,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 3.4,
+   "rerun_note": "regenerated 2026-12-13 (deterministic: rules, no model call); replaces a record that predated the 10-14 id migration"
+  },
+  "B|t|stft|1": {
+   "arm": "B",
+   "api": "torch.stft",
+   "cluster": "rdefault:stft",
+   "t_start": "12:05:03",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-DEFAULT-ADD"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": true,
+   "api_ok_contract": true,
+   "kwargs_removed": [],
+   "kwargs_added": [
+    "return_complex"
+   ],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "wall_s": 3.4,
+   "rerun_note": "regenerated 2026-12-13 (deterministic: rules, no model call); replaces a record that predated the 10-14 id migration"
+  },
+  "C|t|stft|1": {
+   "arm": "C",
+   "api": "torch.stft",
+   "cluster": "rdefault:stft",
+   "t_start": "12:05:06",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-DEFAULT-ADD"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [],
+   "kwargs_added": [
+    "return_complex"
+   ],
+   "value_changed": [],
+   "args_len": [
+    2,
+    2
+   ],
+   "fail_tail": "",
+   "wall_s": 3.3,
+   "rerun_note": "regenerated 2026-12-13 (deterministic: rules, no model call); replaces a record that predated the 10-14 id migration"
+  },
+  "B|t|symeig|1": {
+   "arm": "B",
+   "api": "torch.symeig",
+   "cluster": "mig:symeig",
+   "t_start": "08:42:33",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "fail_tail": "",
+   "api_ok_strict": false,
+   "api_ok_contract": true,
+   "kwargs_removed": [
+    "eigenvectors"
+   ],
+   "kwargs_added": [
+    "UPLO"
+   ],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "guarded": false,
+   "empty": false,
+   "preserved_strict": false,
+   "preserved_contract": true,
+   "preserved": false,
+   "wall_s": 4.3,
+   "rerun_note": "regenerated 2026-12-13 (deterministic: rules, no model call); replaces a record that predated the 10-14 id migration",
+   "t_start_orig": "12:05:10",
+   "_rerun_1214": "symeig rule fixed (upper -> UPLO); candidate regenerated and replayed"
+  },
+  "C|t|symeig|1": {
+   "arm": "C",
+   "api": "torch.symeig",
+   "cluster": "mig:symeig",
+   "t_start": "08:42:53",
+   "status": "ok",
+   "runs": true,
+   "rules": [
+    "R-API-MIG"
+   ],
+   "via": "rule",
+   "preserved": true,
+   "preserved_contract": true,
+   "preserved_strict": false,
+   "guarded": false,
+   "empty": false,
+   "kwargs_removed": [
+    "eigenvectors"
+   ],
+   "kwargs_added": [
+    "UPLO"
+   ],
+   "value_changed": [],
+   "args_len": [
+    1,
+    1
+   ],
+   "fail_tail": "",
+   "wall_s": 4.3,
+   "rerun_note": "regenerated 2026-12-13 (deterministic: rules, no model call); replaces a record that predated the 10-14 id migration",
+   "t_start_orig": "12:05:13",
+   "_rerun_1214": "symeig rule fixed (upper -> UPLO); candidate regenerated and replayed",
+   "api_ok_strict": false,
+   "api_ok_contract": true
+  },
+  "D|t|eig|1": {
+   "arm": "D",
+   "api": "torch.eig",
+   "cluster": "mig:eig",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. `torch.linalg.e",
+   "cluster_size": 7,
+   "t_start": "12:05:16",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 3.3,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 3.3,
+   "rerun_note": "regenerated 2026-12-13 (deterministic: stored cluster template, no model call); replaces a record that predated the 10-14 id migration"
+  },
+  "D|t|stft|1": {
+   "arm": "D",
+   "api": "torch.stft",
+   "cluster": "rdefault:stft",
+   "err_key": "runtimeerror: stft requires the return_complex parameter be given for real inputs, and will further ",
+   "cluster_size": 2,
+   "t_start": "12:05:20",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 3.3,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 3.3,
+   "rerun_note": "regenerated 2026-12-13 (deterministic: stored cluster template, no model call); replaces a record that predated the 10-14 id migration"
+  },
+  "D|t|symeig|1": {
+   "arm": "D",
+   "api": "torch.symeig",
+   "cluster": "mig:symeig",
+   "err_key": "runtimeerror: this function was deprecated since version <n>.<n> and is now removed. the default beh",
+   "cluster_size": 5,
+   "t_start": "12:05:23",
+   "status": "ok",
+   "runs": true,
+   "replay_s": 3.4,
+   "api_ok_strict": false,
+   "api_ok_contract": false,
+   "preserved_strict": false,
+   "preserved_contract": false,
+   "preserved": false,
+   "fail_tail": "",
+   "wall_s": 3.4,
+   "rerun_note": "regenerated 2026-12-13 (deterministic: stored cluster template, no model call); replaces a record that predated the 10-14 id migration"
+  }
+ }
+}

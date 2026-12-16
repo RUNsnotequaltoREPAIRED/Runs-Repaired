@@ -1,0 +1,7 @@
+import pickle
+import numpy as np
+import tensorflow
+data = pickle.load(open('tools/cedar_corpus/generated_input/args/tensorflow/2.1.0/tf.keras.layers.AveragePooling1D/720e529c7d2e922d29de18a3add8740a91ee2de7.p', 'rb'))
+if 'pool_size' not in data:
+    data['pool_size'] = 2
+tensorflow.keras.layers.AveragePooling1D(**data)

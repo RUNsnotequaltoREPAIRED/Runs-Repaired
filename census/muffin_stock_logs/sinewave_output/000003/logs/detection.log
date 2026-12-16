@@ -1,0 +1,34 @@
+[ERROR] Crash when training model with tensorflow
+Traceback (most recent call last):
+  File ".\tools\Muffin\src\incons_detection\train.py", line 228, in <module>
+    model, input_objects_names, output_layers_names, x, y, ins, ins_value = __prepare(flags.loss, flags.optimizer, flags.training_instances_path, flags.ground_truths_path, flags.model_path, flags.model_info_path)
+  File ".\tools\Muffin\src\incons_detection\train.py", line 23, in __prepare
+    model.compile(loss=loss_type, optimizer=optimizer_type)  # 使用相同的训练配置
+  File "<TOOLS>/py36\lib\site-packages\keras\engine\training.py", line 139, in compile
+    loss_function = losses.get(loss)
+  File "<TOOLS>/py36\lib\site-packages\keras\losses.py", line 133, in get
+    return deserialize(identifier)
+  File "<TOOLS>/py36\lib\site-packages\keras\losses.py", line 114, in deserialize
+    printable_module_name='loss function')
+  File "<TOOLS>/py36\lib\site-packages\keras\utils\generic_utils.py", line 165, in deserialize_keras_object
+    ':' + function_name)
+ValueError: Unknown loss function:huber_loss
+
+
+[ERROR] Crash when training model with theano
+Traceback (most recent call last):
+  File ".\tools\Muffin\src\incons_detection\train.py", line 228, in <module>
+    model, input_objects_names, output_layers_names, x, y, ins, ins_value = __prepare(flags.loss, flags.optimizer, flags.training_instances_path, flags.ground_truths_path, flags.model_path, flags.model_info_path)
+  File ".\tools\Muffin\src\incons_detection\train.py", line 23, in __prepare
+    model.compile(loss=loss_type, optimizer=optimizer_type)  # 使用相同的训练配置
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\keras\engine\training.py", line 139, in compile
+    loss_function = losses.get(loss)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\keras\losses.py", line 133, in get
+    return deserialize(identifier)
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\keras\losses.py", line 114, in deserialize
+    printable_module_name='loss function')
+  File "<TOOLS>/py36-venv-theano\lib\site-packages\keras\utils\generic_utils.py", line 165, in deserialize_keras_object
+    ':' + function_name)
+ValueError: Unknown loss function:huber_loss
+
+

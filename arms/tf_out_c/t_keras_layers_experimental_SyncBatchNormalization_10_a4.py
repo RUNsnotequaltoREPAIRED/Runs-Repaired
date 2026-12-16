@@ -1,0 +1,5 @@
+"\nTask 1: import TensorFlow 2.10.0\nTask 2: Generate input data\nTask 3: Call the API tf.keras.layers.experimental.SyncBatchNormalization (migrated to tf.keras.layers.BatchNormalization with synchronized=True)\ntf.keras.layers.BatchNormalization(axis=-1,momentum=0.99,epsilon=0.001,center=True,scale=True,beta_initializer='zeros',gamma_initializer='ones',moving_mean_initializer='zeros',moving_variance_initializer='ones',beta_regularizer=None,gamma_regularizer=None,beta_constraint=None,gamma_constraint=None,synchronized=True,**kwargs)\n"
+import tensorflow as tf
+x_data = tf.random.normal([4, 32, 32, 3])
+model = tf.keras.layers.BatchNormalization(axis=(- 1), momentum=0.99, epsilon=0.001, center=True, scale=True, beta_initializer='zeros', gamma_initializer='ones', moving_mean_initializer='zeros', moving_variance_initializer='ones', beta_regularizer=None, gamma_regularizer=None, beta_constraint=None, gamma_constraint=None, synchronized=True)
+model.build(x_data.shape)

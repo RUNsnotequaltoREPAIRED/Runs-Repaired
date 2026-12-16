@@ -1,0 +1,103 @@
+{
+ "gen_done": {
+  "tf.image.encode_png": {
+   "yaml": "tf.image.encode_png.yaml",
+   "exit": 0,
+   "ok_seeds": 46,
+   "excpt_seeds": 4,
+   "wall_s": 144.3
+  },
+  "tf.keras.layers.AveragePooling2D": {
+   "yaml": "tf.keras.layers.AveragePooling2D.yaml",
+   "exit": 0,
+   "ok_seeds": 38,
+   "excpt_seeds": 0,
+   "wall_s": 109.8
+  },
+  "tf.keras.layers.BatchNormalization": {
+   "yaml": "tf.keras.layers.BatchNormalization.yaml",
+   "exit": 0,
+   "ok_seeds": 49,
+   "excpt_seeds": 0,
+   "wall_s": 572.7
+  },
+  "tf.keras.layers.Conv2D": {
+   "yaml": "tf.keras.layers.Conv2D.yaml",
+   "exit": 0,
+   "ok_seeds": 45,
+   "excpt_seeds": 10,
+   "wall_s": 526.2
+  },
+  "tf.keras.layers.MaxPool2D": {
+   "yaml": "tf.keras.layers.MaxPool2D.yaml",
+   "exit": 0,
+   "ok_seeds": 46,
+   "excpt_seeds": 0,
+   "wall_s": 412.3
+  },
+  "tf.keras.layers.SeparableConv2D": {
+   "yaml": "tf.keras.layers.SeparableConv2D.yaml",
+   "exit": 0,
+   "ok_seeds": 34,
+   "excpt_seeds": 0,
+   "wall_s": 106.4
+  },
+  "tf.keras.layers.ZeroPadding2D": {
+   "yaml": "tf.keras.layers.ZeroPadding2D.yaml",
+   "exit": 0,
+   "ok_seeds": 14,
+   "excpt_seeds": 18,
+   "wall_s": 91.3
+  },
+  "tf.keras.layers.DepthwiseConv2D": {
+   "yaml": "tf.keras.layers.depthwiseconv2d.yaml",
+   "exit": 0,
+   "ok_seeds": 38,
+   "excpt_seeds": 0,
+   "wall_s": 108.4
+  },
+  "tf.keras.layers.GRU": {
+   "yaml": "tf.keras.layers.gru.yaml",
+   "exit": 0,
+   "ok_seeds": 46,
+   "excpt_seeds": 10,
+   "wall_s": 103.0
+  },
+  "tf.keras.layers.GRUCell": {
+   "yaml": "tf.keras.layers.grucell.yaml",
+   "exit": 0,
+   "ok_seeds": 37,
+   "excpt_seeds": 0,
+   "wall_s": 105.5
+  },
+  "tf.keras.layers.LSTM": {
+   "yaml": "tf.keras.layers.lstm.yaml",
+   "exit": 0,
+   "ok_seeds": 39,
+   "excpt_seeds": 0,
+   "wall_s": 109.7
+  },
+  "tf.keras.layers.LSTMCell": {
+   "yaml": "tf.keras.layers.lstmcell.yaml",
+   "exit": 0,
+   "ok_seeds": 38,
+   "excpt_seeds": 0,
+   "wall_s": 108.3
+  },
+  "tf.keras.layers.RNN": {
+   "yaml": "tf.keras.layers.rnn.yaml",
+   "exit": 0,
+   "ok_seeds": 0,
+   "excpt_seeds": 48,
+   "wall_s": 133.5
+  },
+  "tf.keras.layers.SimpleRNNCell": {
+   "yaml": "tf.keras.layers.simplernncell.yaml",
+   "exit": 0,
+   "ok_seeds": 36,
+   "excpt_seeds": 0,
+   "wall_s": 99.2
+  }
+ },
+ "gen_fail": {}
+}

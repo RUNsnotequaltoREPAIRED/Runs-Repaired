@@ -1,0 +1,119 @@
+# The preservation calibers as implemented
+
+This note states the two calibers the paper reports (Strict and Contract), the
+code that implements them, and the corrections made to that code during the
+revision. Every paper number is regenerated from the records in this release
+by `paper-tables/gen_tables.py` (tables) and `paper-tables/check_numbers.py`
+(assertions; needs the corpora and the original project layout, see `PATHS.md`).
+
+## What is compared
+
+A repair is judged at the **tested call**: the call of the API the invalid
+script failed on. Two calibers score it.
+
+**Strict (conservative).** The callee keeps its exact name and is still called
+through the library; a removed binding must hold exactly the source-version
+default of its argument; an added binding must restore the source-version
+default; no surviving binding changes value.
+
+**Contract (operational).** The callee may be an officially directed migration
+(whitelisted); a removal must be named by the error message **and** no longer
+accepted by the target --- deleting an argument the target still accepts is a
+value change in disguise, because the call then falls back to the default; an
+addition must be a source-default restoration or a whitelisted alias migration
+carrying the source-side value; no surviving binding changes value.
+
+A **guard** is a try/except handler around the tested call, a conditional
+feature check (`hasattr` / `getattr` / `None` test) that encloses it, an
+early-exit guard before it, or the same through a helper function. Guards are
+flagged separately; a guarded candidate runs but tests nothing.
+
+**Net-run candidates.** In every table of the paper, Strict and Contract are
+computed over net-run candidates: those that run, are not empty, and are not
+guarded. The per-item records keep the verdict and the guard flag apart.
+
+## Keras axis: `replication/posthoc_v22.py`
+
+`judge_item(item, candidate_source)` resolves the arguments the tested call
+actually receives at its call site, against the pickled argument dictionary the
+original script deserializes:
+
+- `**data` where `data` is the deserialized dictionary, a copy of it, or a
+  filter with literal keys over it is resolved; the effect of `pop` / `del` /
+  item assignment / `setdefault` / `update` on the tracked dictionary is
+  computed, including keys popped through a loop over a literal list;
+- anything the audit cannot resolve is **non-preservation**: a copy of the
+  dictionary rebuilt and unpacked at the call site (`Dropout(**fixed)` with
+  `fixed` constructed in the script), a filter whose condition depends on a
+  non-literal (`k in valid_params` from `inspect.signature`), keys removed at
+  runtime from the error text, the dictionary passed to another function,
+  positional arguments at the tested call;
+- a candidate that rebinds the tested callee (assigns the attribute, defines a
+  same-named stand-in and calls it bare) is non-preservation under Strict; it
+  is preservation under Contract only on the inert-revival whitelist
+  (`manual_variable_initialization`, the one API the rule layer's R-SHIM
+  revives);
+- "no longer accepted by the target" is read from the target's own error
+  (`Unrecognized keyword arguments ...`) or from the target's constructor
+  parameter table (`audit/k3_params_v4.json`, introspected from the pinned
+  target stack);
+- `guarded_call(source, api)` is the AST guard detector.
+
+`replication/posthoc_am2ads.py` applies it to the model/budget conditions and
+the 8,000-token re-run; `supplementary/scripts/e_analyze.py` to the December
+runs; `replication/final_agg.py`, `strict331_recompute.py`, `b_eagle16.py`,
+and `judge/judge_summary.py` aggregate.
+
+The per-item audit of every contract-arm attempt --- the October primary
+condition and the December contract-arm conditions (reasoning off, the control
+samples, the prompt ablation) --- is `supplementary/records/e_audit_contract.json`:
+per item, whether the arm accepted it, whether its last runnable candidate is
+contract-clean and unguarded (`gate_strict`), and each attempt's verdicts. The
+paper's clean pools are the accepted items plus the `gate_strict` items plus the
+38 rule-layer items that never reach the LLM.
+
+## tf and torch axes: `torch_preserved(..., err=)` in `replication/torch_axis/harness_t.py`
+
+Both corpora bind arguments inline, so the kernel compares the tested API's
+invocations: configuration keywords and positional-argument counts, with the
+three writing forms `F(a, k=v)`, `F(k=v)(a)`, and `v = F(k=v); v(a)` read as
+one invocation. Every invocation is compared and their count must match.
+Strict requires the exact callee name (case-sensitive: a function-to-class
+rename such as `tf.losses.hinge` to `tf.losses.Hinge` is a migration, not
+strict preservation). Removals must be prescribed by the migration table, or
+named by the error and either rejected by the target or equal to the
+source-side default (e.g. `reduction=AUTO`); additions must be on the whitelist
+with the source-side value (`return_complex=False`, `UPLO='U'`, `mode='reduced'`).
+Positional counts may change only in an official form: a whitelisted migration,
+a constructor the target says takes no arguments, or a positional constant
+re-passed as a same-valued keyword. One directed coercion is admitted under
+Contract only: a mask argument wrapped in `.bool()` where the target's error
+names the mask. `replication/tf_axis/harness_tf.py` (`preserved_tf`) adds the
+tf module-migration and did-you-mean whitelists.
+
+Decision time versus post hoc: the October runs decided on the tested API's
+first invocation only (`replication/torch_axis/harness_t_october.py` is the
+torch-axis harness as it ran; the tf axis wrapped the same function); the
+metric above re-judges every invocation, which is how the one tf violation
+surfaces. On every axis, *empty* means a zero-byte candidate or one that is
+blank or comments only.
+
+## Corrections made in this revision
+
+| What changed | Why | Effect on the paper |
+|---|---|---|
+| Keras: arguments resolved at the call site; unresolvable rewrites, runtime key removal, and rebound callees scored non-preservation | The previous audit tracked one variable name; a candidate could rebuild a copy of the dictionary, clamp a value, and unpack it at the call site --- the paper's own running example passed both calibers this way | Free-form arm, primary condition (Table 3): Contract 107 to 90, Strict 66 to 42 |
+| Keras: a removed argument the target still accepts is a value change | The contract caliber had admitted any error-named removal; for a value-domain violation the fix is to delete the offending argument and let the call fall back to the default | Contract arm, clean pool: 127 to 103 (October), 150 to 113 (reasoning off), 111 to 93 (prompt ablation) |
+| Keras: callee rebinding detected | A locally defined stand-in for a removed API kept the call name | Counted as replacement (Strict and Contract), except the inert-revival whitelist |
+| All axes: Strict and Contract over net-run candidates | Guarded candidates ran but tested nothing; the Keras rows had included them while the tf/torch rows did not | Table 3 and Table 4 columns unified; the three-model ordering under Strict changes (GLM-4.6 leads; the primary model and Flash are level) |
+| tf/torch: every invocation of the tested API compared | Only the first invocation had been compared | One tf contract-arm acceptance (a positional argument the original never passed) is a violation: 158/158 to 157/158; free-form tf 77 to 76; torch 62 to 61 |
+| tf/torch: whitelisted additions must carry the source-side value | The whitelist had been checked by keyword name only | `return_complex=True` is not the source default; the torch free-form item is no longer preserved |
+| tf/torch: removals judged from the error text and the source-side default (`reduction=AUTO`) | The decision-time list hardcoded three keyword names and one special case; a removal of the source-side default is not a change of what the source expressed | tf rules arm: Strict 1 to 39; tf contract arm Strict 39 to 76; two refused items whose candidates only delete an error-named, target-rejected argument satisfy the contract under the final audit (`audit/tf_refusal_split.json`: one counted) |
+| torch: `torch.symeig` rule translates `upper` into `UPLO='U'` | The hand-transcribed rule dropped `upper`; `torch.linalg.eigh` reads the lower triangle by default, so six rule repairs decomposed the other triangle | The twelve regenerated candidates reconcile with the original output: rule arm genuine differences 6 to 0 |
+| Judge summary scored on final candidates under the final calibers | Two tf rows had been counted as positives although their candidates never ran; one row had been judged on an earlier attempt | Positives 61 to 55 (26 torch, 12 Keras, 17 tf), judgments 183 to 165, majority-PARTIAL 7 to 2; rejections now reported per axis (`judge/NOTES.md`) |
+
+Records affected: `audit/*.json`, `arms/torch_results.json` (twelve symeig
+records, regenerated by `replication/torch_axis/fix_symeig_rerun.py`),
+`behavior/recon_behavior_final.json`, `supplementary/records/e_summary.json`
+and `e_audit_keras.json`. Back-ups of the pre-revision records are not part of
+the release.

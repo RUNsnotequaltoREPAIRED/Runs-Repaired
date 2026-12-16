@@ -1,0 +1,779 @@
+{
+ "A|t|Tensor_cholesky|12": {
+  "verdict": "exact"
+ },
+ "A|t|Tensor_eig|1": {
+  "verdict": "linalg_partial_num"
+ },
+ "A|t|Tensor_lstsq|2": {
+  "verdict": "both_empty"
+ },
+ "A|t|Tensor_lstsq|3": {
+  "verdict": "linalg_partial_num"
+ },
+ "A|t|Tensor_masked_fill_|1": {
+  "verdict": "exact"
+ },
+ "A|t|Tensor_masked_fill_|10": {
+  "verdict": "content_diff_real"
+ },
+ "A|t|Tensor_masked_fill_|11": {
+  "verdict": "content_diff_real"
+ },
+ "A|t|Tensor_masked_fill|10": {
+  "verdict": "content_diff_real"
+ },
+ "A|t|Tensor_masked_fill|12": {
+  "verdict": "exact"
+ },
+ "A|t|Tensor_masked_fill|13": {
+  "verdict": "numeric_close_norm"
+ },
+ "A|t|Tensor_masked_scatter_|10": {
+  "verdict": "content_diff_real"
+ },
+ "A|t|Tensor_masked_scatter_|13": {
+  "verdict": "numeric_close_norm"
+ },
+ "A|t|Tensor_masked_select|11": {
+  "verdict": "exact"
+ },
+ "A|t|Tensor_masked_select|12": {
+  "verdict": "content_diff_real"
+ },
+ "A|t|Tensor_masked_select|2": {
+  "verdict": "exact"
+ },
+ "A|t|Tensor_stft|1": {
+  "verdict": "both_empty"
+ },
+ "A|t|Tensor_symeig|1": {
+  "verdict": "numeric_close"
+ },
+ "A|t|cholesky|1": {
+  "verdict": "exact"
+ },
+ "A|t|cholesky|10": {
+  "verdict": "exact"
+ },
+ "A|t|cholesky|11": {
+  "verdict": "exact"
+ },
+ "A|t|cholesky|2": {
+  "verdict": "content_diff_real"
+ },
+ "A|t|cholesky|3": {
+  "verdict": "both_empty"
+ },
+ "A|t|data_Sampler|1": {
+  "verdict": "form_equivalent"
+ },
+ "A|t|data_Sampler|10": {
+  "verdict": "form_equivalent"
+ },
+ "A|t|data_Sampler|11": {
+  "verdict": "form_equivalent"
+ },
+ "A|t|data_Sampler|12": {
+  "verdict": "numeric_close_norm"
+ },
+ "A|t|data_Sampler|2": {
+  "verdict": "both_empty"
+ },
+ "A|t|eig|10": {
+  "verdict": "linalg_partial_num"
+ },
+ "A|t|eig|11": {
+  "verdict": "linalg_partial_num"
+ },
+ "A|t|eig|12": {
+  "verdict": "linalg_partial_num"
+ },
+ "A|t|eig|13": {
+  "verdict": "linalg_partial_num"
+ },
+ "A|t|linalg_pinv|1": {
+  "verdict": "content_diff_real"
+ },
+ "A|t|lr_scheduler_ReduceLROnPlateau|3": {
+  "verdict": "both_empty"
+ },
+ "A|t|lr_scheduler_ReduceLROnPlateau|4": {
+  "verdict": "orig_no_output"
+ },
+ "A|t|lstsq|1": {
+  "verdict": "both_empty"
+ },
+ "A|t|lstsq|10": {
+  "verdict": "both_empty"
+ },
+ "A|t|lstsq|11": {
+  "verdict": "linalg_partial_num"
+ },
+ "A|t|lstsq|12": {
+  "verdict": "linalg_partial_num"
+ },
+ "A|t|lstsq|13": {
+  "verdict": "linalg_partial_num"
+ },
+ "A|t|matrix_rank|1": {
+  "verdict": "exact"
+ },
+ "A|t|matrix_rank|10": {
+  "verdict": "exact"
+ },
+ "A|t|matrix_rank|11": {
+  "verdict": "exact"
+ },
+ "A|t|matrix_rank|12": {
+  "verdict": "exact"
+ },
+ "A|t|matrix_rank|13": {
+  "verdict": "exact"
+ },
+ "A|t|nn_TransformerDecoder|5": {
+  "verdict": "exact"
+ },
+ "A|t|optim_SparseAdam|10": {
+  "verdict": "both_empty"
+ },
+ "A|t|optim_SparseAdam|2": {
+  "verdict": "both_empty"
+ },
+ "A|t|poisson|3": {
+  "verdict": "content_diff_real"
+ },
+ "A|t|profiler_profile|1": {
+  "verdict": "both_empty"
+ },
+ "A|t|qr|1": {
+  "verdict": "exact"
+ },
+ "A|t|qr|10": {
+  "verdict": "exact"
+ },
+ "A|t|qr|11": {
+  "verdict": "exact"
+ },
+ "A|t|qr|12": {
+  "verdict": "numeric_close"
+ },
+ "A|t|qr|13": {
+  "verdict": "exact"
+ },
+ "A|t|symeig|10": {
+  "verdict": "exact"
+ },
+ "A|t|symeig|11": {
+  "verdict": "exact"
+ },
+ "A|t|symeig|12": {
+  "verdict": "numeric_close_norm"
+ },
+ "A|t|symeig|13": {
+  "verdict": "exact"
+ },
+ "A|t|utils_clip_grad_value_|1": {
+  "verdict": "grad_precondition"
+ },
+ "A|t|utils_clip_grad_value_|10": {
+  "verdict": "grad_precondition"
+ },
+ "A|t|utils_clip_grad_value_|11": {
+  "verdict": "grad_precondition"
+ },
+ "A|t|utils_clip_grad_value_|12": {
+  "verdict": "grad_precondition"
+ },
+ "A|t|utils_clip_grad_value_|13": {
+  "verdict": "grad_precondition"
+ },
+ "B|t|Tensor_cholesky|12": {
+  "verdict": "exact"
+ },
+ "B|t|Tensor_eig|1": {
+  "verdict": "linalg_partial_num"
+ },
+ "B|t|Tensor_lstsq|2": {
+  "verdict": "both_empty"
+ },
+ "B|t|Tensor_lstsq|3": {
+  "verdict": "linalg_partial_num"
+ },
+ "B|t|Tensor_masked_fill_|1": {
+  "verdict": "exact"
+ },
+ "B|t|Tensor_masked_fill_|10": {
+  "verdict": "exact"
+ },
+ "B|t|Tensor_masked_fill_|11": {
+  "verdict": "exact"
+ },
+ "B|t|Tensor_masked_fill|10": {
+  "verdict": "exact"
+ },
+ "B|t|Tensor_masked_fill|12": {
+  "verdict": "exact"
+ },
+ "B|t|Tensor_masked_fill|13": {
+  "verdict": "exact"
+ },
+ "B|t|Tensor_masked_scatter_|10": {
+  "verdict": "exact"
+ },
+ "B|t|Tensor_masked_scatter_|13": {
+  "verdict": "exact"
+ },
+ "B|t|Tensor_masked_select|11": {
+  "verdict": "exact"
+ },
+ "B|t|Tensor_masked_select|12": {
+  "verdict": "exact"
+ },
+ "B|t|Tensor_masked_select|2": {
+  "verdict": "exact"
+ },
+ "B|t|Tensor_stft|1": {
+  "verdict": "both_empty"
+ },
+ "B|t|cholesky|1": {
+  "verdict": "exact"
+ },
+ "B|t|cholesky|10": {
+  "verdict": "exact"
+ },
+ "B|t|cholesky|11": {
+  "verdict": "exact"
+ },
+ "B|t|cholesky|2": {
+  "verdict": "exact"
+ },
+ "B|t|cholesky|3": {
+  "verdict": "both_empty"
+ },
+ "B|t|data_Sampler|1": {
+  "verdict": "form_equivalent"
+ },
+ "B|t|data_Sampler|10": {
+  "verdict": "form_equivalent"
+ },
+ "B|t|data_Sampler|11": {
+  "verdict": "form_equivalent"
+ },
+ "B|t|data_Sampler|12": {
+  "verdict": "form_equivalent"
+ },
+ "B|t|data_Sampler|2": {
+  "verdict": "both_empty"
+ },
+ "B|t|eig|10": {
+  "verdict": "linalg_partial_num"
+ },
+ "B|t|eig|11": {
+  "verdict": "linalg_partial_num"
+ },
+ "B|t|eig|12": {
+  "verdict": "linalg_partial_num"
+ },
+ "B|t|eig|13": {
+  "verdict": "linalg_partial_num"
+ },
+ "B|t|linalg_pinv|1": {
+  "verdict": "numeric_close"
+ },
+ "B|t|lr_scheduler_ReduceLROnPlateau|3": {
+  "verdict": "both_empty"
+ },
+ "B|t|lr_scheduler_ReduceLROnPlateau|4": {
+  "verdict": "both_empty"
+ },
+ "B|t|lstsq|1": {
+  "verdict": "both_empty"
+ },
+ "B|t|lstsq|10": {
+  "verdict": "both_empty"
+ },
+ "B|t|lstsq|11": {
+  "verdict": "linalg_partial_num"
+ },
+ "B|t|lstsq|12": {
+  "verdict": "linalg_partial_num"
+ },
+ "B|t|lstsq|13": {
+  "verdict": "linalg_partial_num"
+ },
+ "B|t|matrix_rank|1": {
+  "verdict": "exact"
+ },
+ "B|t|matrix_rank|10": {
+  "verdict": "exact"
+ },
+ "B|t|matrix_rank|11": {
+  "verdict": "exact"
+ },
+ "B|t|matrix_rank|12": {
+  "verdict": "exact"
+ },
+ "B|t|matrix_rank|13": {
+  "verdict": "exact"
+ },
+ "B|t|optim_SparseAdam|10": {
+  "verdict": "both_empty"
+ },
+ "B|t|optim_SparseAdam|2": {
+  "verdict": "both_empty"
+ },
+ "B|t|qr|1": {
+  "verdict": "exact"
+ },
+ "B|t|qr|10": {
+  "verdict": "exact"
+ },
+ "B|t|qr|11": {
+  "verdict": "exact"
+ },
+ "B|t|qr|12": {
+  "verdict": "exact"
+ },
+ "B|t|qr|13": {
+  "verdict": "exact"
+ },
+ "B|t|utils_clip_grad_value_|1": {
+  "verdict": "grad_precondition"
+ },
+ "B|t|utils_clip_grad_value_|10": {
+  "verdict": "grad_precondition"
+ },
+ "B|t|utils_clip_grad_value_|11": {
+  "verdict": "exact"
+ },
+ "B|t|utils_clip_grad_value_|12": {
+  "verdict": "exact"
+ },
+ "B|t|utils_clip_grad_value_|13": {
+  "verdict": "grad_precondition"
+ },
+ "C|t|Tensor_cholesky|12": {
+  "verdict": "exact"
+ },
+ "C|t|Tensor_eig|1": {
+  "verdict": "linalg_partial_num"
+ },
+ "C|t|Tensor_lstsq|2": {
+  "verdict": "both_empty"
+ },
+ "C|t|Tensor_lstsq|3": {
+  "verdict": "linalg_partial_num"
+ },
+ "C|t|Tensor_masked_fill_|1": {
+  "verdict": "exact"
+ },
+ "C|t|Tensor_masked_fill_|10": {
+  "verdict": "exact"
+ },
+ "C|t|Tensor_masked_fill_|11": {
+  "verdict": "exact"
+ },
+ "C|t|Tensor_masked_fill|10": {
+  "verdict": "exact"
+ },
+ "C|t|Tensor_masked_fill|12": {
+  "verdict": "exact"
+ },
+ "C|t|Tensor_masked_fill|13": {
+  "verdict": "exact"
+ },
+ "C|t|Tensor_masked_scatter_|10": {
+  "verdict": "exact"
+ },
+ "C|t|Tensor_masked_scatter_|13": {
+  "verdict": "exact"
+ },
+ "C|t|Tensor_masked_select|11": {
+  "verdict": "exact"
+ },
+ "C|t|Tensor_masked_select|12": {
+  "verdict": "exact"
+ },
+ "C|t|Tensor_masked_select|2": {
+  "verdict": "exact"
+ },
+ "C|t|Tensor_stft|1": {
+  "verdict": "both_empty"
+ },
+ "C|t|cholesky|1": {
+  "verdict": "exact"
+ },
+ "C|t|cholesky|10": {
+  "verdict": "exact"
+ },
+ "C|t|cholesky|11": {
+  "verdict": "exact"
+ },
+ "C|t|cholesky|2": {
+  "verdict": "exact"
+ },
+ "C|t|cholesky|3": {
+  "verdict": "both_empty"
+ },
+ "C|t|data_Sampler|1": {
+  "verdict": "form_equivalent"
+ },
+ "C|t|data_Sampler|10": {
+  "verdict": "form_equivalent"
+ },
+ "C|t|data_Sampler|11": {
+  "verdict": "form_equivalent"
+ },
+ "C|t|data_Sampler|12": {
+  "verdict": "form_equivalent"
+ },
+ "C|t|data_Sampler|2": {
+  "verdict": "both_empty"
+ },
+ "C|t|eig|10": {
+  "verdict": "linalg_partial_num"
+ },
+ "C|t|eig|11": {
+  "verdict": "linalg_partial_num"
+ },
+ "C|t|eig|12": {
+  "verdict": "linalg_partial_num"
+ },
+ "C|t|eig|13": {
+  "verdict": "linalg_partial_num"
+ },
+ "C|t|linalg_pinv|1": {
+  "verdict": "numeric_close"
+ },
+ "C|t|lr_scheduler_ReduceLROnPlateau|3": {
+  "verdict": "both_empty"
+ },
+ "C|t|lr_scheduler_ReduceLROnPlateau|4": {
+  "verdict": "both_empty"
+ },
+ "C|t|lstsq|1": {
+  "verdict": "both_empty"
+ },
+ "C|t|lstsq|10": {
+  "verdict": "both_empty"
+ },
+ "C|t|lstsq|11": {
+  "verdict": "linalg_partial_num"
+ },
+ "C|t|lstsq|12": {
+  "verdict": "linalg_partial_num"
+ },
+ "C|t|lstsq|13": {
+  "verdict": "linalg_partial_num"
+ },
+ "C|t|matrix_rank|1": {
+  "verdict": "exact"
+ },
+ "C|t|matrix_rank|10": {
+  "verdict": "exact"
+ },
+ "C|t|matrix_rank|11": {
+  "verdict": "exact"
+ },
+ "C|t|matrix_rank|12": {
+  "verdict": "exact"
+ },
+ "C|t|matrix_rank|13": {
+  "verdict": "exact"
+ },
+ "C|t|nn_TransformerDecoder|5": {
+  "verdict": "exact"
+ },
+ "C|t|optim_SparseAdam|10": {
+  "verdict": "both_empty"
+ },
+ "C|t|optim_SparseAdam|2": {
+  "verdict": "both_empty"
+ },
+ "C|t|poisson|3": {
+  "verdict": "content_diff_real"
+ },
+ "C|t|profiler_profile|1": {
+  "verdict": "both_empty"
+ },
+ "C|t|qr|1": {
+  "verdict": "exact"
+ },
+ "C|t|qr|10": {
+  "verdict": "exact"
+ },
+ "C|t|qr|11": {
+  "verdict": "exact"
+ },
+ "C|t|qr|12": {
+  "verdict": "exact"
+ },
+ "C|t|qr|13": {
+  "verdict": "exact"
+ },
+ "C|t|utils_clip_grad_value_|1": {
+  "verdict": "grad_precondition"
+ },
+ "C|t|utils_clip_grad_value_|10": {
+  "verdict": "grad_precondition"
+ },
+ "C|t|utils_clip_grad_value_|11": {
+  "verdict": "exact"
+ },
+ "C|t|utils_clip_grad_value_|12": {
+  "verdict": "exact"
+ },
+ "C|t|utils_clip_grad_value_|13": {
+  "verdict": "grad_precondition"
+ },
+ "D|t|Tensor_cholesky|12": {
+  "verdict": "no_output"
+ },
+ "D|t|Tensor_eig|1": {
+  "verdict": "no_output"
+ },
+ "D|t|Tensor_lstsq|2": {
+  "verdict": "both_empty"
+ },
+ "D|t|Tensor_lstsq|3": {
+  "verdict": "no_output"
+ },
+ "D|t|Tensor_masked_fill_|1": {
+  "verdict": "no_output"
+ },
+ "D|t|Tensor_masked_fill_|10": {
+  "verdict": "no_output"
+ },
+ "D|t|Tensor_masked_fill_|11": {
+  "verdict": "no_output"
+ },
+ "D|t|Tensor_masked_fill|10": {
+  "verdict": "no_output"
+ },
+ "D|t|Tensor_masked_fill|12": {
+  "verdict": "no_output"
+ },
+ "D|t|Tensor_masked_fill|13": {
+  "verdict": "no_output"
+ },
+ "D|t|Tensor_masked_scatter_|10": {
+  "verdict": "no_output"
+ },
+ "D|t|Tensor_masked_scatter_|13": {
+  "verdict": "no_output"
+ },
+ "D|t|Tensor_masked_select|11": {
+  "verdict": "no_output"
+ },
+ "D|t|Tensor_masked_select|12": {
+  "verdict": "no_output"
+ },
+ "D|t|Tensor_masked_select|2": {
+  "verdict": "no_output"
+ },
+ "D|t|Tensor_stft|1": {
+  "verdict": "both_empty"
+ },
+ "D|t|Tensor_symeig|1": {
+  "verdict": "no_output"
+ },
+ "D|t|cholesky|1": {
+  "verdict": "no_output"
+ },
+ "D|t|cholesky|10": {
+  "verdict": "no_output"
+ },
+ "D|t|cholesky|11": {
+  "verdict": "no_output"
+ },
+ "D|t|cholesky|2": {
+  "verdict": "no_output"
+ },
+ "D|t|cholesky|3": {
+  "verdict": "both_empty"
+ },
+ "D|t|data_Sampler|1": {
+  "verdict": "no_output"
+ },
+ "D|t|data_Sampler|10": {
+  "verdict": "no_output"
+ },
+ "D|t|data_Sampler|11": {
+  "verdict": "no_output"
+ },
+ "D|t|data_Sampler|12": {
+  "verdict": "no_output"
+ },
+ "D|t|data_Sampler|2": {
+  "verdict": "both_empty"
+ },
+ "D|t|eig|10": {
+  "verdict": "no_output"
+ },
+ "D|t|eig|11": {
+  "verdict": "no_output"
+ },
+ "D|t|eig|12": {
+  "verdict": "no_output"
+ },
+ "D|t|eig|13": {
+  "verdict": "no_output"
+ },
+ "D|t|linalg_pinv|1": {
+  "verdict": "no_output"
+ },
+ "D|t|lr_scheduler_ReduceLROnPlateau|3": {
+  "verdict": "both_empty"
+ },
+ "D|t|lr_scheduler_ReduceLROnPlateau|4": {
+  "verdict": "both_empty"
+ },
+ "D|t|lstsq|1": {
+  "verdict": "both_empty"
+ },
+ "D|t|lstsq|10": {
+  "verdict": "both_empty"
+ },
+ "D|t|lstsq|11": {
+  "verdict": "no_output"
+ },
+ "D|t|lstsq|12": {
+  "verdict": "no_output"
+ },
+ "D|t|lstsq|13": {
+  "verdict": "no_output"
+ },
+ "D|t|matrix_rank|1": {
+  "verdict": "no_output"
+ },
+ "D|t|matrix_rank|10": {
+  "verdict": "no_output"
+ },
+ "D|t|matrix_rank|11": {
+  "verdict": "no_output"
+ },
+ "D|t|matrix_rank|12": {
+  "verdict": "no_output"
+ },
+ "D|t|matrix_rank|13": {
+  "verdict": "no_output"
+ },
+ "D|t|nn_TransformerDecoder|5": {
+  "verdict": "no_output"
+ },
+ "D|t|optim_SparseAdam|10": {
+  "verdict": "both_empty"
+ },
+ "D|t|optim_SparseAdam|2": {
+  "verdict": "both_empty"
+ },
+ "D|t|poisson|3": {
+  "verdict": "no_output"
+ },
+ "D|t|profiler_profile|1": {
+  "verdict": "both_empty"
+ },
+ "D|t|qr|1": {
+  "verdict": "no_output"
+ },
+ "D|t|qr|10": {
+  "verdict": "no_output"
+ },
+ "D|t|qr|11": {
+  "verdict": "no_output"
+ },
+ "D|t|qr|12": {
+  "verdict": "no_output"
+ },
+ "D|t|qr|13": {
+  "verdict": "no_output"
+ },
+ "D|t|symeig|10": {
+  "verdict": "no_output"
+ },
+ "D|t|symeig|11": {
+  "verdict": "no_output"
+ },
+ "D|t|symeig|12": {
+  "verdict": "no_output"
+ },
+ "D|t|symeig|13": {
+  "verdict": "no_output"
+ },
+ "D|t|utils_clip_grad_value_|1": {
+  "verdict": "no_output"
+ },
+ "D|t|utils_clip_grad_value_|10": {
+  "verdict": "no_output"
+ },
+ "D|t|utils_clip_grad_value_|11": {
+  "verdict": "no_output"
+ },
+ "D|t|utils_clip_grad_value_|12": {
+  "verdict": "no_output"
+ },
+ "D|t|utils_clip_grad_value_|13": {
+  "verdict": "no_output"
+ },
+ "B|t|eig|1": {
+  "verdict": "linalg_partial_num"
+ },
+ "B|t|nn_TransformerDecoder|5": {
+  "verdict": "exact"
+ },
+ "B|t|stft|1": {
+  "verdict": "numeric_close"
+ },
+ "C|t|eig|1": {
+  "verdict": "linalg_partial_num"
+ },
+ "C|t|stft|1": {
+  "verdict": "numeric_close"
+ },
+ "D|t|eig|1": {
+  "verdict": "no_output"
+ },
+ "D|t|stft|1": {
+  "verdict": "no_output"
+ },
+ "D|t|symeig|1": {
+  "verdict": "no_output"
+ },
+ "B|t|Tensor_symeig|1": {
+  "verdict": "numeric_close"
+ },
+ "B|t|symeig|1": {
+  "verdict": "exact"
+ },
+ "B|t|symeig|10": {
+  "verdict": "exact"
+ },
+ "B|t|symeig|11": {
+  "verdict": "exact"
+ },
+ "B|t|symeig|12": {
+  "verdict": "numeric_close_norm"
+ },
+ "B|t|symeig|13": {
+  "verdict": "exact"
+ },
+ "C|t|Tensor_symeig|1": {
+  "verdict": "numeric_close"
+ },
+ "C|t|symeig|1": {
+  "verdict": "exact"
+ },
+ "C|t|symeig|10": {
+  "verdict": "exact"
+ },
+ "C|t|symeig|11": {
+  "verdict": "exact"
+ },
+ "C|t|symeig|12": {
+  "verdict": "numeric_close_norm"
+ },
+ "C|t|symeig|13": {
+  "verdict": "exact"
+ }
+}

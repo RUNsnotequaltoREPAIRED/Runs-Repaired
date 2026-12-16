@@ -1,74 +1,250 @@
-# Artifact: Runs != Repaired --- Differential Census and Test-Preserving Repair of Invalid Test Scripts for Deep Learning Libraries
+# Runs ≠ Repaired — Artifact
 
-Anonymous artifact for an ISSTA 2027 submission. It holds the records, code,
-and prompts behind the paper's tables.
+Anonymous artifact of an ISSTA 2027 submission:
 
-Start here: this file, then `audit/CALIBERS.md` (how the preservation calibers
-are implemented and where each paper number comes from) and `PATHS.md` (where
-the files referenced inside scripts and records live in this release).
+> **Runs ≠ Repaired: Differential Census and Test-Preserving Repair of Invalid Test Scripts for Deep Learning Libraries**
 
-## Contents
+This repository holds the records, scripts, and prompts behind every table of
+the paper, and the code that turns the records into those tables. The
+test-script corpora the paper studies are published by their authors and are
+not redistributed here, so most scripts cannot be re-executed from this
+repository alone; every number in the paper, however, can be traced to a file
+here, and the paper's tables can be regenerated from them.
 
-| Directory | Contents |
+```bash
+git clone https://github.com/RUNsnotequaltoREPAIRED/Runs-Repaired.git
+```
+
+---
+
+## 1. What the paper shows
+
+Test scripts produced by deep-learning (DL) library fuzzers often stop running
+after a library upgrade. The published repair approach for this kind of
+script accepts a repair when *the script runs again*. The paper shows that
+this criterion certifies very little, and replaces it with one that can be
+checked:
+
+1. **"Invalid" needs a differential definition.** Re-executing five corpus
+   sources under pinned old and new environments (Table 2) shows that the
+   share of scripts failing on the new version is an unreliable guide to true
+   cross-version drift — on two of the five sources, most of it is inherent
+   to the corpus. Across the three repair axes, 628 scripts are truly
+   cross-version invalid (331 Keras, 231 TensorFlow, 66 PyTorch).
+2. **Running is not being repaired.** Free-form LLM repair "succeeds" on
+   49–99 % of the 331 invalid Keras scripts — across three reasoning models,
+   repeated runs, and a reasoning-off run — yet 38–63 % of the non-empty
+   acceptances no longer exercise the tested call: it sits behind a guard, or
+   its callee or argument values were changed.
+3. **Preservation can be made checkable.** Keeping the test's callee and
+   argument values is enforced by an external audit placed over a
+   version-derived rule layer and an LLM proposer. Rules carry most repairable
+   drift where the platform directs migrations (52 % of the TensorFlow
+   scripts, 97 % of the PyTorch scripts); the published scaling mechanism —
+   reusing one repair per error message — replaces the test (0 % preserved);
+   with the audit in place, the contract arm's 284 live acceptances contain
+   one admitted violation.
+
+---
+
+## 2. Where to start
+
+| Read | For |
 |---|---|
-| `census/` | Five-source differential census. `ENV_PINS.md` gives the source/target environment pins per corpus. `cedar/`: the DocTer/EAGLE pipeline embedded in CEDAR --- generation, the hand-curated constraint re-run (`phaseA_replay.log`, per script: 436 ok / 53 invalid of 489; `phaseA_manifest.json`), Phase-B census, and the source-side replay of the 333 invalids (`phaseA_replay_report.json`, `phaseB_census.json`, `srcenv333_replay.json`). `lemon/`: spec re-instantiation and two-ended judging. `titanfuzz/`: the tf and torch halves --- pair census and replay census (`census_diff_torch.json`, `census_tf210_tf_fix_papi2.json`, `census_tf219_tf_fix_papi2.json`). `gandalf/`: mirror-pair inventory, weight synchronization, cross-stack differential census (`diff_census.json`, `diff_torch_errors.json`), the retention experiment, and the standard-template seed check (`stdcnn_seeds.json`). `muffin_stock_scripts/`: the scripts of the stock-pipeline inventory, target replay, census aggregation, custom-objects ladder, and direct-build cross-reference (their `a6_*.json` outputs and Markdown summaries sit at the top of `census/`). `muffin_stock_logs/`: the per-model `generation.log` / `detection.log` files the stock pipeline itself wrote (291 model directories). `a1_lemon_backend_family.*`: a side record of which legacy Keras-2 backends (cntk / theano / mxnet) execute each LEMON model family; the paper's own LEMON replay uses the TensorFlow backend pinned in `ENV_PINS.md`. |
-| `rules/` | Rule derivation and application for the Keras axis (`cedar_sig_diff_v2.py`, `cedar_sig_export_v2.py`, `cedar_rarg_diff.py`, `cedar_rarg_verify.py`, `cedar_repair_applier.py`), the torch-axis counterparts (`torch_sig_*.py`, `torch_rarg_verify.py`), the raw signature exports and verified rule tables (`k3_sig_v2.json`, `tf21_sig_v2.json`, `sig_v2_rules.json`, `rarg_verified.json` --- the per-candidate ledger of the replay filter: 43 candidates, 22 true removals, 1 rename, 18 absorbed by `**kwargs`, 1 other failure, 1 not probeable), and `constraint_quality.py`, which reproduces the constraint-coverage audit. |
-| `arms/` | Every LLM-produced candidate of the Keras-axis arms: `keras_out_a` (free-form, primary), `keras_out_am2` and `keras_out_ads` (model swaps), `keras_out_a8k` (8,000-token re-run), `keras_out_c` (contract arm), `keras_out_d` (cluster arm), `keras_out_psens` (prompt-wording probe), `keras_out_a_diag` (diagnostics); `keras_out_b/`: the deterministic rule candidates of the rules-only arm (39 files, 38 of which run); the October candidates of the tf and torch arms under `tf_out_a` ... `tf_out_d` and `torch_out_a` ... `torch_out_d` (free-form, rules, contract, cluster; the December supplementary candidates are under `supplementary/candidates/`). The per-item result records of all three axes are `keras_results.json`, `tf_results.json`, `torch_results.json`; the cluster-generation records `keras_clusters.json`, `tf_clusters.json`, `torch_clusters.json` also carry token usage. `muffin5_fails.json` is the provenance of the Muffin pilot items. |
-| `audit/` | Post-hoc calibers. Keras axis: strict/contract verdicts with the argument-face diff of every candidate (`threearm_posthoc_v22.json`, `posthoc_am2ads.json`), the source-side default table and the target-side constructor parameter table the audit reads (`src_defaults.json`, `k3_params_v4.json`). tf and torch axes: per-item metrics of the final candidates (`posthoc_tf.json`, `posthoc_torch.json`). Aggregations (`final_agg_331.json`, `agg_tf.json`, `agg_torch.json`, `strict331_recompute.json`), the rules-extension analysis (`b_eagle16.json`), the unified-whitelist sensitivity (`e4_unified_whitelist.json`), the split of the tf contract arm's 63 refusals (`tf_refusal_split.json`), and `CALIBERS.md`, which states the calibers as implemented and lists the corrections made to them. |
-| `judge/` | Independent-judge transcripts for the three axes (`judge_keras.json`, `judge_tf.json`, `judge_torch.json`), the aggregation script (`judge_summary.py`), provenance notes (`NOTES.md`: withdrawn rows, stale candidates, and how positives and rejections are scored), and the Keras and torch judge scripts (the tf judge script is under `replication/tf_axis/`). |
-| `behavior/` | Torch-axis behavioral reconciliation (`recon_behavior_final.json`) and the 100-API unrepaired both-version control (`e5_unrepaired_control.json`). |
-| `probes/` | Budget and prompt diagnostics: the 8,000-token re-run, the model-swap re-runs (with token usage), the empty-response diagnostics, and the prompt-wording sensitivity probe. |
-| `supplementary/` | The December LLM experiments (reasoning off, budget, prompt ablation, repeats) with every candidate, the per-call ledger, the per-item records (including the per-item audit of every contract-arm attempt, `records/e_audit_contract.json`), and the analysis scripts; see `supplementary/README.md`. |
-| `replication/` | Harnesses and arm implementations: Keras axis (`harness.py`, `llm.py`, `arm_d.py`, `arm_a_m2.py`, `arm_a_ds.py`, `b_eagle16.py`), `torch_axis/` (with `harness_t_october.py`, the harness as it ran in October, whose decision-time check compared only the first invocation of the tested API), `tf_axis/`; the post-hoc audit and AST guard detector (`posthoc_v22.py`: `judge_item`, `guarded_call`; `torch_preserved(..., err=)` in `torch_axis/harness_t.py` serves the tf and torch axes; `matrix_final.py` keeps the legacy text-level helper); the aggregations (`final_agg.py`, `strict331_recompute.py`); `torch_axis/fix_symeig_rerun.py` regenerates the twelve candidates of the corrected `torch.symeig` rule; `tf_axis/refusal_split.py` produces `audit/tf_refusal_split.json`. Prompts are in these scripts (the free-form and contract prompts in `harness.py`, the cluster template in `arm_d.py`, the judge prompt in the judge scripts). |
-| `paper-tables/` | The paper's tables: the hand-built census table (`t1_census.tex`) and the machine-generated ones, including retired ones, with the generator (`gen_tables.py`) and the number assertions (`check_numbers.py`). `gen_tables.py` runs inside this release; `check_numbers.py` needs the corpora and the original project layout (see `PATHS.md`). |
-| `env/` | LLM channel description, the served-model request ledger (`request_ledger.json`), its summary (`CHANNEL_LEDGER.md`), and reproduction notes. |
+| This file | The map of the repository |
+| `MANIFEST.md` | Claim → location: for each claim of the paper, the file that backs it |
+| `audit/CALIBERS.md` | How Strict / Contract preservation, guards, and net-run candidates are defined as implemented; every correction made during the revision and its effect on the paper |
+| `PATHS.md` | Where the paths quoted inside scripts and records live in this release, and how to re-run |
+| `census/ENV_PINS.md` | The pinned source and target environments of the five corpus sources |
 
-## Calibers in one paragraph
+---
 
-Preservation is scored statically at the tested call. Keras axis
-(`replication/posthoc_v22.py`): the arguments the call receives are resolved at
-the call site against the pickled bindings; a callee that is no longer called
-through the library, a rewrite of a binding the audit cannot resolve to a
-literal, and deleting an argument the target still accepts (the call then falls
-back to the default) are non-preservation. tf and torch axes
-(`torch_preserved(..., err=)`): every invocation of the tested API is compared,
-whitelisted additions must carry the source-side value, and removals must be
-prescribed by the migration table or named by the error and no longer accepted
-by the target. A guard (try/except around the call, a feature check, an
-early-exit guard) is flagged on the AST on all three axes. The paper's Strict
-and Contract columns score net-run candidates --- unguarded and non-empty ---
-on every axis. `audit/CALIBERS.md` gives the details and the corrections.
+## 3. Contents
 
-## Environments
+| Directory | What it holds |
+|---|---|
+| `census/` | The differential census of the five sources (CEDAR/DocTer, LEMON, Muffin, TitanFuzz's tf and torch halves, GANDALF): per-source scripts, per-item replay records, and Muffin's own per-model stock logs. |
+| `rules/` | How the version-derived rules were obtained from signature diffs, verified by replay (43 candidates → 23 rules; `rarg_verified.json` is the per-candidate ledger), and applied. |
+| `arms/` | Every candidate the four repair arms produced on the three axes, the per-item result records (`keras_results.json`, `tf_results.json`, `torch_results.json`), and the cluster-generation records. |
+| `audit/` | The post-hoc audit: per-candidate Strict/Contract verdicts with argument-face diffs, per-item metrics for the tf and torch axes, and the aggregations the tables are generated from. |
+| `judge/` | Transcripts of the independent judge on the three axes, the scoring script, and `NOTES.md` (how positives and rejections are scored, and what the judge forgives). |
+| `behavior/` | Behavioral reconciliation on the torch axis — does a preserved repair reproduce the original script's output? — and the unrepaired both-version control. |
+| `probes/` | Budget, model-swap, empty-response, and prompt-wording diagnostics of the free-form arm, with token usage. |
+| `supplementary/` | The December LLM runs (reasoning off, repeats, prompt ablation, control samples): every candidate, a ledger of every call, and per-item audits; described in its own `README.md`. |
+| `replication/` | The harnesses, the four arm implementations, the audit code, the guard detector, the prompts, and the aggregation scripts. |
+| `paper-tables/` | The paper's tables as LaTeX, their generator `gen_tables.py`, and the number assertions `check_numbers.py`. |
+| `env/` | The LLM channel: served-model identifiers, the request ledger, decoding and budget settings. |
 
-- Target stack: Python 3.12, TensorFlow 2.19, Keras 3.9, PyTorch 2.14.
-- Source-side replays: TF 2.1 / Keras 2 (Python 3.7), TF 1.14 / Keras 2.2.4
-  (Python 3.6), PyTorch 1.12.
-- Replays run in isolated subprocesses with per-item timeouts (120 s on the
-  Keras and tf repair axes, 90 s on torch).
+---
 
-## Path and placeholder conventions
+## 4. Environments
 
-- Recorded paths inside JSON records and scripts are relative to the original
-  project root; the machine-specific prefix was removed for anonymity.
-- `<TOOLS>/`, `<EXTERNAL>/`, `<TEXLIVE>/`, `<HOME>/` stand for local install or
-  download locations (Python environments, corpus downloads); substitute your
-  own.
-- Scripts keep the relative layout they were run from (`threearm\...`,
-  `threearm_torch\...`, `tools\cedar_corpus\...`), so imports such as
-  `import harness` expect the original flat directories. `PATHS.md` maps each
-  such path to its location in this release; adapt paths before re-running.
+| Layer | Versions |
+|---|---|
+| Target stack | Python 3.12 · TensorFlow 2.19 · Keras 3.9 · PyTorch 2.14.1 |
+| CEDAR / DocTer source | Python 3.7.9 · TF 2.1.0 |
+| LEMON and Muffin source | Python 3.6 · TF 1.14 · Keras 2.2.4 |
+| TitanFuzz source | tf half: Python 3.7 · TF 2.10; torch half: Python 3.8 · PyTorch 1.12.1 |
+| LLMs | GLM-5.3 (primary), GLM-4.6, DeepSeek V4.1-Flash ("Flash"); see `env/README.md` |
+| Replays | Isolated subprocesses, per-item timeouts (120 s on the Keras and tf repair axes, 90 s on torch), 14 GB memory cap |
 
-## LLM usage
+---
 
-See `env/README.md` and `env/CHANNEL_LEDGER.md`. No credentials are included.
+## 5. Quick start
 
-## What is not here
+Two scripts run inside this release as it is — Python 3 and the files here are
+all they need:
 
-- The corpora themselves (LEMON, Muffin, CEDAR/DocTer, TitanFuzz, GANDALF) are
-  published by their authors and are not redistributed; the audits therefore
-  cannot be re-executed from this release alone, only inspected.
-- GANDALF's generation pipeline is not runnable from its public artifact (core
-  modules are absent); its shipped corpus was used.
-- Raw LLM responses were not persisted for the free-form and contract arms:
-  what the runs saved is the candidate text plus each attempt's record.
+```bash
+python -I -B paper-tables/gen_tables.py    # regenerates the machine-generated tables from the records
+python -I -B judge/judge_summary.py        # prints the paper's judge counts from the transcripts
+```
+
+`-B` keeps Python from writing bytecode into the release. `gen_tables.py`
+rewrites the `.tex` files next to itself; the committed ones are its output.
+The audits themselves (`replication/posthoc_v22.py`, and `torch_preserved` in
+`replication/torch_axis/harness_t.py`) and `check_numbers.py` also read the
+corpora — the pickled argument dictionaries and the seed scripts — and need
+the original project layout; `PATHS.md` (section *Re-running*) explains how.
+
+---
+
+## 6. Results and where they come from
+
+### 6.1 Census — paper Table 2
+
+| Source | Cross-version invalid | Dominant mechanism |
+|---|---|---|
+| LEMON (348 rebuilt specs) | 251 / 346 (72.5 %) | legacy-artifact loading; recoverable wholesale by re-instantiating the spec |
+| Muffin (290 stock models) | 151 / 179 (84.4 %) | layer-face removal and legacy nesting |
+| CEDAR / DocTer (333 invalid of 489 curated and 1,472 extracted seeds) | 331 / 333 (99.4 %) | parameter-face tightening: layout flags, restored defaults, renamed aliases, enforced value domains |
+| TitanFuzz-tf (3,972 scripts) | 231 (5.8 %) | module-face migration: moved or deleted modules, did-you-mean renames |
+| TitanFuzz-torch (6,317 scripts) | 66 / 6,267 (1.05 %) | deprecations with official migration directives |
+| GANDALF (879 TF + 879 torch specs) | 0 | none: a differential corpus by construction |
+
+Records: `census/`, one sub-directory per source. The table is
+`paper-tables/t1_census.tex` (hand-built from these records).
+
+### 6.2 Free-form LLM repair on Keras — paper Table 3 (main rows)
+
+| Condition | N | Runs | Empty | Guarded | Strict | Contract |
+|---|---|---|---|---|---|---|
+| GLM-5.3, budget 1,500 tokens (primary) | 331 | 319 (96.4 %) | 98 (29.6 %) | 14 (4.2 %) | 37 (11.2 %) | 81 (24.5 %) |
+| GLM-4.6, budget 1,500 tokens | 331 | 275 (83.1 %) | 33 (10.0 %) | 25 (7.6 %) | 46 (13.9 %) | 111 (33.5 %) |
+| Flash, budget 1,500 tokens | 331 | 328 (99.1 %) | 187 (56.5 %) | 3 (0.9 %) | 37 (11.2 %) | 88 (26.6 %) |
+| GLM-5.3, reasoning off (December) | 331 | 261 (78.9 %) | 0 | 19 (5.7 %) | 39 (11.8 %) | 99 (29.9 %) |
+
+The 8,000-token re-run and two December repeats are further rows of the same
+table in the paper. Regenerated by `paper-tables/gen_tables.py` from `audit/`
+and `supplementary/records/e_audit_keras.json`.
+
+### 6.3 Four repair arms on three axes — paper Table 4
+
+| Axis | Arm | N | Runs | Empty | Strict | Contract |
+|---|---|---|---|---|---|---|
+| Keras (CEDAR) | Free-form LLM | 331 | 319 (96.4 %) | 98 (29.6 %) | 37 (11.2 %) | 81 (24.5 %) |
+| | Rules only | 331 | 38 (11.5 %) | 0 | 38 (11.5 %) | 38 (11.5 %) |
+| | Rules + LLM under the contract | 331 | 61 (18.4 %) | 143 (43.2 %) | 38 (11.5 %) | 61 (18.4 %) |
+| | Cluster reuse (the published mechanism) | 331 | 331 (100 %) | 0 | 0 | 0 |
+| tf (TitanFuzz) | Free-form LLM | 231 | 228 (98.7 %) | 71 (30.7 %) | 26 (11.3 %) | 76 (32.9 %) |
+| | Rules only | 231 | 119 (51.5 %) | 0 | 39 (16.9 %) | 119 (51.5 %) |
+| | Rules + LLM under the contract | 231 | 158 (68.4 %) | 47 (20.3 %) | 76 (32.9 %) | 157 (68.0 %) |
+| | Cluster reuse | 231 | 231 (100 %) | 0 | 0 | 0 |
+| torch (TitanFuzz) | Free-form LLM | 63 * | 63 (100 %) | 1 (1.6 %) | 21 (33.3 %) | 61 (96.8 %) |
+| | Rules only | 66 | 64 (97.0 %) | 0 | 21 (31.8 %) | 64 (97.0 %) |
+| | Rules + LLM under the contract | 66 | 65 (98.5 %) | 0 | 22 (33.3 %) | 65 (98.5 %) |
+| | Cluster reuse | 66 | 66 (100 %) | 0 | 0 | 0 |
+
+Runs and Empty are shares of each axis's N; Strict and Contract score the
+net-run accepted candidates (unguarded and non-empty). Empty counts items
+whose final candidate was empty — accepted in the free-form arm, rejected in
+the contract arm. \* Three torch items (`torch.eig`, `torch.stft`,
+`torch.symeig`) had no valid October free-form run. Regenerated by
+`paper-tables/gen_tables.py` from `audit/` and `arms/*_results.json`.
+
+### 6.4 Other numbers of the paper
+
+| Claim of the paper | Records |
+|---|---|
+| The contract arm's clean pools on Keras: 103 (October), 113 (reasoning off), 93 (prompt ablation), against 74–103 for free-form proposals under the same audit | `supplementary/records/e_audit_contract.json` |
+| The tf contract arm's 63 refusals: 60 had a runnable candidate that replaces a callee Keras 3 removed or alters the arguments, 2 had no runnable candidate, 1 satisfies the contract | `audit/tf_refusal_split.json` |
+| The independent judge: 55 sampled acceptances (26 torch, 12 Keras, 17 tf), 165 judgments, no REPLACED verdict; rejections scored separately | `judge/` (start with `NOTES.md`) |
+| Behavioral reconciliation of preserved repairs against the original scripts' outputs, and the unrepaired both-version control | `behavior/` |
+| The 23 live differential detections on GANDALF and their retention | `census/gandalf/` |
+| The rule layer's replay filter: 43 candidates, 23 kept | `rules/rarg_verified.json` |
+
+---
+
+## 7. How preservation is scored
+
+A repair is judged at the **tested call** — the call of the API the invalid
+script failed on.
+
+- **Strict** (conservative). The callee keeps its exact name and is still
+  called through the library; a removed binding must hold exactly the
+  source-version default of its argument; an added binding must restore that
+  default; no surviving binding changes value.
+- **Contract** (operational). Additionally admits officially directed
+  migrations (whitelisted); a removal must be named by the error message *and*
+  no longer accepted by the target — deleting an argument the target still
+  accepts is a value change in disguise; an addition must restore a source
+  default or be a whitelisted alias carrying the source-side value; no
+  surviving binding changes value.
+- **Guard.** A try/except handler around the tested call, a conditional
+  feature check that encloses it, or an early exit before it. A guarded
+  candidate runs but tests nothing.
+- **Empty.** A zero-byte candidate, or one that is blank or comments only.
+- **Net-run.** Runs, not empty, not guarded. Every Strict and Contract column
+  of the paper is computed over net-run candidates.
+
+Keras axis: `replication/posthoc_v22.py` (`judge_item` resolves the arguments
+the tested call actually receives, against the pickled bindings of the
+original script; `guarded_call` is the AST guard detector). tf and torch axes:
+`torch_preserved(..., err=)` in `replication/torch_axis/harness_t.py`, with
+`preserved_tf` in `replication/tf_axis/harness_tf.py` adding the tf migration
+whitelists. `audit/CALIBERS.md` gives the details, the corrections, and their
+effect on the paper.
+
+---
+
+## 8. Reading the records
+
+- Paths inside JSON records and scripts are relative to the original project
+  root; the machine-specific prefix was removed. `<TOOLS>/`, `<EXTERNAL>/`,
+  `<TEXLIVE>/`, `<HOME>/` stand for local install or download locations —
+  substitute your own.
+- Scripts keep the relative layout they were run from, so an
+  `import harness` expects the original flat directories. `PATHS.md` maps each
+  such path to its location in this release.
+- Candidates under `arms/` and `supplementary/candidates/` are LLM outputs
+  kept verbatim, truncated ones included: they are evidence, not working code.
+
+---
+
+## 9. LLM usage
+
+All repairs were proposed by LLMs reached through an endpoint that echoes the
+served-model identifier, logged per call. The channel, decoding parameters,
+budgets, and the request ledgers are under `env/` and `supplementary/calls/`;
+the prompts are in the scripts under `replication/` and in the judge scripts.
+No credentials are included.
+
+---
+
+## 10. Not included
+
+- The corpora themselves (LEMON, Muffin, CEDAR/DocTer, TitanFuzz, GANDALF) —
+  published by their authors, not redistributed. The audits and replays
+  therefore cannot be re-executed from this release alone.
+- GANDALF's generation pipeline — core modules are absent from its public
+  artifact; the paper studies its shipped corpus.
+- Local model checkpoints, weight staging directories, and anything the
+  scripts regenerate.
+- Raw LLM responses of the free-form and contract arms were not persisted:
+  the runs saved the candidate text and each attempt's record (timing, exit
+  status; served-model identifier where logged).
+
+## Citation
+
+The paper is under double-anonymous review; the citation will be added on
+publication.

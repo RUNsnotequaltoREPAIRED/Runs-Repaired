@@ -2,7 +2,7 @@
 
 Anonymous artifact of an ISSTA 2027 submission:
 
-> **Runs ≠ Repaired: Differential Census and Test-Preserving Repair of Invalid Test Scripts for Deep Learning Libraries**
+> **Runs ≠ Repaired: A Differential Census and Preservation Audit of LLM Repair for Deep-Learning Library Test Scripts**
 
 This repository holds the records, scripts, and prompts behind every table of
 the paper, and the code that turns the records into those tables. The

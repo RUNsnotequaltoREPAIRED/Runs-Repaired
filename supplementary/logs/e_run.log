@@ -310,3 +310,41 @@
 [11:14:33] === e3_k_x_b1500: items=292 todo=0 max_tokens=1500 thinking=None workers=4
 [11:14:33] === e3_t_x_b1500: items=2 todo=0 max_tokens=1500 thinking=None workers=4
 [11:14:33] e_run end
+[16:26:43] === e9_k_c_m2: items=1 todo=1 proposer=glm-4.6 max_tokens=1500 workers=1
+[16:26:59] e9_k_c_m2: 1/1 last=cedar|LSTM|12663d12 ok runs=True errs=0 models={'glm-4.6': 1}
+[16:26:59] === e9_k_c_m2 done: 1/1 errors=0 0.3min models={'glm-4.6': 1}
+[16:27:38] === e9_k_c_m2: items=292 todo=291 proposer=glm-4.6 max_tokens=1500 workers=4
+[16:29:08] e9_k_c_m2: 10/291 last=cedar|LSTM|8955b12f ok runs=True errs=0 models={'glm-4.6': 11}
+[16:30:19] e9_k_c_m2: 20/291 last=cedar|gru|99a5ea2b ok runs=True errs=0 models={'glm-4.6': 23}
+[16:31:02] e9_k_c_m2: 23/291 last=cedarb|non_max_suppression_overlaps|459f57f5 llm_error runs=False errs=1 models={'glm-4.6': 26}
+[16:32:06] e9_k_c_m2: 30/291 last=cedarb|manual_variable_initialization|2e2dad06 refused_after_attempts runs=False errs=1 models={'glm-4.6': 47}
+[16:34:26] e9_k_c_m2: 40/291 last=cedarb|manual_variable_initialization|8f917bad refused_after_attempts runs=False errs=1 models={'glm-4.6': 77}
+[16:36:05] e9_k_c_m2: 50/291 last=cedarb|manual_variable_initialization|d44d902c refused_after_attempts runs=False errs=1 models={'glm-4.6': 107}
+[16:39:14] e9_k_c_m2: 60/291 last=cedarb|ActivityRegularization|9591e3e0 refused_after_attempts runs=False errs=1 models={'glm-4.6': 137}
+[16:42:01] e9_k_c_m2: 70/291 last=cedarb|AdditiveAttention|213da801 refused_after_attempts runs=False errs=1 models={'glm-4.6': 167}
+[16:45:15] e9_k_c_m2: 80/291 last=cedarb|AdditiveAttention|7cafd50a refused_after_attempts runs=False errs=1 models={'glm-4.6': 197}
+[16:47:48] e9_k_c_m2: 90/291 last=cedarb|AlphaDropout|2d7c3a95 refused_after_attempts runs=False errs=1 models={'glm-4.6': 227}
+[16:50:10] e9_k_c_m2: 100/291 last=cedarb|AlphaDropout|f0af1277 refused_after_attempts runs=False errs=1 models={'glm-4.6': 257}
+[16:52:53] e9_k_c_m2: 110/291 last=cedarb|Attention|77a13404 refused_after_attempts runs=False errs=1 models={'glm-4.6': 287}
+[16:56:08] e9_k_c_m2: 120/291 last=cedarb|Attention|f9e6fefc refused_after_attempts runs=False errs=1 models={'glm-4.6': 317}
+[16:59:01] e9_k_c_m2: 130/291 last=cedarb|Dropout|745a4322 refused_after_attempts runs=False errs=1 models={'glm-4.6': 347}
+[17:01:52] e9_k_c_m2: 140/291 last=cedarb|Dropout|9f617a0b refused_after_attempts runs=False errs=1 models={'glm-4.6': 377}
+[17:04:58] e9_k_c_m2: 150/291 last=cedarb|Dropout|fc444d6a refused_after_attempts runs=False errs=1 models={'glm-4.6': 407}
+[17:06:51] e9_k_c_m2: 156/291 last=cedarb|Layer|122fc5be llm_error runs=False errs=2 models={'glm-4.6': 422}
+[17:07:22] e9_k_c_m2: 158/291 last=cedarb|Layer|361381e7 llm_error runs=False errs=3 models={'glm-4.6': 425}
+[17:08:06] e9_k_c_m2: 160/291 last=cedarb|Layer|36b9d550 refused_after_attempts runs=False errs=3 models={'glm-4.6': 431}
+[17:10:50] e9_k_c_m2: 170/291 last=cedarb|Layer|c397a1df refused_after_attempts runs=False errs=3 models={'glm-4.6': 461}
+[17:13:11] e9_k_c_m2: 180/291 last=cedarb|Layer|ef8b8283 refused_after_attempts runs=False errs=3 models={'glm-4.6': 491}
+[17:16:11] e9_k_c_m2: 190/291 last=cedarb|LeakyReLU|f90ea49b refused_after_attempts runs=False errs=3 models={'glm-4.6': 521}
+[17:18:44] e9_k_c_m2: 200/291 last=cedarb|SpatialDropout1D|0aeebc62 refused_after_attempts runs=False errs=3 models={'glm-4.6': 551}
+[17:20:45] e9_k_c_m2: 210/291 last=cedarb|SpatialDropout1D|7a14b351 refused_after_attempts runs=False errs=3 models={'glm-4.6': 581}
+[17:22:55] e9_k_c_m2: 220/291 last=cedarb|SpatialDropout1D|b1a2b3cc refused_after_attempts runs=False errs=3 models={'glm-4.6': 611}
+[17:25:30] e9_k_c_m2: 230/291 last=cedarb|SpatialDropout2D|776d0d30 refused_after_attempts runs=False errs=3 models={'glm-4.6': 641}
+[17:27:21] e9_k_c_m2: 240/291 last=cedarb|SpatialDropout3D|037f7e61 refused_after_attempts runs=False errs=3 models={'glm-4.6': 671}
+[17:29:47] e9_k_c_m2: 250/291 last=cedarb|ThresholdedReLU|0b4c7754 refused_after_attempts runs=False errs=3 models={'glm-4.6': 701}
+[08:34:37] === e9_k_c_m2: items=292 todo=40 proposer=glm-4.6 max_tokens=1500 workers=4
+[08:36:51] e9_k_c_m2: 10/40 last=cedarb|UpSampling3D|3af58dfb refused_after_attempts runs=False errs=0 models={'glm-4.6': 30}
+[08:38:50] e9_k_c_m2: 20/40 last=cedarb|Normalization|bf21a9e8 refused_after_attempts runs=False errs=0 models={'glm-4.6': 60}
+[08:41:17] e9_k_c_m2: 30/40 last=cedarb|RNNCellDeviceWrapper|d66a2660 refused_after_attempts runs=False errs=0 models={'glm-4.6': 90}
+[08:43:37] e9_k_c_m2: 40/40 last=cedarb|RNNCellResidualWrapper|e58d61fa refused_after_attempts runs=False errs=0 models={'glm-4.6': 120}
+[08:43:37] === e9_k_c_m2 done: 40/40 errors=0 9.0min models={'glm-4.6': 120}

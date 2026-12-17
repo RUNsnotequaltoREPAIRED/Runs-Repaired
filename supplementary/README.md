@@ -24,6 +24,7 @@ plan served the calls (the account was switched during the run); the ledger labe
 | E3 | Ablation: the free-form prompt with the contract audit kept in the retry loop (same gate, same budget, up to three attempts) (`x_b1500`), on Keras (290 items), tf (102), and torch (2). | `records/e_results_E3.json`, `candidates/E3_*` |
 | E7 | Free-form arm repeated twice on the Keras axis (`a_r1`, `a_r2`; 331 items each). | `records/e_results_E7.json`, `candidates/E7_*` |
 | E8 | Free-form arm with reasoning disabled by request, on the full Keras axis (`a_nothink`; 331 items). The torch entries are a three-item smoke run. | `records/e_results_E8.json`, `candidates/E8_*` |
+| E9 | Proposer swap for the contract arm: October's contract prompt, live gate, replay, and three-attempt budget unchanged, with a different proposer --- the model that serves as the paper's independent judge (`glm-4.6`) --- on the full Keras LLM-routed set (`c_m2`; 292 records, 290 on the strict population). | `records/e_results_E9.json`, `records/e_audit_e9.json`, `candidates/E9_*` |
 
 Not run: the Muffin intent-level items at 12,000 / 32,000 tokens, the full 8,000-token scans
 (tf, and the remaining Keras items), and the reasoning-off and repeat runs of the free-form
@@ -96,6 +97,11 @@ source-timeout items excluded): 824 attempts for `c_nothink`, 550 for `a_nothink
   are neither; `scripts/e_debris.py` tabulates what budget-capped calls returned.
 - All runs are single-shot per item at temperature 0.2 with no fixed seed, as in October;
   E7 exists to show the run-to-run spread.
+- E9 (proposer swap) calls a different endpoint of the same vendor (the OpenAI-compatible
+  chat-completions API; request model `glm-4.6`, temperature 0.2, 1,500 max tokens). Its per-call
+  accounting is in the records' `attempts` (echoed model, token usage, latency), not in the JSONL
+  ledger; its candidates go through the same audit code path (`scripts/e_analyze.py`, tag `c_m2`),
+  and `records/e_audit_e9.json` holds the per-item verdicts.
 
 ## Scripts (`scripts/`)
 
@@ -104,6 +110,7 @@ source-timeout items excluded): 824 attempts for `c_nothink`, 550 for `a_nothink
 | `e_llm.py`, `e_run.py` | Direct-endpoint client and the run driver (`--workers 4`; no arguments = resume every unfinished job) |
 | `e_verify_prompts.py` | Zero-LLM check that the runner's prompts and LLM-routed item set equal October's |
 | `e_analyze.py` | Analysis producing `records/e_summary.json` and `records/e_audit_keras.json` |
+| `e9_run.py`, `e9_analyze.py` | E9 runner (proposer swap; reuses `e_run.py`'s prompts, gate, and replay) and its audit (`records/e_audit_e9.json`) |
 | `e_controls.py`, `e_debris.py` | Control-sample comparison (December vs October on the same items) and the debris tabulation |
 | `e_calls_summary.py`, `e1_pilot_cost.py`, `e_calibrate_quota.py`, `e_quota_peek.py` | Ledger summaries, pilot cost, quota-rate calibration and quota snapshots (keys are read at run time and never printed) |
 | `e_probe_channel_1213.py`, `e_probe_channel_1213b.py`, `e_probe_now.py`, `e_probe_thinking.py`, `e_probe_thinking2.py`, `e_probe_thinking3.py` | Channel and reasoning-flag probes run before the experiments |

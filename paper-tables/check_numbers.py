@@ -88,6 +88,26 @@ chk("total judge: 55 positives, 165 judgments, 0 REPLACED, 2 partial; 22 negativ
      _js["total"]["neg"], _js["total"]["neg_empty"], _js["total"]["neg_pres_unan"],
      _js["total"]["neg_empty_pres_unan"]) == (55, 165, 0, 2, 22, 5, 10, 1))
 
+# ---- 第二裁判（1216：同批 92 件、最终候选、同协议；裁判换 glm-5.4 = 同厂商下一代，回显模型逐票在档；
+#      threearm\judge_x_glm54_{keras,tf,torch}.json，口径仍走 judge_summary.summarize 只换 FILES）----
+_JX = {ax: os.path.join(R, "threearm", f"judge_x_glm54_{ax}.json") for ax in ("torch", "keras", "tf")}
+_orig_files = dict(_JS.FILES)
+_JS.FILES.update(_JX)
+_jx = _JS.summarize()
+_JS.FILES.clear()
+_JS.FILES.update(_orig_files)
+_served = {v.get("served") for ax in _JX for r in J(os.path.relpath(_JX[ax], R)).values() for v in r.get("votes", [])}
+chk("second judge glm-5.4 (1216): 92 judged, 14 not scored, 56 positives, 0 REPLACED in 168 votes, 42 unanimous, 9 partial; 22 negatives; 67/78 unanimous; every vote served by glm-5.4",
+    (_jx["total"]["judged"], _jx["total"]["not_scored"], _jx["total"]["pos"], _jx["total"]["pos_repl"],
+     _jx["total"]["pos_votes"], _jx["total"]["conf"], _jx["total"]["part"], _jx["total"]["neg"],
+     _jx["total"]["unanimous"], _jx["total"]["counted"], frozenset(_served))
+    == (92, 14, 56, 0, 168, 42, 9, 22, 67, 78, frozenset({"glm-5.4"})))
+chk("second judge per axis: torch 26 pos / 78 votes / 23 unanimous / 1 partial; keras 12 / 36 / 4 / 8; tf 18 / 54 / 15 / 0",
+    ((_jx["torch"]["pos"], _jx["torch"]["pos_votes"], _jx["torch"]["conf"], _jx["torch"]["part"]),
+     (_jx["keras"]["pos"], _jx["keras"]["pos_votes"], _jx["keras"]["conf"], _jx["keras"]["part"]),
+     (_jx["tf"]["pos"], _jx["tf"]["pos_votes"], _jx["tf"]["conf"], _jx["tf"]["part"]))
+    == ((26, 78, 23, 1), (12, 36, 4, 8), (18, 54, 15, 0)))
+
 # ---- 行为对账（torch；symeig 规则修正后）----
 rb = J(r"threearm_torch\recon_behavior_final.json")
 _EQ = {"exact", "numeric_close", "numeric_close_norm", "form_equivalent"}
@@ -482,6 +502,14 @@ def _pool(cond, exp):
 _nt, _ab = _pool("c_nothink", "E1"), _pool("x_b1500", "E3")
 chk("§8.4 契约臂事后干净池：10 月 23+42（+规则 38 = 103）；关思考 23+52（= 113）；消融 22+33（= 93）",
     (_nt, _ab) == ((23, 52), (22, 33)))
+# E9（1216）：契约臂换提议器 glm-4.6——提示词/实时闸门/重放/预算与 10 月逐字相同；独立复算（同 _pool 口径）
+_m2 = {k: v for k, v in _etab("E9", "c_m2", "keras").items() if k not in _TO}
+_m2_acc = {i for i, v in _m2.items() if v.get("runs")}
+_m2_models = {a.get("model") for v in _m2.values() for a in v.get("attempts") or []}
+chk("E9 契约臂换提议器 glm-4.6：290 件 / 827 次尝试 / 全部终态 / 尝试全回显 glm-4.6；接受 23 = 10 月的 23 件（逐件相同）；事后干净池 23+45（+规则 38 = 106）",
+    (len(_m2), sum(len(v.get("attempts") or []) for v in _m2.values()),
+     all(v.get("status") in _TERM for v in _m2.values()), _m2_models,
+     len(_m2_acc), _m2_acc == _oct_llm_acc, _pool("c_m2", "E9")) == (290, 827, True, {"glm-4.6"}, 23, True, (23, 45)))
 # 10 月"提议器零产出"的 70 件里，关思考后跑通且事后契约干净（被闸门拒）的件数 = 8
 _oct_cls = {}
 _nt_tab = {k.split("|", 2)[2]: v for k, v in _erecs("E1").items() if v.get("cond") == "c_nothink" and v.get("axis") == "keras"}

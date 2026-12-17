@@ -395,6 +395,29 @@ def main():
         print(f"10 月接受→8K 不再接受：{dict(lost)}")
         SUMMARY["E1_new_accept_by_api"] = {"b8000": dict(new8), "nothink": dict(newn)}
 
+    # ---- E9 契约臂换提议器（GLM-4.6；1216；条件 c_m2，Keras 轴 LLM 路由全量；提示词/闸门/重放/预算与 10 月逐字相同）----
+    SUMMARY["E9_keras"] = {}
+    e9 = by_cond(load("E9"), "keras").get("c_m2")
+    if e9:
+        rows9 = keras_contract_rows(e9)
+        s9, cls9 = keras_contract_stats(rows9, tag="c_m2")
+        acc_oct = {i for i, c in cls_oct.items() if c == "accepted"}
+        acc9 = {i for i, c in cls9.items() if c == "accepted"}
+        pool_oct = {i for i, c in cls_oct.items() if c in ("accepted", "gate_strict")}
+        pool9 = {i for i, c in cls9.items() if c in ("accepted", "gate_strict")}
+        print("\n## E9 契约臂换提议器（glm-4.6，c_m2，严格 331 口径；提示词/闸门/重放/预算与 10 月逐字相同）\n")
+        print(f"n={s9['n']} 尝试 {s9['attempts']} 空尝试 {s9['empty_att']} 预算打满 {s9['maxtok_calls']} "
+              f"接受 {s9['accepted']}（契约干净 {s9['acc_contract']}，Strict {s9['acc_strict']}，假成功 {s9['false_success']}）"
+              f"拒修 {s9['refused']} = 闸门过严 {s9['ref_gate_strict']} + 提议器零产出 {s9['ref_nothing']} + 无可采纳 {s9['ref_no_admissible']}"
+              f" → 干净池（接受且干净 + 闸门过严）{s9['acc_contract'] + s9['ref_gate_strict']}"
+              f"（10 月主条件同口径 {s_oct['acc_contract'] + s_oct['ref_gate_strict']}）；"
+              f"接受集与 10 月重合 {len(acc_oct & acc9)}/{len(acc_oct)}，干净池重合 {len(pool_oct & pool9)}/{len(pool_oct)}")
+        SUMMARY["E9_keras"] = {"c_m2": s9, "clean_pool": s9["acc_contract"] + s9["ref_gate_strict"],
+                               "oct_clean_pool": s_oct["acc_contract"] + s_oct["ref_gate_strict"],
+                               "accept_overlap": len(acc_oct & acc9), "oct_accepted": len(acc_oct),
+                               "pool_overlap": len(pool_oct & pool9), "oct_pool": len(pool_oct),
+                               "proposer": "glm-4.6"}
+
     # ---- tf / torch ----
     print("\n## E1-b 契约臂 tf / torch 轴\n")
     print("| 轴 | 条件 | LLM 路由件 | 尝试 | 空尝试 | 预算打满 | 接受 | 接受·契约干净 | 接受·Strict | 拒修 | ├提议器零产出 | └无可采纳 |\n|---|---|---|---|---|---|---|---|---|---|---|---|")

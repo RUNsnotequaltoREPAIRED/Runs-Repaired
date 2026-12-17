@@ -1,4 +1,4 @@
-# Judge transcripts: notes on withdrawn rows, stale candidates, and how the paper's counts are scored
+# Judge transcripts: notes on withdrawn rows, stale candidates, how the paper's counts are scored, and a second judge
 
 The judge transcripts in this directory (`judge_keras.json`, `judge_tf.json`,
 `judge_torch.json`) are released as recorded at judging time. The paper's
@@ -90,3 +90,44 @@ alias module path), an added `name` argument, and rewritten invalid
 stand-ins for APIs Keras 3 removed or relocated. The judge has no access to
 source-version defaults or target signatures, which is why acceptance --- not
 rejection --- is what the calibers are trusted for.
+
+## 4. A second judge on the same 92 items (`judge_x_glm54_*.json`)
+
+`judge_x_glm54_{keras,tf,torch}.json` hold a second blind re-judgment of every
+sampled item above (the same keys minus the four withdrawn torch rows: 92
+items) by the vendor's next-generation model. The served-model identifier
+echoed on all 276 calls was `glm-5.4`; the paper's judge is `glm-4.6` and the
+judged repairs came from `glm-5.3` and the deterministic rules. The run is
+therefore a check across model generations of one vendor, not across vendors.
+The protocol is the original one verbatim (system prompt, three questions,
+temperature 0.2, three independent judgments per item, the same `parse_verdict`),
+and the candidate shown is always the arm's final candidate under the final
+calibers, so no row is stale. `judge_xvendor.py` produced the transcripts
+(2026-12-16); `judge_x_summary.py glm54` scores them with this directory's
+`judge_summary.py` (same positive/negative derivation, same withdrawn rows).
+
+| | GLM-4.6 (the paper's judge) | GLM-5.4 (second judge) |
+|---|---|---|
+| positives | 55 (26 torch, 12 Keras, 17 tf) | 56 (26, 12, 18) |
+| REPLACED votes on positives | 0 / 165 | 0 / 168 |
+| positives with three PRESERVED votes | 51 | 42 |
+| positives, majority PARTIAL | 2 | 9 (8 Keras, 1 torch) |
+| scored rejections | 22 | 22 |
+| of which unanimous PRESERVED | 10 | 8 |
+| of which majority PARTIAL | 6 | 9 |
+| of which majority REPLACED | 4 | 5 |
+| unanimous verdicts, Keras / tf / torch | 52% / 100% / 93% | 84% / 85% / 89% |
+
+The 56th positive is `C|t|keras_metrics_MeanSquaredError|10`, the stale row of
+Section 2: the second judge saw its final candidate (`_a3.py`) and confirmed
+it. Item-level majority agreement between the two judges: 79 of 92. On the
+Keras acceptances the second judge's PARTIAL verdicts all fall on argument
+deletions (`time_major` x7, `causal` x1), which it reads as a change of layout
+or attention semantics; the four `pool_size` default restorations are
+unanimously PRESERVED. No acceptance is marked REPLACED by either judge.
+
+A cross-vendor judge was planned for the same batch; the DeepSeek endpoint
+answered HTTP 402 (no balance) on 2026-12-16, so no cross-vendor transcripts
+exist. `judge_xvendor.py --channel deepseek` runs the same protocol against
+that endpoint once the account is funded (its key is read at run time from the
+original working tree and is not part of this release).

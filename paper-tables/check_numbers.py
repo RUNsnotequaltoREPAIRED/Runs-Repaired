@@ -650,9 +650,9 @@ chk("表 3 repeat 2：2 件 1 字节纯注释候选（blank 且非 0 字节）�
 
 # ---- 1217：§8.3 机制分解 / 规则天花板 / 台账 / Strict 份额，全部从记录独立复算 ----
 _FAMS11 = [
-    ("Removed constructor kwargs", r"Unrecognized keyword"),
-    ("Value-domain violations", r"truth value|argument `rate`|negative_slope|value of argument l[12]|l[12]=|non-negative float|dropout|recurrent_dropout|`units`|lstm:|gru:|attention|must be an integer|unmatched_sig:\s*\[|unmatched_sig:\s*[\d\s-]{10,}|reject_as_repair|`cropping`|Invalid dtype|`shape` argument|complex128"),
-    ("Dead API", r"manual_variable_initi|layers\.experimental"),
+    ("Removed constructor kwargs", r"Unrecognized keyword|passed to \w+: \{'"),
+    ("Value-domain violations", r"truth value|argument `rate`|negative_slope|value of argument l[12]|l[12]=|non-negative float|dropout|recurrent_dropout|`units`|lstm:|gru:|attention|must be an integer|unmatched_sig:\s*\[|unmatched_sig:\s*[\d\s-]{10,}|reject_as_repair|`cropping`|Invalid dtype|`shape` argument|complex128|theta value"),
+    ("Dead API", r"manual_variable_initi|layers\.experimental|has no attribute 'experimental'"),
     ("Layout semantics (time\\_major=True)", r"time_major=True"),
     ("Constructor-face junk", r"object has no attribute 'call'"),
     ("Replay-env residue (timeouts, hangs)", r"NonMax|rendezvous|still_invalid"),
@@ -674,20 +674,25 @@ for _k, _v in resk.items():
         _cov11 += 1
     else:
         _fc11[_fam11(str(_v.get("reason") or _v.get("status") or ""))] += 1
-chk("§8.3 机制分解：333 = 135 值域 + 44 删参 + 27 死 API + 23 布局 + 17 构造垃圾 + 4 重放残留 + 45 Other + 38 规则覆盖（B 臂 not_auto 原因按家族正则，删参桶先于值域）",
+chk("§8.3 机制分解：333 = 139 值域 + 45 删参 + 32 死 API + 23 布局 + 17 构造垃圾 + 4 重放残留 + 35 Other + 38 规则覆盖（B 臂 not_auto 原因按家族正则；R9-V 补：4 件 theta 归值域、5 件 layers.experimental 路径归死 API、1 件截断报错的 causal 归删参）",
     (_fc11["Value-domain violations"], _fc11["Removed constructor kwargs"], _fc11["Dead API"],
      _fc11["Layout semantics (time\\_major=True)"], _fc11["Constructor-face junk"],
-     _fc11["Replay-env residue (timeouts, hangs)"], _fc11["Other"], _cov11, sum(_fc11.values())) == (135, 44, 27, 23, 17, 4, 45, 38, 295))
+     _fc11["Replay-env residue (timeouts, hangs)"], _fc11["Other"], _cov11, sum(_fc11.values())) == (139, 45, 32, 23, 17, 4, 35, 38, 295))
+_other11 = [str(v.get("reason") or v.get("status") or "") for k, v in resk.items()
+            if k.startswith("B|cedar") and not v.get("runs") and _fam11(str(v.get("reason") or v.get("status") or "")) == "Other"]
+chk("§8.3 Other 35 件全部是生成器字面量垃圾（unmatched_sig 前缀，非删参/死 API/值域）",
+    len(_other11) == 35 and all(r.startswith("unmatched_sig") for r in _other11)
+    and not any("Unrecognized keyword" in r or "'causal'" in r or "experimental" in r or "theta" in r for r in _other11))
 _causal_ids = {k[2:] for k, v in resk.items() if k.startswith("B|cedar") and not v.get("runs")
                and "Unrecognized keyword arguments" in str(v.get("reason") or v.get("status") or "")
                and "'causal'" in str(v.get("reason") or v.get("status") or "")}
 _trunc = "cedarb|Attention|2fa17b62"
-chk("§8.3 边界件：cedarb|Attention|2fa17b62 报错文本截断（缺 Unrecognized keyword 头），causal 删参不进删参桶、落 Other",
+chk("§8.3 边界件：cedarb|Attention|2fa17b62 报错文本截断（缺 Unrecognized keyword 头）→ 删参桶第 45 件，但 R-DEL-CAUSAL 的触发条件看不到它（规则覆盖 44）",
     (_trunc in _causal_ids, _fam11(str(resk["B|" + _trunc].get("reason") or "")),
      "Unrecognized keyword" in (resk["B|" + _trunc].get("reason") or ""), "'causal'" in (resk["B|" + _trunc].get("reason") or ""))
-    == (False, "Other", False, True))
-chk("§8.3 删参桶 44 = 7 件 dynamic + 37 件 causal（Attention/AdditiveAttention 的 K3 删参，此前误计值域）",
-    len(_causal_ids) == 37 and _fc11["Removed constructor kwargs"] == 44)
+    == (False, "Removed constructor kwargs", False, True))
+chk("§8.3 删参桶 45 = 7 件 dynamic + 37 件 causal（Attention/AdditiveAttention 的 K3 删参，此前误计值域）+ 1 件截断报错",
+    len(_causal_ids) == 37 and _fc11["Removed constructor kwargs"] == 45)
 _be = J(r"threearm\b_eagle16.json")
 _bs = _be["summary"]
 _pr11 = {r: [sum(1 for x in _be["records"] if x["rule"] == r),
@@ -715,11 +720,44 @@ _c_acc_strict = sum(1 for k in c_acc if ph22k[k].get("verdictA") == "preserved")
 chk("§3.2/摘要：三轴 live 接受 284 = 61+158+65，其中 Strict 保持 136 = 38+76+22（其余 148 为 contract-only）",
     (len(c_acc), af["C"]["runs"], at["C"]["runs"], _c_acc_strict, af["C"]["net_strict"], at["C"]["net_strict"],
      284 - (_c_acc_strict + af["C"]["net_strict"] + at["C"]["net_strict"])) == (61, 158, 65, 38, 76, 22, 148))
-chk("§8.4 tf：LLM 层产出 39/46/23 of 102、对照 7 of 30，12 月三条件各含 1 例 false success（位置实参违例复发）",
+chk("§8.4 tf：LLM 层产出 39/46/23 of 102、对照 7 of 30，12 月三条件各含 1 例 false success（种类见下条）",
     (_es["E1_tf"]["oct1500"]["accepted"], _es["E1_tf"]["c_nothink"]["accepted"], _es["E3"]["tf"]["accepted"],
      _es["E1_tf"]["c_b1500"]["accepted"], _es["E1_tf"]["c_b1500"]["n"],
      _es["E1_tf"]["c_nothink"]["false_success"], _es["E3"]["tf"]["false_success"], _es["E1_tf"]["c_b1500"]["false_success"],
      _es["E1_tf"]["oct1500"]["false_success"]) == (39, 46, 23, 7, 30, 1, 1, 1, 0))
+# R9-V P0-1：三例 12 月 false success 的**种类**不同——用度量 v2 对各条件接受件的最终候选逐件重判（纯 AST）
+_tf_items = {i["id"]: i for i in _HTF2.load_items()}
+
+
+def _tf_false_successes(exp, cond):
+    out = {}
+    for k, v in _erecs(exp).items():
+        if v.get("axis") != "tf" or v.get("cond") != cond or not v.get("runs"):
+            continue
+        atts = [a for a in v.get("attempts") or [] if isinstance(a, dict)]
+        a = atts[-1]
+        cf = a.get("cand")
+        if not cf or not os.path.exists(cf):
+            continue
+        it = _tf_items[v["id"]]
+        m = _HTF2.preserved_tf(open(it["src"], encoding="utf-8").read(),
+                               open(cf, encoding="utf-8", errors="replace").read(), it)
+        if not m.get("contract_pres"):
+            out[v["id"]] = m
+    return out
+
+
+_fs_nt, _fs_ab, _fs_ct = _tf_false_successes("E1", "c_nothink"), _tf_false_successes("E3", "x_b1500"), _tf_false_successes("E1", "c_b1500")
+_fs_oct = _fs_nt.get("t|keras_utils_custom_object_scope|10", {})
+_fs_renamed = _fs_ab.get("t|keras_activations_relu|10", {})
+_fs_dropped = _fs_ct.get("t|keras_layers_Layer|1", {})
+chk("§8.4 tf 三例 12 月 false success 种类（R9-V P0-1）：关思考 = 与 10 月同件的位置实参违例（args_len [0,1]）；消融 = alpha→negative_slope 未白名单改名；对照样本 = 删掉被测调用（调用数 2→1）；各条件仅此 1 例",
+    (list(_fs_nt), list(_fs_ab), list(_fs_ct),
+     _fs_oct.get("args_len"), _fs_oct.get("positional_count_ok"), _fs_oct.get("kwargs_removed"), _fs_oct.get("kwargs_added"),
+     _fs_renamed.get("kwargs_removed"), _fs_renamed.get("kwargs_added"), _fs_renamed.get("positional_count_ok"),
+     _fs_dropped.get("n_target_orig"), _fs_dropped.get("n_target_cand"), _fs_dropped.get("api_ok_contract"))
+    == (["t|keras_utils_custom_object_scope|10"], ["t|keras_activations_relu|10"], ["t|keras_layers_Layer|1"],
+        [0, 1], False, [], [], ["alpha"], ["negative_slope"], True, 2, 1, False))
 _a8k = J(r"threearm\a8k_rerun.json")
 _a8k_keys = set(_a8k) if isinstance(_a8k, dict) else {x.get("id") for x in _a8k}
 _oct_empty_all = {k for k, v in ph["GLM-5.3x1500(main)"]["records"].items() if v["empty"]}

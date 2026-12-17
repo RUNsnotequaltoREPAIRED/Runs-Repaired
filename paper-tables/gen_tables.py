@@ -395,11 +395,14 @@ dump("t10_bplus.tex", ["threearm/b_eagle16.json"], t10)
 # ---------- T11 B 臂未覆盖机制解剖（333-38=295 件 not_auto 的家族分布）----------
 # 1217："Removed constructor kwargs" 排在值域之前——37 件 Attention/AdditiveAttention 的
 # `causal` 删参报错（"Unrecognized keyword arguments ... {'causal': …}"）是 K3 删除的构造参数，属删参族，
-# 不是值域违反（原正则 causal 排在前面先匹配 → 173/7；更正后 136/44）。check_numbers.py 从 B 臂 reason 独立复算锁定。
+# 不是值域违反（原正则 causal 排在前面先匹配 → 173/7；更正后 136/44）。
+# 1217 R9-V 再修（Other 桶逐件核）：5 件 `keras.layers.experimental` 路径报错（"has no attribute 'experimental'"）
+# 是死 API、4 件 ThresholdedReLU theta 是值域、1 件 causal 删参的报错被截断（"nts passed to Attention: {'causal': …"）
+# ——三条正则补上后：值域 139 / 删参 45 / 死 API 32 / Other 35（纯字面量垃圾）。check_numbers.py 独立复算锁定。
 FAMS = [
-    ("Removed constructor kwargs", r"Unrecognized keyword"),
-    ("Value-domain violations", r"truth value|argument `rate`|negative_slope|value of argument l[12]|l[12]=|non-negative float|dropout|recurrent_dropout|`units`|lstm:|gru:|attention|must be an integer|unmatched_sig:\s*\[|unmatched_sig:\s*[\d\s-]{10,}|reject_as_repair|`cropping`|Invalid dtype|`shape` argument|complex128"),
-    ("Dead API", r"manual_variable_initi|layers\.experimental"),
+    ("Removed constructor kwargs", r"Unrecognized keyword|passed to \w+: \{'"),
+    ("Value-domain violations", r"truth value|argument `rate`|negative_slope|value of argument l[12]|l[12]=|non-negative float|dropout|recurrent_dropout|`units`|lstm:|gru:|attention|must be an integer|unmatched_sig:\s*\[|unmatched_sig:\s*[\d\s-]{10,}|reject_as_repair|`cropping`|Invalid dtype|`shape` argument|complex128|theta value"),
+    ("Dead API", r"manual_variable_initi|layers\.experimental|has no attribute 'experimental'"),
     ("Layout semantics (time\\_major=True)", r"time_major=True"),
     ("Constructor-face junk", r"object has no attribute 'call'"),
     ("Replay-env residue (timeouts, hangs)", r"NonMax|rendezvous|still_invalid"),
@@ -427,12 +430,12 @@ for k, v in res.items():
     else:
         fam_ct[fam_of(r)] += 1
 n_un = sum(fam_ct.values())
-# 1217：家族分解锁定（135 值域 / 44 删参 / 27 死 API / 23 布局 / 17 构造垃圾 / 4 重放残留 / 45 Other + 38 规则覆盖 = 333）。
-# 注：173 − 37 = 136 是 §5-185 的算术预估；实际重跑为 135——cedarb|Attention|2fa17b62 的报错文本被截断
-# （缺 "Unrecognized keyword argume" 头），既进不了删参桶也不该留在值域桶，落入 Other（attention flags 垃圾字面量，手工桶）。
-_expect11 = {"Value-domain violations": 135, "Removed constructor kwargs": 44, "Dead API": 27,
+# 1217：家族分解锁定（139 值域 / 45 删参 / 32 死 API / 23 布局 / 17 构造垃圾 / 4 重放残留 / 35 Other + 38 规则覆盖 = 333）。
+# 45 删参 = 7 dynamic + 37 causal + 1 件报错文本截断的 causal（cedarb|Attention|2fa17b62，缺 "Unrecognized keyword argume" 头，
+# R-DEL-CAUSAL 的触发条件看不到它，故规则只覆盖 44）；Other 35 = 纯生成器字面量垃圾（unmatched_sig）。
+_expect11 = {"Value-domain violations": 139, "Removed constructor kwargs": 45, "Dead API": 32,
              "Layout semantics (time\\_major=True)": 23, "Constructor-face junk": 17,
-             "Replay-env residue (timeouts, hangs)": 4, "Other": 45}
+             "Replay-env residue (timeouts, hangs)": 4, "Other": 35}
 assert {k: fam_ct.get(k, 0) for k in _expect11} == _expect11 and n_un + cov == 333, (dict(fam_ct), cov)
 t11_rows = [f"{('Other garbage signatures' if f == 'Other' else f)} & {n} & {n / 333 * 100:.0f}% \\\\"
             for f, n in sorted(fam_ct.items(), key=lambda kv: -kv[1]) if n]
@@ -442,8 +445,8 @@ t11 = (
     "\\begin{table}[htbp]\\footnotesize\n"
     "\\caption{Anatomy of the Keras-axis corpus through the rules-only lens (N=333): what "
     "baseline rules cover, and how the remainder decomposes. ``Other garbage "
-    "signatures'' = hand-audited generator-garbage variants (attention flags, dtype/shape/"
-    "complex literals) --- the census's only hand-cut edge; every other family is anchored "
+    "signatures'' = hand-audited generator-garbage literals (dtype/shape/complex values the "
+    "signature matcher could not type) --- the census's only hand-cut edge; every other family is anchored "
     "mechanically (signature diff, both-ends replay). Replay-env "
     "residue = replay-time environment sensitivities (source-replay and repair-time "
     "timeouts, rendezvous hangs), not census-classified environment artifacts. Residual "

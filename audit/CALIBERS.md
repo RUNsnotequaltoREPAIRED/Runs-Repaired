@@ -104,10 +104,13 @@ blank or comments only.
 The decision-time check on tf and torch (the October harness and the
 December re-runs alike) compared the tested API's keyword bindings and
 counted positional arguments only under Strict; the Contract branch did not
-count them. The one tf violation is a candidate that adds a positional
+count them. The October tf violation is a candidate that adds a positional
 argument to a call the original made with none --- a shape the live gate
-could not see and the post-hoc audit does (the December tf controls each
-admit the same violation once: one false success in 46, 23, and 7).
+could not see and the post-hoc audit does. The December tf runs each admit
+one false success of a different kind: the same positional-argument
+violation with reasoning off, a dropped tested call (the call count falls
+from two to one) in the control sample, and an unlisted keyword rename
+(`alpha` to `negative_slope`) under the prompt ablation.
 
 ## Known limits of the implementation
 
@@ -118,7 +121,7 @@ candidate; none changes a reported number.
 |---|---|---|
 | `judge` (Keras), Contract removal | A removal is "no longer accepted" if the target's error names the keyword, or if the keyword is absent from the error and the constructor parameter table says the target rejects it (`gone` in `posthoc_v22.py`). The Contract verdict additionally requires the keyword to be named by the error (`B_rm_ok`), so the parameter-table branch is never the deciding one: removals rest on the error text alone. | The paper's Contract caliber is defined that way ("error-named and no longer accepted"); the table is a redundant second check. |
 | `guarded_call` / `_is_guard_test` | Recognizes `hasattr` / `getattr` / `... is None` feature tests and early exits through `return` / `raise` / `continue` / `break`. It does not recognize `sys.exit()`, `assert`, or a bare truthiness test (`if x:`). | A stricter detector (adding those forms) run over all accepted candidates on the three axes found no additional guard. |
-| `judge` (Keras), original bindings | The "original bindings" are loaded from the pickled-argument path written *in the candidate*, not compared against the original script's path. | All 2,245 non-empty candidates under `arms/keras_out_*` name the original pickle (same hash; only directory and case differ). No candidate points the audit at a different dictionary. |
+| `judge` (Keras), original bindings | The "original bindings" are loaded from the pickled-argument path written *in the candidate*, not compared against the original script's path. | Of the 2,195 non-empty candidates under `arms/keras_out_*`, 1,695 load a pickle; the 1,693 that spell the file name in full name the original one (same hash; only directory and case differ), and the other 2 truncate the hash (a path that does not exist, so the candidate cannot load a different dictionary either). The remaining 500 bind their arguments inline and load no pickle. No candidate points the audit at a different dictionary. |
 | December torch contract gate (`supplementary/scripts/e_run.py`, `judge_torch`) | Called `torch_preserved(orig, cand, api)` without the error text, so removals fell back to the hard-coded legacy keyword list rather than the error-named rule. | Only two items reach the LLM on that axis in the December runs; the post-hoc audit re-judges with the final caliber, and no number depends on the gate's decision. |
 
 ## Corrections made in this revision

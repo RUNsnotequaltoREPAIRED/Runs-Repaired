@@ -1,6 +1,6 @@
 # Release manifest
 
-Built 2026-12-17 16:04 from the assembly area. This file is public.
+Built 2026-12-17 19:48 from the assembly area. This file is public.
 
 - Files: 11,283 besides this manifest (27.3 MB)
 - JSON files: 92 (all parse); JSONL ledgers: 1 (all lines parse); non-candidate Python files: 130 (all parse). Candidate scripts under `arms/` and `supplementary/candidates/` are LLM outputs kept verbatim (truncated ones included) and are not syntax-checked.

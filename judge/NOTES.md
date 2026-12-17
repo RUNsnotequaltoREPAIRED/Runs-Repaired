@@ -6,8 +6,10 @@ counts are computed from these files by `judge_summary.py`.
 
 ## 0. How `judge_summary.py` scores the transcripts
 
-Each transcript row stores the verdicts (three judgments per item) and the
-candidate file the judge saw. Which items count as positives is *not* taken
+Each transcript row stores the verdicts (three judgments per item), the
+candidate file the judge saw, and the first 150 characters of each answer
+(`raw_head`) --- enough to see the Q1--Q3 answers and the opening of the
+reason, not the full reasoning, which was not persisted. Which items count as positives is *not* taken
 from flags stored in the transcript: the summary re-derives, for every sampled
 item, whether the arm's **final** candidate runs and whether the **final**
 calibers (`audit/CALIBERS.md`) accept it.

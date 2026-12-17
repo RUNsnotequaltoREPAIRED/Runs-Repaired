@@ -1,4 +1,4 @@
-# Judge transcripts: notes on withdrawn rows, stale candidates, how the paper's counts are scored, and a second judge
+# Judge transcripts: withdrawn rows, stale candidates, how the paper's counts are scored, and two further judges
 
 The judge transcripts in this directory (`judge_keras.json`, `judge_tf.json`,
 `judge_torch.json`) are released as recorded at judging time. The paper's
@@ -91,43 +91,52 @@ stand-ins for APIs Keras 3 removed or relocated. The judge has no access to
 source-version defaults or target signatures, which is why acceptance --- not
 rejection --- is what the calibers are trusted for.
 
-## 4. A second judge on the same 92 items (`judge_x_glm54_*.json`)
+## 4. Two further judges on the same 92 items (`judge_x_glm54_*.json`, `judge_x_ds_*.json`)
 
-`judge_x_glm54_{keras,tf,torch}.json` hold a second blind re-judgment of every
-sampled item above (the same keys minus the four withdrawn torch rows: 92
-items) by the vendor's next-generation model. The served-model identifier
-echoed on all 276 calls was `glm-5.4`; the paper's judge is `glm-4.6` and the
-judged repairs came from `glm-5.3` and the deterministic rules. The run is
-therefore a check across model generations of one vendor, not across vendors.
-The protocol is the original one verbatim (system prompt, three questions,
+Two further blind re-judgments of every sampled item above (the same keys minus
+the four withdrawn torch rows: 92 items) were run after the paper's judge:
+
+- `judge_x_glm54_{keras,tf,torch}.json`: the vendor's next-generation model; the
+  served-model identifier echoed on all 276 calls was `glm-5.4`. A check across
+  model generations of one vendor (run on 2026-12-16).
+- `judge_x_ds_{keras,tf,torch}.json`: a model from another vendor; the served
+  identifier echoed on all 276 calls was `deepseek-flash`. The cross-vendor
+  check (run on 2026-12-17; the endpoint had answered HTTP 402, no balance, on
+  2026-12-16).
+
+Both use the original protocol verbatim (system prompt, three questions,
 temperature 0.2, three independent judgments per item, the same `parse_verdict`),
 and the candidate shown is always the arm's final candidate under the final
-calibers, so no row is stale. `judge_xvendor.py` produced the transcripts
-(2026-12-16); `judge_x_summary.py glm54` scores them with this directory's
-`judge_summary.py` (same positive/negative derivation, same withdrawn rows).
+calibers, so no row is stale. `judge_xvendor.py` produced the transcripts;
+`judge_x_summary.py glm54` and `judge_x_summary.py ds` score them with this
+directory's `judge_summary.py` (same positive/negative derivation, same
+withdrawn rows). Two peculiarities of the DeepSeek run, all on scored
+rejections with an empty candidate: in four votes it declined to judge
+("Script F is missing") --- kept as unparsed votes; two votes spent the whole
+4,000-token budget on reasoning and returned no answer --- re-requested once
+with an 8,000-token budget by `judge_x_revote.py` (the vote records keep the
+original error under `prev_error`).
 
-| | GLM-4.6 (the paper's judge) | GLM-5.4 (second judge) |
-|---|---|---|
-| positives | 55 (26 torch, 12 Keras, 17 tf) | 56 (26, 12, 18) |
-| REPLACED votes on positives | 0 / 165 | 0 / 168 |
-| positives with three PRESERVED votes | 51 | 42 |
-| positives, majority PARTIAL | 2 | 9 (8 Keras, 1 torch) |
-| scored rejections | 22 | 22 |
-| of which unanimous PRESERVED | 10 | 8 |
-| of which majority PARTIAL | 6 | 9 |
-| of which majority REPLACED | 4 | 5 |
-| unanimous verdicts, Keras / tf / torch | 52% / 100% / 93% | 84% / 85% / 89% |
+| | GLM-4.6 (the paper's judge) | GLM-5.4 | DeepSeek-Flash |
+|---|---|---|---|
+| positives | 55 (26 torch, 12 Keras, 17 tf) | 56 (26, 12, 18) | 56 (26, 12, 18) |
+| REPLACED votes on positives | 0 / 165 | 0 / 168 | 0 / 168 |
+| positives with three PRESERVED votes | 51 | 42 | 30 |
+| positives, majority PARTIAL | 2 | 9 (8 Keras, 1 torch) | 19 (9 Keras, 5 torch, 5 tf) |
+| scored rejections | 22 | 22 | 22 |
+| of which unanimous PRESERVED | 10 | 8 | 4 |
+| of which majority PARTIAL | 6 | 9 | 12 |
+| of which majority REPLACED | 4 | 5 | 6 |
+| unanimous verdicts, Keras / tf / torch | 52% / 100% / 93% | 84% / 85% / 89% | 80% / 81% / 67% |
+| item majorities agreeing with GLM-4.6 | --- | 79 / 92 | 65 / 92 |
 
 The 56th positive is `C|t|keras_metrics_MeanSquaredError|10`, the stale row of
-Section 2: the second judge saw its final candidate (`_a3.py`) and confirmed
-it. Item-level majority agreement between the two judges: 79 of 92. On the
-Keras acceptances the second judge's PARTIAL verdicts all fall on argument
-deletions (`time_major` x7, `causal` x1), which it reads as a change of layout
-or attention semantics; the four `pool_size` default restorations are
-unanimously PRESERVED. No acceptance is marked REPLACED by either judge.
-
-A cross-vendor judge was planned for the same batch; the DeepSeek endpoint
-answered HTTP 402 (no balance) on 2026-12-16, so no cross-vendor transcripts
-exist. `judge_xvendor.py --channel deepseek` runs the same protocol against
-that endpoint once the account is funded (its key is read at run time from the
-original working tree and is not part of this release).
+Section 2: both further judges saw its final candidate (`_a3.py`) and confirmed
+it. On the Keras acceptances (12 items: eight `time_major` removals, one
+`causal` removal, three `pool_size` default restorations) both further judges
+put their PARTIAL verdicts on the argument deletions, which they read as a
+change of layout or attention semantics (GLM-5.4: seven of the eight
+`time_major` items and the `causal` item; DeepSeek-Flash: all nine), and both
+judge the three default restorations unanimously PRESERVED. No acceptance is
+marked REPLACED by any of the three judges; the two further judges differ in
+degree only, calling more acceptances PARTIAL and forgiving fewer rejections.

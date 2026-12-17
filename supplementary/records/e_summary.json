@@ -245,6 +245,36 @@
   "oct_pool": 65,
   "proposer": "glm-4.6"
  },
+ "E13_keras": {
+  "c_ds": {
+   "n": 290,
+   "attempts": 827,
+   "empty_att": 274,
+   "zero_att": 274,
+   "maxtok_calls": 0,
+   "out_tok": 643642,
+   "accepted": 23,
+   "acc_contract": 23,
+   "acc_strict": 0,
+   "acc_guard": 0,
+   "false_success": 0,
+   "refused": 267,
+   "ref_any_empty": 132,
+   "ref_gate_strict": 46,
+   "ref_nothing": 46,
+   "ref_no_admissible": 175,
+   "ref_no_admissible_sawempty": 84,
+   "ref_no_admissible_ranok": 133,
+   "think_leak": 0
+  },
+  "clean_pool": 69,
+  "oct_clean_pool": 65,
+  "accept_overlap": 23,
+  "oct_accepted": 23,
+  "pool_overlap": 65,
+  "oct_pool": 65,
+  "proposer": "deepseek-flash"
+ },
  "E1_tf": {
   "oct1500": {
    "n": 102,
@@ -391,9 +421,9 @@
    "out_tok_contract": 0,
    "out_tok_ablation": 1008601,
    "ablation_refused_by_oct_class": {
-    "gate_strict": 42,
     "proposer_nothing": 70,
     "no_admissible": 155,
+    "gate_strict": 42,
     "accepted": 1
    }
   },
@@ -647,8 +677,8 @@
    "guard": 8,
    "net": 116,
    "strict": 2,
-   "clean": 36,
    "violating": 80,
+   "clean": 36,
    "fifth_total_clean": 74
   },
   "keras:重复 r2（思考开）": {
@@ -683,8 +713,8 @@
    "guard": 19,
    "net": 202,
    "strict": 5,
-   "clean": 65,
    "violating": 137,
+   "clean": 65,
    "fifth_total_clean": 103
   },
   "tf:10 月主条件 r0（思考开）": {

@@ -1,9 +1,9 @@
 # Release manifest
 
-Built 2026-12-17 08:53 from the assembly area. This file is public.
+Built 2026-12-17 10:31 from the assembly area. This file is public.
 
-- Files: 10,428 besides this manifest (20.8 MB)
-- JSON files: 74 (all parse); JSONL ledgers: 1 (all lines parse); non-candidate Python files: 126 (all parse). Candidate scripts under `arms/` and `supplementary/candidates/` are LLM outputs kept verbatim (truncated ones included) and are not syntax-checked.
+- Files: 11,269 besides this manifest (22.0 MB)
+- JSON files: 79 (all parse); JSONL ledgers: 1 (all lines parse); non-candidate Python files: 129 (all parse). Candidate scripts under `arms/` and `supplementary/candidates/` are LLM outputs kept verbatim (truncated ones included) and are not syntax-checked.
 - Anonymity scan (machine paths, project name, internal document names, identities, credentials, internal review markers): clean
 
 ## Top-level directories
@@ -16,12 +16,12 @@ Built 2026-12-17 08:53 from the assembly area. This file is public.
 | `behavior/` | 2 | 0.1 MB |
 | `census/` | 563 | 6.0 MB |
 | `env/` | 3 | 0.3 MB |
-| `judge/` | 13 | 0.2 MB |
+| `judge/` | 17 | 0.3 MB |
 | `paper-tables/` | 12 | 0.1 MB |
 | `probes/` | 7 | 0.6 MB |
 | `replication/` | 36 | 0.3 MB |
 | `rules/` | 15 | 1.0 MB |
-| `supplementary/` | 5,454 | 8.0 MB |
+| `supplementary/` | 6,291 | 9.1 MB |
 
 ## Where to look (claim -> location)
 
@@ -39,8 +39,8 @@ Start with `README.md`, then `audit/CALIBERS.md` (the calibers as implemented an
 | Every candidate the arms produced (free-form, rules, contract, cluster) | `arms/` (Keras: `keras_out_*`, with the rules-only candidates under `keras_out_b/`; tf: `tf_out_*`; torch: `torch_out_*`; December supplementary candidates under `supplementary/candidates/`) |
 | The four-arm numbers (Runs / Empty / Guarded / Strict / Contract) | `audit/` (post-hoc verdicts, per-item metrics and aggregations), `arms/*_results.json` |
 | The post-hoc calibers as implemented (call-site resolution; literal, dynamic and unresolvable value rewrites are never preservation; guard detector is AST-based; Strict/Contract are over net-run candidates) | `audit/CALIBERS.md`, `replication/posthoc_v22.py` (`judge_item`, `guarded_call`), `replication/torch_axis/harness_t.py` (`torch_preserved`) --- read with the paper's §3 |
-| The December controls behind Table 3's repeat and reasoning-off rows and the contract-arm controls of §8.4 (reasoning off, prompt ablation, control samples), and the §10 proposer swap (E9: GLM-4.6 proposing under the same contract; the same 23 live acceptances, clean pool 68 vs. 65 at the LLM layer) | `supplementary/` (start with `supplementary/README.md`; counts in `supplementary/records/e_summary.json` (`E9_keras` for the proposer swap), per-item verdicts in `e_audit_keras.json`, `e_audit_contract.json`, `e_audit_e9.json`) |
-| The independent judge and how positives and rejections are scored, and a second judge's re-judgment of the same 92 items | `judge/` (start with `judge/NOTES.md`; second judge in `judge_x_glm54_*.json`) |
+| The December controls behind Table 3's repeat and reasoning-off rows and the contract-arm controls of §8.4 (reasoning off, prompt ablation, control samples), and the §10 proposer swaps (E9: GLM-4.6, and E13: DeepSeek-Flash, proposing under the same contract; the same 23 live acceptances both times, clean pool 68 and 69 vs. 65 in October at the LLM layer) | `supplementary/` (start with `supplementary/README.md`; counts in `supplementary/records/e_summary.json` (`E9_keras`, `E13_keras` for the proposer swaps), per-item verdicts in `e_audit_keras.json`, `e_audit_contract.json`, `e_audit_e9.json`, `e_audit_e13.json`) |
+| The independent judge and how positives and rejections are scored, and two further judges' (next-generation and cross-vendor) re-judgment of the same 92 items | `judge/` (start with `judge/NOTES.md`; further judges in `judge_x_glm54_*.json` and `judge_x_ds_*.json`) |
 | Behavioral reconciliation and the unrepaired control | `behavior/` |
 | The tf contract arm's 63 refusals, split by what the last runnable candidate did | `audit/tf_refusal_split.json` |
 | The corrected `torch.symeig` rule and its regenerated candidates | `replication/torch_axis/fix_symeig_rerun.py`, `replication/torch_axis/harness_t.py` (`_fix_symeig`), `arms/torch_out_b/`, `arms/torch_out_c/` |
@@ -52,7 +52,7 @@ Start with `README.md`, then `audit/CALIBERS.md` (the calibers as implemented an
 
 - The corpora themselves (published by their authors; not redistributed).
 - Local model checkpoints, weight staging directories, and anything regenerable by the scripts.
-- Credentials. All LLM calls are accounted for in the ledgers under `env/` and `supplementary/calls/`, except the E9 proposer swap, whose per-call accounting (echoed model, token usage, latency) is in the attempt records of `supplementary/records/e_results_E9.json`.
+- Credentials. All LLM calls are accounted for in the ledgers under `env/` and `supplementary/calls/`, except the proposer swaps E9 and E13, whose per-call accounting (echoed model, token usage, latency) is in the attempt records of `supplementary/records/e_results_E9.json` and `e_results_E13.json`.
 
 ## How to read the records
 

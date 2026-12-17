@@ -67,7 +67,7 @@ checked:
 | `rules/` | How the version-derived rules were obtained from signature diffs, verified by replay (43 candidates → 23 rules; `rarg_verified.json` is the per-candidate ledger), and applied. |
 | `arms/` | Every candidate the four repair arms produced on the three axes, the per-item result records (`keras_results.json`, `tf_results.json`, `torch_results.json`), and the cluster-generation records. |
 | `audit/` | The post-hoc audit: per-candidate Strict/Contract verdicts with argument-face diffs, per-item metrics for the tf and torch axes, and the aggregations the tables are generated from. |
-| `judge/` | Transcripts of the independent judge on the three axes, the scoring script, and `NOTES.md` (how positives and rejections are scored, what the judge forgives, and a second judge's re-judgment of the same 92 items). |
+| `judge/` | Transcripts of the independent judge on the three axes, the scoring script, and `NOTES.md` (how positives and rejections are scored, what the judge forgives, and two further judges' re-judgment of the same 92 items). |
 | `behavior/` | Behavioral reconciliation on the torch axis — does a preserved repair reproduce the original script's output? — and the unrepaired both-version control. |
 | `probes/` | Budget, model-swap, empty-response, and prompt-wording diagnostics of the free-form arm, with token usage. |
 | `supplementary/` | The December LLM runs (reasoning off, repeats, prompt ablation, control samples): every candidate, a ledger of every call, and per-item audits; described in its own `README.md`. |
@@ -171,7 +171,7 @@ Rules+LLM arm. \* Three torch items (`torch.eig`, `torch.stft`,
 | The contract arm's clean pools on Keras: 103 (October), 113 (reasoning off), 93 (prompt ablation), against 74–103 for free-form proposals under the same audit | `supplementary/records/e_audit_contract.json` |
 | The tf contract arm's 63 refusals: 60 had a runnable candidate that replaces a callee Keras 3 removed or alters the arguments, 2 had no runnable candidate, 1 satisfies the contract | `audit/tf_refusal_split.json` |
 | The independent judge: 55 sampled acceptances (26 torch, 12 Keras, 17 tf), 165 judgments, no REPLACED verdict; rejections scored separately | `judge/` (start with `NOTES.md`) |
-| A second judge (the vendor's next-generation model, `glm-5.4`) re-judging the same 92 sampled items on the final candidates: 56 acceptances, 168 judgments, again no REPLACED verdict; 9 majority-partial, 79 of 92 majorities the same as the first judge's | `judge/judge_x_glm54_{keras,tf,torch}.json`, scored by `judge/judge_x_summary.py` (section 4 of `judge/NOTES.md`) |
+| Two further judges --- the vendor's next-generation model (`glm-5.4`) and a model from another vendor (`deepseek-flash`) --- re-judging the same 92 sampled items on the final candidates: 56 acceptances, 168 judgments each, again no REPLACED verdict; 9 and 19 majority-partial | `judge/judge_x_glm54_*.json`, `judge/judge_x_ds_*.json`, scored by `judge/judge_x_summary.py` (section 4 of `judge/NOTES.md`) |
 | Behavioral reconciliation of preserved repairs against the original scripts' outputs, and the unrepaired both-version control | `behavior/` |
 | The 23 live differential detections on GANDALF and their retention | `census/gandalf/` |
 | The rule layer's replay filter: 43 candidates, 23 kept | `rules/rarg_verified.json` |

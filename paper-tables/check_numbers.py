@@ -107,6 +107,24 @@ chk("second judge per axis: torch 26 pos / 78 votes / 23 unanimous / 1 partial; 
      (_jx["keras"]["pos"], _jx["keras"]["pos_votes"], _jx["keras"]["conf"], _jx["keras"]["part"]),
      (_jx["tf"]["pos"], _jx["tf"]["pos_votes"], _jx["tf"]["conf"], _jx["tf"]["part"]))
     == ((26, 78, 23, 1), (12, 36, 4, 8), (18, 54, 15, 0)))
+# ---- 跨厂商第二裁判（1217：deepseek-flash，api.deepseek.com；同批 92 件、同协议、最终候选；
+#      threearm\judge_x_ds_{keras,tf,torch}.json；2 票打满 4,000 token 的空内容票以 8,000 上限补投过，prev_error 留痕）----
+_JD = {ax: os.path.join(R, "threearm", f"judge_x_ds_{ax}.json") for ax in ("torch", "keras", "tf")}
+_JS.FILES.update(_JD)
+_jd = _JS.summarize()
+_JS.FILES.clear()
+_JS.FILES.update(_orig_files)
+_served_d = {v.get("served") for ax in _JD for r in J(os.path.relpath(_JD[ax], R)).values() for v in r.get("votes", [])}
+chk("cross-vendor judge deepseek-flash (1217): 92 judged, 14 not scored, 56 positives, 0 REPLACED in 168 votes, 30 unanimous, 19 partial; 22 negatives; 59/78 unanimous; every vote served by deepseek-flash",
+    (_jd["total"]["judged"], _jd["total"]["not_scored"], _jd["total"]["pos"], _jd["total"]["pos_repl"],
+     _jd["total"]["pos_votes"], _jd["total"]["conf"], _jd["total"]["part"], _jd["total"]["neg"],
+     _jd["total"]["unanimous"], _jd["total"]["counted"], frozenset(_served_d))
+    == (92, 14, 56, 0, 168, 30, 19, 22, 59, 78, frozenset({"deepseek-flash"})))
+chk("cross-vendor judge per axis: torch 26 pos / 78 votes / 16 unanimous / 5 partial; keras 12 / 36 / 3 / 9; tf 18 / 54 / 11 / 5",
+    ((_jd["torch"]["pos"], _jd["torch"]["pos_votes"], _jd["torch"]["conf"], _jd["torch"]["part"]),
+     (_jd["keras"]["pos"], _jd["keras"]["pos_votes"], _jd["keras"]["conf"], _jd["keras"]["part"]),
+     (_jd["tf"]["pos"], _jd["tf"]["pos_votes"], _jd["tf"]["conf"], _jd["tf"]["part"]))
+    == ((26, 78, 16, 5), (12, 36, 3, 9), (18, 54, 11, 5)))
 
 # ---- 行为对账（torch；symeig 规则修正后）----
 rb = J(r"threearm_torch\recon_behavior_final.json")
@@ -510,6 +528,14 @@ chk("E9 契约臂换提议器 glm-4.6：290 件 / 827 次尝试 / 全部终态 /
     (len(_m2), sum(len(v.get("attempts") or []) for v in _m2.values()),
      all(v.get("status") in _TERM for v in _m2.values()), _m2_models,
      len(_m2_acc), _m2_acc == _oct_llm_acc, _pool("c_m2", "E9")) == (290, 827, True, {"glm-4.6"}, 23, True, (23, 45)))
+# E13（1217）：契约臂跨厂商提议器 deepseek-flash——同提示词/闸门/重放/预算；独立复算（同 _pool 口径）
+_m3 = {k: v for k, v in _etab("E13", "c_ds", "keras").items() if k not in _TO}
+_m3_acc = {i for i, v in _m3.items() if v.get("runs")}
+_m3_models = {a.get("model") for v in _m3.values() for a in v.get("attempts") or []}
+chk("E13 契约臂跨厂商提议器 deepseek-flash：290 件 / 827 次尝试 / 全部终态 / 尝试全回显 deepseek-flash；接受 23 = 10 月的 23 件（逐件相同）；事后干净池 23+46（+规则 38 = 107）",
+    (len(_m3), sum(len(v.get("attempts") or []) for v in _m3.values()),
+     all(v.get("status") in _TERM for v in _m3.values()), _m3_models,
+     len(_m3_acc), _m3_acc == _oct_llm_acc, _pool("c_ds", "E13")) == (290, 827, True, {"deepseek-flash"}, 23, True, (23, 46)))
 # 10 月"提议器零产出"的 70 件里，关思考后跑通且事后契约干净（被闸门拒）的件数 = 8
 _oct_cls = {}
 _nt_tab = {k.split("|", 2)[2]: v for k, v in _erecs("E1").items() if v.get("cond") == "c_nothink" and v.get("axis") == "keras"}

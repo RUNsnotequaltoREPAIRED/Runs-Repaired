@@ -1,0 +1,7 @@
+import pickle
+import numpy as np
+import tensorflow
+data = pickle.load(open('./tools/cedar_corpus/generated_input/args/tensorflow/2.1.0/tf.keras.layers.GRU/ae3a99cbdcb384f5dd1f48a99cb1466fc542ce70.p', 'rb'))
+# Removed time_major=True: GRU now uses default batch-major layout (batch, timesteps, features); transpose inputs if time-major data is used.
+data.pop('time_major', None)
+tensorflow.keras.layers.GRU(**data)

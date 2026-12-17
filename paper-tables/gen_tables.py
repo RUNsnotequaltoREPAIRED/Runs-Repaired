@@ -158,7 +158,9 @@ if supp:
         _nh = load(_es_p)["nothink_honored"]["E8:a_nothink:keras"]
         leak_pct = round(_nh["with_thinking"] / _nh["calls"] * 100)
         parts.append(f"reasoning off is a soft request on this endpoint (honored on {100 - leak_pct}\\% of calls)")
-    ddag = ("\\ddag December re-runs of the primary row on the same model; " + "; ".join(parts) + ". ") if parts else ""
+    ddag = ("\\ddag December re-runs of the primary row: same served-model identifier, but the "
+            "October snapshot was no longer served and October calls went through a local proxy; "
+            + "; ".join(parts) + ". ") if parts else ""
 t4 = (
     "\\begin{table*}[htbp]\\scriptsize\n"
     "\\caption{\\armA{} (free-form LLM repair) on the Keras axis under three models and two budgets, "
@@ -170,8 +172,9 @@ t4 = (
     "\\begin{tabular}{lrrrrrrr}\\toprule\n"
     "Condition & N & \\runs & Empty & Guarded & Net runs & \\strict & \\contract \\\\ \\midrule\n"
     + "\n".join(rows) + "\n\\bottomrule\\end{tabular}\n\n"
-    "\\raggedright\\scriptsize \\dag Re-run of the 98 empty-candidate items of the auto-extracted "
-    "constraint set (96 within the corpus; two curated-set items not re-run; a subset, not "
+    "\\raggedright\\scriptsize \\dag Re-run of 98 empty-candidate items, all from the auto-extracted "
+    "constraint set (96 within the corpus, the two source-timeout items excluded; the curated set's "
+    "two empty-candidate items were not re-run; a subset, not "
     "comparable row-wise with the full-corpus rows). " + ddag + "\n"
     "\\end{table*}\n")
 dump("t4_model_budget.tex", ["threearm/posthoc_am2ads.json", "threearm/e_audit_keras.json"], t4)
@@ -204,7 +207,7 @@ t5 = (
     "\\caption{Four repair strategies across three axes (two stacks, three "
     "corpora, two generators); \\armD{} replicates the published cluster reuse --- its 0\\% preservation is by construction. "
     "Runs and Empty are \\% of each axis's $N$; \\strict/\\contract{} (\\S\\ref{sec:problem-repair}) score the net-run "
-    "accepted candidates --- unguarded and non-empty, on every axis; Empty counts items whose audited candidate was empty "
+    "accepted candidates --- unguarded and non-empty, on every axis --- and their percentages are also of $N$; Empty counts items whose audited candidate was empty "
     "(accepted for \\armA{}, rejected for \\armC{}). On tf one \\armC{} acceptance adds a positional argument the original "
     "did not pass and is scored non-preserving. "
     "\\dag On torch, three items (\\texttt{torch.eig/stft/symeig}) lacked a valid October free-form run and are excluded from \\armA{} ($N{=}63$).}\n"
@@ -356,7 +359,8 @@ dump("t9_constraint.tex", ["tools/cedar_corpus/constraint_quality_attribution.js
 # ---------- T10 B 臂扩展（规则天花板解剖） ----------
 s = be["summary"]
 pr = s["per_rule"]
-rule_tex = {"R-TM-POP": "R-TM (layout)", "R-DEL-DYNAMIC": "R-DEL (removed kwarg)",
+rule_tex = {"R-TM-POP": "R-TM (layout)", "R-DEL-DYNAMIC": "R-DEL (removed kwarg, \\texttt{dynamic})",
+            "R-DEL-CAUSAL": "R-DEL (removed kwarg, \\texttt{causal})",
             "R-API-SHIM": "R-SHIM (dead-API revival)"}
 t10_rows = []
 # strict 实算：per-rule status==ok 且 verdictA==preserved
@@ -368,7 +372,9 @@ t10_rows.append("\\midrule")
 t10_rows.append(f"\\armB{{}} (baseline rules) & -- & {s['baseline_B_runs']} & {s['baseline_B_runs']} & {s['baseline_B_runs']} \\\\")
 t10_rows.append(f"\\armB$+$ (all rules) & {s['new_tried']} & {s['B_plus_runs']} ({pct(s['B_plus_runs'], s['n_corpus'])}\\%) & "
                 f"{s['baseline_B_runs'] + s['new_strict']} & {s['B_plus_contract']} \\\\")
-assert s["baseline_B_runs"] + s["new_strict"] == 42 and s["B_plus_contract"] == 95, (s["new_strict"], s["B_plus_contract"])
+# 1217：R-DEL-CAUSAL（37 件 Attention/AdditiveAttention 的 causal 删参）并入后 B+ = 132/333（39.6%），Strict 42 / Contract 132
+assert s["baseline_B_runs"] + s["new_strict"] == 42 and s["B_plus_contract"] == 132 and s["B_plus_runs"] == 132, (s["new_strict"], s["B_plus_contract"], s["B_plus_runs"])
+assert (s["new_tried"], pr["R-DEL-CAUSAL"]) == (94, {"tried": 37, "runs": 37, "contract": 37}), pr
 t10 = (
     "\\begin{table}[htbp]\\footnotesize\n"
     "\\caption{Anatomy of the rules-only ceiling (Keras axis, N=333; analytical extension, "
@@ -376,23 +382,25 @@ t10 = (
     "R-DEL = removed-kwarg family, R-SHIM = dead-API revival (\\S\\ref{sec:approach-rules}'s "
     "derivation machinery, instantiated for these residues).}\n"
     "\\label{tab:bplus}\n"
-    "\\begin{tabular}{@{}p{3.6cm}rrrr@{}}\\toprule\n"
+    "\\begin{tabular}{@{}p{4.7cm}rrrr@{}}\\toprule\n"
     "Rule family & Tried & Runs & \\strict & \\contract \\\\ \\midrule\n"
     + "\n".join(t10_rows) + "\n\\bottomrule\\end{tabular}\n\n"
-    "\\raggedright\\footnotesize Tried counts the three extension families (57 items); the "
-    "\\armB$+$ Runs cell totals those families plus the 38 baseline-covered items (95 of 333). "
-    "R-SHIM replaces the removed callee with a local no-op stand-in: contract-preserving under the "
-    "inert-revival whitelist, never strict. The uncovered residue is dominated by value-domain violations "
-    "that Keras~3 rejects legitimately.\n"
+    "\\raggedright\\footnotesize Tried counts the four extension families (94 items); the "
+    "\\armB$+$ Runs cell totals those families plus the 38 baseline-covered items (132 of 333). "
+    "R-TM and R-SHIM are contract-only (R-SHIM's local no-op stand-in is admitted by the "
+    "inert-revival whitelist, never strict).\n"
     "\\end{table}\n")
 dump("t10_bplus.tex", ["threearm/b_eagle16.json"], t10)
 
 # ---------- T11 B 臂未覆盖机制解剖（333-38=295 件 not_auto 的家族分布）----------
+# 1217："Removed constructor kwargs" 排在值域之前——37 件 Attention/AdditiveAttention 的
+# `causal` 删参报错（"Unrecognized keyword arguments ... {'causal': …}"）是 K3 删除的构造参数，属删参族，
+# 不是值域违反（原正则 causal 排在前面先匹配 → 173/7；更正后 136/44）。check_numbers.py 从 B 臂 reason 独立复算锁定。
 FAMS = [
-    ("Value-domain violations", r"truth value|argument `rate`|negative_slope|value of argument l[12]|l[12]=|non-negative float|dropout|recurrent_dropout|`units`|lstm:|gru:|attention|must be an integer|unmatched_sig:\s*\[|unmatched_sig:\s*[\d\s-]{10,}|reject_as_repair|causal|`cropping`|Invalid dtype|`shape` argument|complex128"),
+    ("Removed constructor kwargs", r"Unrecognized keyword"),
+    ("Value-domain violations", r"truth value|argument `rate`|negative_slope|value of argument l[12]|l[12]=|non-negative float|dropout|recurrent_dropout|`units`|lstm:|gru:|attention|must be an integer|unmatched_sig:\s*\[|unmatched_sig:\s*[\d\s-]{10,}|reject_as_repair|`cropping`|Invalid dtype|`shape` argument|complex128"),
     ("Dead API", r"manual_variable_initi|layers\.experimental"),
     ("Layout semantics (time\\_major=True)", r"time_major=True"),
-    ("Removed constructor kwargs", r"Unrecognized keyword"),
     ("Constructor-face junk", r"object has no attribute 'call'"),
     ("Replay-env residue (timeouts, hangs)", r"NonMax|rendezvous|still_invalid"),
 ]
@@ -419,6 +427,13 @@ for k, v in res.items():
     else:
         fam_ct[fam_of(r)] += 1
 n_un = sum(fam_ct.values())
+# 1217：家族分解锁定（135 值域 / 44 删参 / 27 死 API / 23 布局 / 17 构造垃圾 / 4 重放残留 / 45 Other + 38 规则覆盖 = 333）。
+# 注：173 − 37 = 136 是 §5-185 的算术预估；实际重跑为 135——cedarb|Attention|2fa17b62 的报错文本被截断
+# （缺 "Unrecognized keyword argume" 头），既进不了删参桶也不该留在值域桶，落入 Other（attention flags 垃圾字面量，手工桶）。
+_expect11 = {"Value-domain violations": 135, "Removed constructor kwargs": 44, "Dead API": 27,
+             "Layout semantics (time\\_major=True)": 23, "Constructor-face junk": 17,
+             "Replay-env residue (timeouts, hangs)": 4, "Other": 45}
+assert {k: fam_ct.get(k, 0) for k in _expect11} == _expect11 and n_un + cov == 333, (dict(fam_ct), cov)
 t11_rows = [f"{('Other garbage signatures' if f == 'Other' else f)} & {n} & {n / 333 * 100:.0f}% \\\\"
             for f, n in sorted(fam_ct.items(), key=lambda kv: -kv[1]) if n]
 t11_rows.append("\\midrule")

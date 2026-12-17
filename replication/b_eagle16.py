@@ -7,6 +7,9 @@ r"""B 臂扩展实验（1015，分析类②）：EAGLE 16 等价规则可规则�
   R-DEL-DYNAMIC K3 Layer 删 dynamic kwarg（K2 默认 False；值 False 件 strict 亦保，True 件仅 contract）。
   R-API-SHIM   manual_variable_initialization 死 API 复活注入（K2 全局旗标 setter，测试不读旗标→no-op 等价；
                §20.2③ 复刻注入路径的实例）。
+  R-DEL-CAUSAL K3 Attention/AdditiveAttention 删 causal kwarg（K2 默认 False；与 R-DEL-DYNAMIC 同型的确定性规则）。
+               1217 并入：原 b_causal.py 独立实验（37/37 跑通、37/37 契约干净、Strict 0）证明这 37 件属 removed-kwarg 族，
+               不是值域违反——§8.3 的机制分解由此改为 136 值域 / 44 删参。
 不修（诚实天花板）：值垃圾族（Dropout rate/l1l2/negative_slope，K3 拒绝合法）、layers.experimental 死模块、
 NMS/ndarray-call 等环境与构造垃圾族。
 输出：threearm\b_eagle16.json（per-item 规则/replay/posthoc 双口径 + 汇总）。"""
@@ -28,11 +31,13 @@ PATCH2 = {
                       "(K2 default False)"),
     "R-API-SHIM": ("tensorflow.keras.backend.manual_variable_initialization = lambda *a, **k: None"
                    "  # R-API-SHIM: K2 global flag setter resurrected as no-op (flag unread in test)"),
+    "R-DEL-CAUSAL": ("data.pop('causal', None)  # R-DEL-CAUSAL: kwarg removed in K3 Attention/AdditiveAttention "
+                     "(K2 default False)"),
 }
 
 
 def classify2(api, src_path, err):
-    """先走原 applier（基线规则），not_auto 再试三族新规则。返回 (rule|None, baseline_reason)。"""
+    """先走原 applier（基线规则），not_auto 再试四族新规则。返回 (rule|None, baseline_reason)。"""
     rules, not_auto = AP.classify(api, src_path, err)
     if rules:
         return None, "baseline_covered"
@@ -41,6 +46,8 @@ def classify2(api, src_path, err):
         return "R-TM-POP", r
     if "Unrecognized keyword arguments passed to Layer" in err and "'dynamic'" in err:
         return "R-DEL-DYNAMIC", r
+    if "Unrecognized keyword arguments" in err and "'causal'" in err:
+        return "R-DEL-CAUSAL", r
     if "manual_variable_initialization" in err:
         return "R-API-SHIM", r
     return None, r
@@ -74,7 +81,8 @@ def main():
     res = json.load(open(os.path.join(TA, "threearm_results.json"), encoding="utf-8"))["records"]
     base_ok = {k[2:] for k, v in res.items() if k.startswith("B|") and v.get("runs")}
     recs = []
-    agg = {"R-TM-POP": [0, 0, 0], "R-DEL-DYNAMIC": [0, 0, 0], "R-API-SHIM": [0, 0, 0]}  # tried, runs, contract
+    agg = {"R-TM-POP": [0, 0, 0], "R-DEL-DYNAMIC": [0, 0, 0], "R-API-SHIM": [0, 0, 0],
+           "R-DEL-CAUSAL": [0, 0, 0]}  # tried, runs, contract
     for it in items:
         iid = it["id"]
         if iid in base_ok:

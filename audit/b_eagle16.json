@@ -2,13 +2,13 @@
  "summary": {
   "baseline_B_runs": 38,
   "n_corpus": 333,
-  "new_tried": 57,
-  "new_runs": 57,
+  "new_tried": 94,
+  "new_runs": 94,
   "new_strict": 4,
-  "new_contract": 57,
-  "B_plus_runs": 95,
-  "B_plus_runs_pct": 28.5,
-  "B_plus_contract": 95,
+  "new_contract": 94,
+  "B_plus_runs": 132,
+  "B_plus_runs_pct": 39.6,
+  "B_plus_contract": 132,
   "per_rule": {
    "R-TM-POP": {
     "tried": 23,
@@ -24,6 +24,11 @@
     "tried": 27,
     "runs": 27,
     "contract": 27
+   },
+   "R-DEL-CAUSAL": {
+    "tried": 37,
+    "runs": 37,
+    "contract": 37
    }
   },
   "eagle16_taxonomy_note": "EAGLE 16=差分测试等价图构造规则（README+脚本实证）：API 等价对(3/4/5/13/14)、稀疏映射(8)、time-major/双向(10)、dtype 等价(12)、batch(15)、save-load(16)、padding(2)、空洞卷积(6)、batchnorm(7)、优化模式(1)、图像归一化(9)、dataset.map(11)。参数面修复可直接规则化子集=布局/删参/复活注入（本实验三规则）；其余为图级构造，属契约白名单素材（tf 轴 R-MODULE-MIG 同型）。"
@@ -33,7 +38,7 @@
    "id": "cedar|LSTM|12663d12",
    "rule": "R-TM-POP",
    "status": "ok",
-   "wall_s": 22.6,
+   "wall_s": 11.1,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [
@@ -46,7 +51,7 @@
    "id": "cedar|LSTM|3f616dae",
    "rule": "R-TM-POP",
    "status": "ok",
-   "wall_s": 5.8,
+   "wall_s": 7.0,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [
@@ -59,7 +64,7 @@
    "id": "cedar|LSTM|44352c79",
    "rule": "R-TM-POP",
    "status": "ok",
-   "wall_s": 5.9,
+   "wall_s": 6.9,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [
@@ -72,7 +77,7 @@
    "id": "cedar|LSTM|4a261eb7",
    "rule": "R-TM-POP",
    "status": "ok",
-   "wall_s": 5.8,
+   "wall_s": 6.7,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [
@@ -85,7 +90,7 @@
    "id": "cedar|LSTM|52a78aa4",
    "rule": "R-TM-POP",
    "status": "ok",
-   "wall_s": 5.8,
+   "wall_s": 6.8,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [
@@ -98,7 +103,7 @@
    "id": "cedar|LSTM|602cf16d",
    "rule": "R-TM-POP",
    "status": "ok",
-   "wall_s": 5.8,
+   "wall_s": 6.7,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [
@@ -111,7 +116,7 @@
    "id": "cedar|LSTM|7a8b44a3",
    "rule": "R-TM-POP",
    "status": "ok",
-   "wall_s": 5.6,
+   "wall_s": 6.6,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [
@@ -124,7 +129,7 @@
    "id": "cedar|LSTM|8955b12f",
    "rule": "R-TM-POP",
    "status": "ok",
-   "wall_s": 5.6,
+   "wall_s": 6.8,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [
@@ -137,7 +142,7 @@
    "id": "cedar|LSTM|9f0cc190",
    "rule": "R-TM-POP",
    "status": "ok",
-   "wall_s": 5.6,
+   "wall_s": 6.6,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [
@@ -150,7 +155,7 @@
    "id": "cedar|LSTM|d35ca0d2",
    "rule": "R-TM-POP",
    "status": "ok",
-   "wall_s": 5.6,
+   "wall_s": 6.6,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [
@@ -163,7 +168,7 @@
    "id": "cedar|LSTM|e2597be1",
    "rule": "R-TM-POP",
    "status": "ok",
-   "wall_s": 5.7,
+   "wall_s": 6.5,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [
@@ -176,7 +181,7 @@
    "id": "cedar|LSTM|ec3c6f72",
    "rule": "R-TM-POP",
    "status": "ok",
-   "wall_s": 5.6,
+   "wall_s": 6.4,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [
@@ -189,7 +194,7 @@
    "id": "cedar|gru|0af039f0",
    "rule": "R-TM-POP",
    "status": "ok",
-   "wall_s": 5.7,
+   "wall_s": 6.8,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [
@@ -202,7 +207,7 @@
    "id": "cedar|gru|0b2e9a70",
    "rule": "R-TM-POP",
    "status": "ok",
-   "wall_s": 5.7,
+   "wall_s": 6.5,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [
@@ -215,7 +220,7 @@
    "id": "cedar|gru|1452736a",
    "rule": "R-TM-POP",
    "status": "ok",
-   "wall_s": 5.7,
+   "wall_s": 6.5,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [
@@ -228,7 +233,7 @@
    "id": "cedar|gru|1c5d9817",
    "rule": "R-TM-POP",
    "status": "ok",
-   "wall_s": 5.7,
+   "wall_s": 6.9,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [
@@ -241,7 +246,7 @@
    "id": "cedar|gru|5c6eb041",
    "rule": "R-TM-POP",
    "status": "ok",
-   "wall_s": 5.7,
+   "wall_s": 6.7,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [
@@ -254,7 +259,7 @@
    "id": "cedar|gru|7d6bb326",
    "rule": "R-TM-POP",
    "status": "ok",
-   "wall_s": 5.6,
+   "wall_s": 7.1,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [
@@ -267,7 +272,7 @@
    "id": "cedar|gru|88795c93",
    "rule": "R-TM-POP",
    "status": "ok",
-   "wall_s": 5.6,
+   "wall_s": 6.8,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [
@@ -280,7 +285,7 @@
    "id": "cedar|gru|88c9a88f",
    "rule": "R-TM-POP",
    "status": "ok",
-   "wall_s": 5.7,
+   "wall_s": 6.6,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [
@@ -293,7 +298,7 @@
    "id": "cedar|gru|99a5ea2b",
    "rule": "R-TM-POP",
    "status": "ok",
-   "wall_s": 5.8,
+   "wall_s": 9.8,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [
@@ -306,7 +311,7 @@
    "id": "cedar|gru|9b4be1ac",
    "rule": "R-TM-POP",
    "status": "ok",
-   "wall_s": 5.8,
+   "wall_s": 7.0,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [
@@ -319,7 +324,7 @@
    "id": "cedar|gru|ae3a99cb",
    "rule": "R-TM-POP",
    "status": "ok",
-   "wall_s": 5.7,
+   "wall_s": 6.5,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [
@@ -332,7 +337,7 @@
    "id": "cedarb|manual_variable_initialization|15f8bfab",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 6.0,
+   "wall_s": 6.5,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -343,7 +348,7 @@
    "id": "cedarb|manual_variable_initialization|1ce290dd",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 5.8,
+   "wall_s": 7.0,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -354,7 +359,7 @@
    "id": "cedarb|manual_variable_initialization|24d72ba4",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 5.8,
+   "wall_s": 6.6,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -365,7 +370,7 @@
    "id": "cedarb|manual_variable_initialization|2e2dad06",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 6.7,
+   "wall_s": 6.6,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -376,7 +381,7 @@
    "id": "cedarb|manual_variable_initialization|3366f136",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 8.1,
+   "wall_s": 8.0,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -387,7 +392,7 @@
    "id": "cedarb|manual_variable_initialization|39b968cf",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 6.9,
+   "wall_s": 6.6,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -398,7 +403,7 @@
    "id": "cedarb|manual_variable_initialization|3b4ca7e0",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 6.0,
+   "wall_s": 6.9,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -409,7 +414,7 @@
    "id": "cedarb|manual_variable_initialization|4c94db62",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 6.2,
+   "wall_s": 7.1,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -420,7 +425,7 @@
    "id": "cedarb|manual_variable_initialization|51b2d752",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 6.2,
+   "wall_s": 7.5,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -431,7 +436,7 @@
    "id": "cedarb|manual_variable_initialization|540cf420",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 6.1,
+   "wall_s": 6.9,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -442,7 +447,7 @@
    "id": "cedarb|manual_variable_initialization|6988f953",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 6.2,
+   "wall_s": 7.0,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -453,7 +458,7 @@
    "id": "cedarb|manual_variable_initialization|6ac9c969",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 6.3,
+   "wall_s": 6.9,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -464,7 +469,7 @@
    "id": "cedarb|manual_variable_initialization|799c3f2b",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 5.9,
+   "wall_s": 9.3,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -475,7 +480,7 @@
    "id": "cedarb|manual_variable_initialization|85305cbf",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 6.0,
+   "wall_s": 7.0,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -486,7 +491,7 @@
    "id": "cedarb|manual_variable_initialization|8f917bad",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 6.1,
+   "wall_s": 7.0,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -497,7 +502,7 @@
    "id": "cedarb|manual_variable_initialization|9d7d2cac",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 5.8,
+   "wall_s": 6.9,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -508,7 +513,7 @@
    "id": "cedarb|manual_variable_initialization|ab7d6297",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 5.8,
+   "wall_s": 6.9,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -519,7 +524,7 @@
    "id": "cedarb|manual_variable_initialization|af699835",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 5.9,
+   "wall_s": 6.9,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -530,7 +535,7 @@
    "id": "cedarb|manual_variable_initialization|b275bb90",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 6.0,
+   "wall_s": 6.9,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -541,7 +546,7 @@
    "id": "cedarb|manual_variable_initialization|b3d132d9",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 5.9,
+   "wall_s": 6.9,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -552,7 +557,7 @@
    "id": "cedarb|manual_variable_initialization|c1b86196",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 6.0,
+   "wall_s": 6.7,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -563,7 +568,7 @@
    "id": "cedarb|manual_variable_initialization|c47338e1",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 6.0,
+   "wall_s": 6.8,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -574,7 +579,7 @@
    "id": "cedarb|manual_variable_initialization|c93af0c4",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 5.9,
+   "wall_s": 6.8,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -585,7 +590,7 @@
    "id": "cedarb|manual_variable_initialization|c94af282",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 6.0,
+   "wall_s": 6.8,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -596,7 +601,7 @@
    "id": "cedarb|manual_variable_initialization|d44d902c",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 6.0,
+   "wall_s": 6.7,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -607,7 +612,7 @@
    "id": "cedarb|manual_variable_initialization|df31dc29",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 5.8,
+   "wall_s": 6.8,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -618,7 +623,7 @@
    "id": "cedarb|manual_variable_initialization|ff74380c",
    "rule": "R-API-SHIM",
    "status": "ok",
-   "wall_s": 6.0,
+   "wall_s": 6.9,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [],
@@ -626,10 +631,491 @@
    "api_ok": true
   },
   {
+   "id": "cedarb|AdditiveAttention|1207febf",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.6,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|AdditiveAttention|1d1eb2a8",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.6,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|AdditiveAttention|213da801",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.6,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|AdditiveAttention|25c6754b",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.5,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|AdditiveAttention|287957c0",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.6,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|AdditiveAttention|2db5f4ca",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.6,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|AdditiveAttention|3e0dda59",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.5,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|AdditiveAttention|4122c8d3",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.5,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|AdditiveAttention|5ff78b47",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.4,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|AdditiveAttention|6171fa79",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.6,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|AdditiveAttention|7342420b",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.5,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|AdditiveAttention|73c1a271",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.5,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|AdditiveAttention|7cafd50a",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.6,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|AdditiveAttention|852af9d8",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.5,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|AdditiveAttention|919d6557",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.6,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|AdditiveAttention|a9b65921",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.7,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|AdditiveAttention|b78ba171",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.5,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|AdditiveAttention|c76fcc14",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.6,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|AdditiveAttention|d9b1fc69",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.5,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|AdditiveAttention|ecf5d6f2",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.7,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|Attention|163229e2",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.5,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|Attention|26b16715",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.6,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|Attention|283d67b1",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.6,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|Attention|3edc5c8d",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.6,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|Attention|4319e0f8",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.7,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|Attention|5345d4d8",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.6,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|Attention|77a13404",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.6,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|Attention|880951f1",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.6,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|Attention|9b53b506",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.5,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|Attention|a0e4169c",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.7,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|Attention|a5a0e8cd",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.5,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|Attention|b1181608",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.8,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|Attention|b6623f2e",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.8,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|Attention|c8e884d1",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.9,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|Attention|cf678ee9",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.7,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|Attention|f060d42e",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.6,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
+   "id": "cedarb|Attention|f9e6fefc",
+   "rule": "R-DEL-CAUSAL",
+   "status": "ok",
+   "wall_s": 6.6,
+   "verdictA": "not_preserved",
+   "verdictB": "preserved",
+   "removed": [
+    "causal"
+   ],
+   "added": {},
+   "api_ok": true
+  },
+  {
    "id": "cedarb|Layer|36b9d550",
    "rule": "R-DEL-DYNAMIC",
    "status": "ok",
-   "wall_s": 6.0,
+   "wall_s": 6.6,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [
@@ -642,7 +1128,7 @@
    "id": "cedarb|Layer|b2658166",
    "rule": "R-DEL-DYNAMIC",
    "status": "ok",
-   "wall_s": 6.0,
+   "wall_s": 6.6,
    "verdictA": "preserved",
    "verdictB": "preserved",
    "removed": [
@@ -655,7 +1141,7 @@
    "id": "cedarb|Layer|bdc89c86",
    "rule": "R-DEL-DYNAMIC",
    "status": "ok",
-   "wall_s": 6.0,
+   "wall_s": 6.6,
    "verdictA": "preserved",
    "verdictB": "preserved",
    "removed": [
@@ -668,7 +1154,7 @@
    "id": "cedarb|Layer|c6ce4545",
    "rule": "R-DEL-DYNAMIC",
    "status": "ok",
-   "wall_s": 5.9,
+   "wall_s": 6.6,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [
@@ -681,7 +1167,7 @@
    "id": "cedarb|Layer|d4057c76",
    "rule": "R-DEL-DYNAMIC",
    "status": "ok",
-   "wall_s": 5.9,
+   "wall_s": 6.6,
    "verdictA": "preserved",
    "verdictB": "preserved",
    "removed": [
@@ -694,7 +1180,7 @@
    "id": "cedarb|Layer|ee360a92",
    "rule": "R-DEL-DYNAMIC",
    "status": "ok",
-   "wall_s": 6.0,
+   "wall_s": 6.7,
    "verdictA": "preserved",
    "verdictB": "preserved",
    "removed": [
@@ -707,7 +1193,7 @@
    "id": "cedarb|Layer|ee72301b",
    "rule": "R-DEL-DYNAMIC",
    "status": "ok",
-   "wall_s": 6.3,
+   "wall_s": 6.8,
    "verdictA": "not_preserved",
    "verdictB": "preserved",
    "removed": [

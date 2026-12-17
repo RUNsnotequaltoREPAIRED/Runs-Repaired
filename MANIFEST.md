@@ -1,9 +1,9 @@
 # Release manifest
 
-Built 2026-12-17 10:31 from the assembly area. This file is public.
+Built 2026-12-17 15:16 from the assembly area. This file is public.
 
-- Files: 11,269 besides this manifest (22.0 MB)
-- JSON files: 79 (all parse); JSONL ledgers: 1 (all lines parse); non-candidate Python files: 129 (all parse). Candidate scripts under `arms/` and `supplementary/candidates/` are LLM outputs kept verbatim (truncated ones included) and are not syntax-checked.
+- Files: 11,283 besides this manifest (27.3 MB)
+- JSON files: 92 (all parse); JSONL ledgers: 1 (all lines parse); non-candidate Python files: 130 (all parse). Candidate scripts under `arms/` and `supplementary/candidates/` are LLM outputs kept verbatim (truncated ones included) and are not syntax-checked.
 - Anonymity scan (machine paths, project name, internal document names, identities, credentials, internal review markers): clean
 
 ## Top-level directories
@@ -14,9 +14,9 @@ Built 2026-12-17 10:31 from the assembly area. This file is public.
 | `arms/` | 4,307 | 2.7 MB |
 | `audit/` | 14 | 1.4 MB |
 | `behavior/` | 2 | 0.1 MB |
-| `census/` | 563 | 6.0 MB |
+| `census/` | 567 | 11.0 MB |
 | `env/` | 3 | 0.3 MB |
-| `judge/` | 17 | 0.3 MB |
+| `judge/` | 27 | 0.6 MB |
 | `paper-tables/` | 12 | 0.1 MB |
 | `probes/` | 7 | 0.6 MB |
 | `replication/` | 36 | 0.3 MB |
@@ -40,12 +40,12 @@ Start with `README.md`, then `audit/CALIBERS.md` (the calibers as implemented an
 | The four-arm numbers (Runs / Empty / Guarded / Strict / Contract) | `audit/` (post-hoc verdicts, per-item metrics and aggregations), `arms/*_results.json` |
 | The post-hoc calibers as implemented (call-site resolution; literal, dynamic and unresolvable value rewrites are never preservation; guard detector is AST-based; Strict/Contract are over net-run candidates) | `audit/CALIBERS.md`, `replication/posthoc_v22.py` (`judge_item`, `guarded_call`), `replication/torch_axis/harness_t.py` (`torch_preserved`) --- read with the paper's §3 |
 | The December controls behind Table 3's repeat and reasoning-off rows and the contract-arm controls of §8.4 (reasoning off, prompt ablation, control samples), and the §10 proposer swaps (E9: GLM-4.6, and E13: DeepSeek-Flash, proposing under the same contract; the same 23 live acceptances both times, clean pool 68 and 69 vs. 65 in October at the LLM layer) | `supplementary/` (start with `supplementary/README.md`; counts in `supplementary/records/e_summary.json` (`E9_keras`, `E13_keras` for the proposer swaps), per-item verdicts in `e_audit_keras.json`, `e_audit_contract.json`, `e_audit_e9.json`, `e_audit_e13.json`) |
-| The independent judge and how positives and rejections are scored, and two further judges' (next-generation and cross-vendor) re-judgment of the same 92 items | `judge/` (start with `judge/NOTES.md`; further judges in `judge_x_glm54_*.json` and `judge_x_ds_*.json`) |
+| The independent judge and how positives and rejections are scored, two further judges' (next-generation and cross-vendor) re-judgment of the same 92 items, and the positive control showing that all three judges do return REPLACED on cluster-arm candidates | `judge/` (start with `judge/NOTES.md`; further judges in `judge_x_glm54_*.json` and `judge_x_ds_*.json`; the control in `judge_pos_*.json`, summarized by `judge/judge_pos_summary.py`) |
 | Behavioral reconciliation and the unrepaired control | `behavior/` |
 | The tf contract arm's 63 refusals, split by what the last runnable candidate did | `audit/tf_refusal_split.json` |
 | The corrected `torch.symeig` rule and its regenerated candidates | `replication/torch_axis/fix_symeig_rerun.py`, `replication/torch_axis/harness_t.py` (`_fix_symeig`), `arms/torch_out_b/`, `arms/torch_out_c/` |
 | Prompts | `replication/harness.py` (free-form and contract prompts), `replication/arm_d.py` (cluster template), judge scripts |
-| How the paper's tables are generated from these files | `paper-tables/gen_tables.py` (runs inside this release), `paper-tables/check_numbers.py` (assertions; needs the corpora, see `PATHS.md`) |
+| How the paper's tables are generated from these files | `paper-tables/gen_tables.py` (runs inside this release), `paper-tables/check_numbers.py` (assertions; reads the records at their original project-relative paths and needs the corpora, so it does not run inside this release alone --- see `PATHS.md`); the independent recomputations behind the positive-control and second-judge counts are in `judge/judge_x_summary.py` and `judge/judge_pos_summary.py` (both run inside this release) |
 | Served-model identifiers and channel details | `env/` |
 
 ## Not included

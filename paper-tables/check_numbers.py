@@ -648,5 +648,104 @@ _ea2 = {k.split("|", 1)[1]: x for k, x in J(r"threearm\e_audit_keras.json")["ite
 chk("表 3 repeat 2：2 件 1 字节纯注释候选（blank 且非 0 字节）计入 Empty", sum(1 for x in _ea2.values() if x["blank"] and not x["empty"]) == 0
     and sum(1 for x in _ea2.values() if x["blank"]) == 4 and sum(1 for x in _ea2.values() if x["empty"]) == 4)
 
+# ---- 1217：§8.3 机制分解 / 规则天花板 / 台账 / Strict 份额，全部从记录独立复算 ----
+_FAMS11 = [
+    ("Removed constructor kwargs", r"Unrecognized keyword"),
+    ("Value-domain violations", r"truth value|argument `rate`|negative_slope|value of argument l[12]|l[12]=|non-negative float|dropout|recurrent_dropout|`units`|lstm:|gru:|attention|must be an integer|unmatched_sig:\s*\[|unmatched_sig:\s*[\d\s-]{10,}|reject_as_repair|`cropping`|Invalid dtype|`shape` argument|complex128"),
+    ("Dead API", r"manual_variable_initi|layers\.experimental"),
+    ("Layout semantics (time\\_major=True)", r"time_major=True"),
+    ("Constructor-face junk", r"object has no attribute 'call'"),
+    ("Replay-env residue (timeouts, hangs)", r"NonMax|rendezvous|still_invalid"),
+]
+
+
+def _fam11(r):
+    for name, pat in _FAMS11:
+        if _re.search(pat, r or ""):
+            return name
+    return "Other"
+
+
+_cov11, _fc11 = 0, _col.Counter()
+for _k, _v in resk.items():
+    if not _k.startswith("B|cedar"):
+        continue
+    if _v.get("runs"):
+        _cov11 += 1
+    else:
+        _fc11[_fam11(str(_v.get("reason") or _v.get("status") or ""))] += 1
+chk("§8.3 机制分解：333 = 135 值域 + 44 删参 + 27 死 API + 23 布局 + 17 构造垃圾 + 4 重放残留 + 45 Other + 38 规则覆盖（B 臂 not_auto 原因按家族正则，删参桶先于值域）",
+    (_fc11["Value-domain violations"], _fc11["Removed constructor kwargs"], _fc11["Dead API"],
+     _fc11["Layout semantics (time\\_major=True)"], _fc11["Constructor-face junk"],
+     _fc11["Replay-env residue (timeouts, hangs)"], _fc11["Other"], _cov11, sum(_fc11.values())) == (135, 44, 27, 23, 17, 4, 45, 38, 295))
+_causal_ids = {k[2:] for k, v in resk.items() if k.startswith("B|cedar") and not v.get("runs")
+               and "Unrecognized keyword arguments" in str(v.get("reason") or v.get("status") or "")
+               and "'causal'" in str(v.get("reason") or v.get("status") or "")}
+_trunc = "cedarb|Attention|2fa17b62"
+chk("§8.3 边界件：cedarb|Attention|2fa17b62 报错文本截断（缺 Unrecognized keyword 头），causal 删参不进删参桶、落 Other",
+    (_trunc in _causal_ids, _fam11(str(resk["B|" + _trunc].get("reason") or "")),
+     "Unrecognized keyword" in (resk["B|" + _trunc].get("reason") or ""), "'causal'" in (resk["B|" + _trunc].get("reason") or ""))
+    == (False, "Other", False, True))
+chk("§8.3 删参桶 44 = 7 件 dynamic + 37 件 causal（Attention/AdditiveAttention 的 K3 删参，此前误计值域）",
+    len(_causal_ids) == 37 and _fc11["Removed constructor kwargs"] == 44)
+_be = J(r"threearm\b_eagle16.json")
+_bs = _be["summary"]
+_pr11 = {r: [sum(1 for x in _be["records"] if x["rule"] == r),
+             sum(1 for x in _be["records"] if x["rule"] == r and x["status"] == "ok"),
+             sum(1 for x in _be["records"] if x["rule"] == r and x["status"] == "ok" and x["verdictB"] == "preserved"),
+             sum(1 for x in _be["records"] if x["rule"] == r and x["status"] == "ok" and x["verdictA"] == "preserved")]
+         for r in _bs["per_rule"]}
+chk("§8.3 B+ 规则天花板（R-DEL-CAUSAL 并入）：94 件扩展 / B+ 132 (39.6%) / Strict 42 / Contract 132；逐规则 tried/runs/contract/strict = R-TM 23/23/23/0、R-DEL dynamic 7/7/7/4、R-DEL causal 37/37/37/0、R-SHIM 27/27/27/0",
+    (_bs["new_tried"], _bs["B_plus_runs"], round(_bs["B_plus_runs"] / _bs["n_corpus"] * 100, 1), _bs["B_plus_contract"],
+     _bs["baseline_B_runs"] + _bs["new_strict"], _bs["n_corpus"],
+     _pr11["R-TM-POP"], _pr11["R-DEL-DYNAMIC"], _pr11["R-DEL-CAUSAL"], _pr11["R-API-SHIM"],
+     {x["id"] for x in _be["records"] if x["rule"] == "R-DEL-CAUSAL"} == _causal_ids)
+    == (94, 132, 39.6, 132, 42, 333, [23, 23, 23, 0], [7, 7, 7, 4], [37, 37, 37, 0], [27, 27, 27, 0], True))
+_st11 = _col.Counter(v.get("status") for k, v in resk.items() if k.startswith("C|cedar") and k[2:] not in _TO)
+chk("§8.4 Keras 契约臂台账 44+17+267+2+1=331：ok 44（23 LLM + 21 R-arg）/ contract_violation 17（R-default 恢复 pool_size，no-addition 闸门标违，runs 全真）/ refused 267 / reject_as_repair 2 / still_invalid 1",
+    (_st11["ok"], _st11["contract_violation"], _st11["refused_after_attempts"], _st11["reject_as_repair"], _st11["still_invalid"], sum(_st11.values()),
+     sum(1 for k, v in resk.items() if k.startswith("C|cedar") and v.get("status") == "contract_violation" and v.get("rules") == ["R-default"] and v.get("runs") and k[2:] not in _TO),
+     sum(1 for k, v in resk.items() if k.startswith("C|cedar") and v.get("status") == "ok" and v.get("via") == "llm_contract" and k[2:] not in _TO))
+    == (44, 17, 267, 2, 1, 331, 17, 23))
+_chk17 = [k for k, v in resk.items() if k.startswith("C|cedar") and v.get("status") == "contract_violation" and k[2:] not in _TO]
+chk("§8.4 反事实口径：闸门=审计 则 103 vs 窄闸门实收 44（31% vs 13%）；17 件闸门拒绝件全部跑通且 Strict 保持",
+    (round(103 / 331 * 100), round(44 / 331 * 100), len(_chk17),
+     sum(1 for k in _chk17 if resk[k].get("runs") and ph22k[k].get("verdictA") == "preserved")) == (31, 13, 17, 17))
+_c_acc_strict = sum(1 for k in c_acc if ph22k[k].get("verdictA") == "preserved")
+chk("§3.2/摘要：三轴 live 接受 284 = 61+158+65，其中 Strict 保持 136 = 38+76+22（其余 148 为 contract-only）",
+    (len(c_acc), af["C"]["runs"], at["C"]["runs"], _c_acc_strict, af["C"]["net_strict"], at["C"]["net_strict"],
+     284 - (_c_acc_strict + af["C"]["net_strict"] + at["C"]["net_strict"])) == (61, 158, 65, 38, 76, 22, 148))
+chk("§8.4 tf：LLM 层产出 39/46/23 of 102、对照 7 of 30，12 月三条件各含 1 例 false success（位置实参违例复发）",
+    (_es["E1_tf"]["oct1500"]["accepted"], _es["E1_tf"]["c_nothink"]["accepted"], _es["E3"]["tf"]["accepted"],
+     _es["E1_tf"]["c_b1500"]["accepted"], _es["E1_tf"]["c_b1500"]["n"],
+     _es["E1_tf"]["c_nothink"]["false_success"], _es["E3"]["tf"]["false_success"], _es["E1_tf"]["c_b1500"]["false_success"],
+     _es["E1_tf"]["oct1500"]["false_success"]) == (39, 46, 23, 7, 30, 1, 1, 1, 0))
+_a8k = J(r"threearm\a8k_rerun.json")
+_a8k_keys = set(_a8k) if isinstance(_a8k, dict) else {x.get("id") for x in _a8k}
+_oct_empty_all = {k for k, v in ph["GLM-5.3x1500(main)"]["records"].items() if v["empty"]}
+chk("表 3 † 脚注：8K 重跑 98 件全为自动抽取集（含 2 源端超时项 → 语料内 96）；10 月空文件 100 = 98 + curated 2 件未重跑",
+    (len(_a8k_keys), sum(1 for k in _a8k_keys if k.startswith("cedarb|")), len(_a8k_keys & _TO), len(_oct_empty_all),
+     len(_oct_empty_all - _a8k_keys), all(k.startswith("cedar|") for k in (_oct_empty_all - _a8k_keys))) == (98, 98, 2, 100, 2, True))
+# ---- §9.2 裁判阳性对照（1217）：D 臂（Cluster，按构造替换测试）逐件候选，每轴固定种子 20 件 × 3 票，三路裁判 ----
+_POS = {}
+for _tag, _served in (("glm54", "glm-5.4"), ("m2", "glm-4.6"), ("ds", "deepseek-flash")):
+    _per = []
+    for _ax in ("keras", "tf", "torch"):
+        _recs = J(os.path.join("threearm", f"judge_pos_{_tag}_{_ax}.json"))
+        _votes = [v for r in _recs.values() for v in r["votes"]]
+        _valid = [v["q3"] for v in _votes if v.get("q3") in ("PRESERVED", "PARTIAL", "REPLACED")]
+        _unan = sum(1 for r in _recs.values() if r["votes"] and all(v.get("q3") == "REPLACED" for v in r["votes"]))
+        _per.append((len(_recs), len(_votes), len(_valid), _valid.count("REPLACED"), _unan,
+                     {v.get("served") for v in _votes}, all(r["arm"] == "D" and r["runs"] and not r["is_pos"] for r in _recs.values())))
+    _POS[_tag] = _per
+_exp_pos = [[(20, 60, 60, 60, 20, {s}, True)] * 3 for s in ("glm-5.4", "glm-4.6", "deepseek-flash")]
+chk("§9.2 裁判阳性对照：三路裁判（glm-5.4 / glm-4.6 / deepseek-flash）对每轴 20 件簇复用候选各 60 票全部 REPLACED（60/60），20/20 件一致；回显模型逐票；合计 540/540",
+    list(_POS.values()) == _exp_pos
+    and sum(x[3] for p in _POS.values() for x in p) == 540 and sum(x[2] for p in _POS.values() for x in p) == 540)
+# 抽样固定：同一 seed 下三路裁判看到的是同一批 20 件/轴
+_same = all(J(os.path.join("threearm", f"judge_pos_{_t}_{_ax}.json")).keys() == J(os.path.join("threearm", f"judge_pos_glm54_{_ax}.json")).keys()
+            for _t in ("m2", "ds") for _ax in ("keras", "tf", "torch"))
+chk("§9.2 阳性对照样本：三路裁判每轴看到同一批 20 件（seed 20261217）", _same)
+
 print(f"\n{ok} passed, {fail} failed")
 sys.exit(1 if fail else 0)

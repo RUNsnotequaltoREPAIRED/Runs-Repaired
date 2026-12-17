@@ -13,7 +13,8 @@ import sys
 import tempfile
 
 R = r"."
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))   # 发布包里与 judge_summary.py 同目录（-I 模式不加脚本目录）
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)   # 发布包里与 judge_summary.py 同目录（-I 模式不加脚本目录）
 sys.path.insert(0, os.path.join(R, "threearm"))
 import judge_summary as S  # noqa: E402
 
@@ -28,10 +29,11 @@ def main():
     json.dump({}, open(empty, "w"))
     present = {}
     for ax in S.AXIS_ORDER:
-        # 第二裁判产物与原裁判转录同目录（工作树 threearm\、发布包 judge\）；按 judge_summary 的 FILES 推导，
-        # 工作树里 tf/torch 的产物也落在 threearm\（runner 统一写在那里）→ 两处都找
+        # 1217：产物按脚本自身位置定位（任意 cwd 可跑）：先找本目录（工作树 threearm\、发布包 judge\），
+        # 再按 judge_summary 的 FILES 推导原裁判转录所在目录，最后兜底 R\threearm（runner 统一写在那里）
         d = os.path.dirname(os.path.join(S.R, orig_files[ax]))
-        cands = [os.path.join(d, f"judge_x_{ch}_{ax}.json"),
+        cands = [os.path.join(HERE, f"judge_x_{ch}_{ax}.json"),
+                 os.path.join(d, f"judge_x_{ch}_{ax}.json"),
                  os.path.join(S.R, "threearm", f"judge_x_{ch}_{ax}.json")]
         p = next((c for c in cands if os.path.exists(c)), cands[0])
         present[ax] = os.path.exists(p)
@@ -60,7 +62,7 @@ def main():
         if not present[ax]:
             continue
         new = json.load(open(S.FILES[ax], encoding="utf-8"))
-        old = json.load(open(os.path.join(R, orig_files[ax]), encoding="utf-8"))
+        old = json.load(open(os.path.join(S.R, orig_files[ax]), encoding="utf-8"))
         for k, v in new.items():
             if ax == "torch" and k in S.WITHDRAWN_TORCH:
                 continue

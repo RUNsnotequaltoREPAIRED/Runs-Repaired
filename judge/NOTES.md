@@ -1,4 +1,4 @@
-# Judge transcripts: withdrawn rows, stale candidates, how the paper's counts are scored, and two further judges
+# Judge transcripts: withdrawn rows, stale candidates, how the paper's counts are scored, two further judges, and the positive control
 
 The judge transcripts in this directory (`judge_keras.json`, `judge_tf.json`,
 `judge_torch.json`) are released as recorded at judging time. The paper's
@@ -140,3 +140,27 @@ change of layout or attention semantics (GLM-5.4: seven of the eight
 judge the three default restorations unanimously PRESERVED. No acceptance is
 marked REPLACED by any of the three judges; the two further judges differ in
 degree only, calling more acceptances PARTIAL and forgiving fewer rejections.
+
+## 5. Positive control: the judges do return REPLACED (`judge_pos_*.json`)
+
+Three judges marking no acceptance REPLACED admits two readings --- the
+acceptances keep the test, or the judges never say REPLACED. The control
+separates them. From the cluster arm's accepted candidates (a fresh standard
+model replaces the test by construction; 0% preserved on every axis), 20 per
+axis were drawn with a fixed seed (20261217, sorted keys) --- the same 20 for
+every judge --- and shown to each judge under the verbatim protocol (original
+script as P, the cluster candidate as F, three votes, temperature 0.2):
+
+| Judge | Items | Votes | REPLACED votes | Items with three REPLACED votes | Served identifier echoed |
+|---|---|---|---|---|---|
+| GLM-4.6 (the paper's judge; reached through the vendor API this time) | 60 | 180 | 180 | 60 | `glm-4.6` on all 180 |
+| GLM-5.4 | 60 | 180 | 180 | 60 | `glm-5.4` on all 180 |
+| DeepSeek-Flash | 60 | 180 | 180 | 60 | `deepseek-flash` on all 180 |
+
+No vote errored or went unparsed. Every judge, including the one that had
+rated a third of the Keras acceptances PARTIAL, returns REPLACED on every
+cluster candidate; the zero on the paper's acceptances is therefore not a
+floor effect of the prompts. `judge_xvendor.py --arm D` produced the
+transcripts (`judge_pos_{glm54,m2,ds}_{keras,tf,torch}.json`; each record
+carries the candidate file and the `control` marker), and
+`judge_pos_summary.py` (run from any directory) reproduces the table.

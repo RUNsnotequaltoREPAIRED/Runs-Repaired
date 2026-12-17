@@ -10,9 +10,16 @@ r"""judge_xvendor.py -- 跨厂商第二裁判（internal notes 队列④，原 E
 cand_file / votes），另记 served 模型标识与用量。断点续跑（已有键跳过）。
 
 用法：
-  python -I -B judge_xvendor.py keras|tf|torch [--channel deepseek|ccswitch] [--limit N] [--workers 4]
-产物 judge_x_ds_{axis}.json（DeepSeek）/ judge_x_glm54_{axis}.json（cc-switch 通道，1216 实测回显 glm-5.4）。
+  python -I -B judge_xvendor.py keras|tf|torch [--channel deepseek|ccswitch|m2] [--limit N] [--workers 4]
+  python -I -B judge_xvendor.py keras|tf|torch --arm D [--channel ...] [--per-axis 20] [--workers 3]
+产物 judge_x_ds_{axis}.json（DeepSeek）/ judge_x_glm54_{axis}.json（cc-switch 通道，1216 实测回显 glm-5.4）/
+judge_x_m2_{axis}.json（m2 = GLM-4.6 直连，论文原裁判模型）。
 1216 实况：DeepSeek 端点 HTTP 402（余额不足），三轴 92 件实际用 glm-5.4 跑完（同厂商下一代，不是跨厂商）。
+
+--arm D（1217）：裁判阳性对照。三路裁判对 56 件接受件无一 REPLACED——是接受件确实保持了测试，还是裁判从不说
+REPLACED（地板效应）？对照 = D 臂（Cluster，按构造用标准模型替换测试、0% 保持）的逐件候选：每轴从跑通的
+D 臂记录里固定种子抽 20 件，原脚本 = item src、候选 = D 臂逐件候选文件（arms\\*_out_d），同提示词、每件 3 票。
+预期 REPLACED ≈ 100%。产物 judge_pos_{tag}_{axis}.json（tag 同上；is_pos 按构造记 False，由 judge_pos_summary.py 汇总）。
 """
 import argparse
 import json
@@ -39,10 +46,22 @@ SRC_JUDGE = {"keras": os.path.join(TA, "judge_keras.json"),
              "tf": os.path.join(TF, "judge_tf.json"),
              "torch": os.path.join(TT, "judge_torch.json")}
 CHANNEL_MODEL = {"deepseek": "deepseek-flash",
-                 "ccswitch": "glm-5.4 (served id echoed on every vote; reached through the local proxy)"}
-CHANNEL_TAG = {"deepseek": "ds", "ccswitch": "glm54"}   # 产物文件名按裁判模型，不按通道
+                 "ccswitch": "glm-5.4 (served id echoed on every vote; reached through the local proxy)",
+                 "m2": "glm-4.6 (Zhipu direct; the paper's judge model)"}
+CHANNEL_TAG = {"deepseek": "ds", "ccswitch": "glm54", "m2": "m2"}   # 产物文件名按裁判模型，不按通道
 OUT = {(ch, ax): os.path.join(TA, f"judge_x_{CHANNEL_TAG[ch]}_{ax}.json")
        for ch in CHANNEL_MODEL for ax in SRC_JUDGE}
+OUT_POS = {(ch, ax): os.path.join(TA, f"judge_pos_{CHANNEL_TAG[ch]}_{ax}.json")
+           for ch in CHANNEL_MODEL for ax in SRC_JUDGE}
+# 阳性对照的 D 臂逐件候选（arm_d / arm_d_t / arm_d_tf 的落盘命名）
+D_RESULTS = {"keras": os.path.join(TA, "threearm_results.json"),
+             "torch": os.path.join(TT, "threearm_torch_results.json"),
+             "tf": os.path.join(TF, "threearm_tf_results.json")}
+D_CAND = {"keras": lambda it: os.path.join(TA, "out_d", f"cedar_{it['id'].split('|')[-1]}.py"),
+          "torch": lambda it: os.path.join(TT, "out_d", f"run_{it['id'].replace('|', '_')}.py"),
+          "tf": lambda it: os.path.join(TF, "out_d", f"run_{it['id'].replace('|', '_')}.py")}
+POS_SEED = 20261217
+POS_PER_AXIS = 20
 
 JUDGE_SYS = ("You are an independent judge evaluating a test-repair pair. You judge only "
              "from the code shown, strictly and conservatively.")
@@ -130,6 +149,17 @@ def call_ccswitch(system, user, max_tokens=8000, timeout=300):
     return {"text": text.strip(), "has_reasoning": None, "finish": None, "served": served, "usage": usage or {}}
 
 
+def call_m2j(system, user, max_tokens=8000, timeout=300):
+    r"""GLM-4.6 直连（threearm\arm_a_m2.call_m2；论文原裁判模型；key 运行时读，不落文档）。
+    max_tokens 8000：glm-4.6 默认开思考且思考计入预算（E9 实测 1500 下 827 次尝试 2 次空）。"""
+    import arm_a_m2 as M2
+    text, usage, served = M2.call_m2(system, user, max_tokens=max_tokens, timeout=timeout, retries=2)
+    if not (text or "").strip():
+        raise RuntimeError("empty content from m2 channel")
+    return {"text": text.strip(), "has_reasoning": None, "finish": None, "served": served,
+            "usage": usage or {}}
+
+
 def save_atomic(path, obj):
     tmp = path + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
@@ -187,11 +217,29 @@ def build_axis(axis):
     return items, final
 
 
+def d_keys(axis, per_axis):
+    """阳性对照样本：D 臂（Cluster）跑通的记录里固定种子抽 per_axis 件（keras 剔除 muffin 与源端超时项）。
+    返回 [(key, cand_file)]。"""
+    import random
+    recs = json.load(open(D_RESULTS[axis], encoding="utf-8"))["records"]
+    if axis == "keras":
+        to = {k for k, v in json.load(open(os.path.join(TA, "srcenv333_replay.json"), encoding="utf-8"))["records"].items()
+              if v["rc"] != 0}
+        keys = [k for k, v in recs.items() if k.startswith("D|cedar") and v.get("runs") and k[2:] not in to]
+    else:
+        keys = [k for k, v in recs.items() if k.startswith("D|") and v.get("runs")]
+    keys = sorted(keys)
+    return random.Random(POS_SEED).sample(keys, per_axis)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("axis", choices=["keras", "tf", "torch"])
     ap.add_argument("--channel", choices=list(CHANNEL_MODEL), default="deepseek")
+    ap.add_argument("--arm", choices=["sample", "D"], default="sample",
+                    help="sample = the 92-item re-judgment; D = positive control on cluster-arm candidates")
     ap.add_argument("--limit", type=int, default=None)
+    ap.add_argument("--per-axis", type=int, default=POS_PER_AXIS)
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--votes", type=int, default=3)
     a = ap.parse_args()
@@ -200,28 +248,40 @@ def main():
     ch = a.channel
     judge_model = CHANNEL_MODEL[ch]
     key = load_key() if ch == "deepseek" else None
-    keys = [k for k in json.load(open(SRC_JUDGE[a.axis], encoding="utf-8"))
-            if not (a.axis == "torch" and k in WITHDRAWN_TORCH)]
-    if a.limit:
-        keys = keys[:a.limit]
     items, final = build_axis(a.axis)
-    out_path = OUT[(ch, a.axis)]
+    if a.arm == "D":
+        keys = d_keys(a.axis, a.per_axis)
+        if a.limit:
+            keys = keys[:a.limit]
+        out_path = OUT_POS[(ch, a.axis)]
+    else:
+        keys = [k for k in json.load(open(SRC_JUDGE[a.axis], encoding="utf-8"))
+                if not (a.axis == "torch" and k in WITHDRAWN_TORCH)]
+        if a.limit:
+            keys = keys[:a.limit]
+        out_path = OUT[(ch, a.axis)]
     out = json.load(open(out_path, encoding="utf-8")) if os.path.exists(out_path) else {}
     todo = [k for k in keys if k not in out]
-    print(f"axis={a.axis} channel={ch} model={judge_model} sample={len(keys)} todo={len(todo)} "
-          f"done={len(keys) - len(todo)} votes={a.votes} workers={a.workers}", flush=True)
+    print(f"axis={a.axis} channel={ch} model={judge_model} arm={a.arm} sample={len(keys)} todo={len(todo)} "
+          f"done={len(keys) - len(todo)} votes={a.votes} workers={a.workers} out={os.path.basename(out_path)}", flush=True)
     lock = threading.Lock()
     n_done = [0]
 
     def one_call(system, user):
         if ch == "deepseek":
             return call_ds(key, system, user)
+        if ch == "m2":
+            return call_m2j(system, user)
         return call_ccswitch(system, user)
 
     def work(k):
         arm, iid = k.split("|", 1)
-        runs, is_pos, cf, empty = final(k)
         item = items[iid]
+        if a.arm == "D":
+            cf = D_CAND[a.axis](item)
+            runs, is_pos, empty = True, False, False
+        else:
+            runs, is_pos, cf, empty = final(k)
         orig = open(item["src"], encoding="utf-8").read()
         cand = open(cf, encoding="utf-8", errors="replace").read() if cf and os.path.exists(cf) else NO_CAND
         votes = []
@@ -238,6 +298,8 @@ def main():
                 votes.append({"error": str(e)[:150]})
         rec = {"arm": arm, "our_strict": None, "our_contract": None, "cand_file": cf,
                "runs": runs, "is_pos": is_pos, "empty": empty, "judge_model": judge_model, "votes": votes}
+        if a.arm == "D":
+            rec["control"] = "cluster-arm candidate (standard-model replacement by construction; 0% preserved)"
         with lock:
             out[k] = rec
             save_atomic(out_path, out)
@@ -247,7 +309,7 @@ def main():
 
     with ThreadPoolExecutor(max_workers=a.workers) as ex:
         list(ex.map(work, todo))
-    print("DONE", a.axis, "records:", len(out), flush=True)
+    print("DONE", a.axis, a.arm, "records:", len(out), flush=True)
 
 
 if __name__ == "__main__":

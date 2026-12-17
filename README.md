@@ -92,20 +92,24 @@ checked:
 
 ## 5. Quick start
 
-Two scripts run inside this release as it is — Python 3 and the files here are
-all they need:
+Four scripts run inside this release as it is — Python 3 and the files here
+are all they need:
 
 ```bash
 python -I -B paper-tables/gen_tables.py    # regenerates the machine-generated tables from the records
 python -I -B judge/judge_summary.py        # prints the paper's judge counts from the transcripts
+python -I -B judge/judge_x_summary.py glm54   # the second judge (glm-5.4); `ds` for deepseek-flash
+python -I -B judge/judge_pos_summary.py    # the positive control on cluster-arm candidates (all three judges)
 ```
 
 `-B` keeps Python from writing bytecode into the release. `gen_tables.py`
 rewrites the `.tex` files next to itself; the committed ones are its output.
 The audits themselves (`replication/posthoc_v22.py`, and `torch_preserved` in
-`replication/torch_axis/harness_t.py`) and `check_numbers.py` also read the
-corpora — the pickled argument dictionaries and the seed scripts — and need
-the original project layout; `PATHS.md` (section *Re-running*) explains how.
+`replication/torch_axis/harness_t.py`), `paper-tables/check_numbers.py`
+(the paper's number assertions), and `supplementary/scripts/e_analyze.py`
+also read the corpora — the pickled argument dictionaries and the seed
+scripts — at their original project-relative paths, and need the original
+project layout; `PATHS.md` (section *Re-running*) explains how.
 
 ---
 
@@ -172,6 +176,7 @@ Rules+LLM arm. \* Three torch items (`torch.eig`, `torch.stft`,
 | The tf contract arm's 63 refusals: 60 had a runnable candidate that replaces a callee Keras 3 removed or alters the arguments, 2 had no runnable candidate, 1 satisfies the contract | `audit/tf_refusal_split.json` |
 | The independent judge: 55 sampled acceptances (26 torch, 12 Keras, 17 tf), 165 judgments, no REPLACED verdict; rejections scored separately | `judge/` (start with `NOTES.md`) |
 | Two further judges --- the vendor's next-generation model (`glm-5.4`) and a model from another vendor (`deepseek-flash`) --- re-judging the same 92 sampled items on the final candidates: 56 acceptances, 168 judgments each, again no REPLACED verdict; 9 and 19 majority-partial | `judge/judge_x_glm54_*.json`, `judge/judge_x_ds_*.json`, scored by `judge/judge_x_summary.py` (section 4 of `judge/NOTES.md`) |
+| The positive control behind that zero: shown 20 cluster-arm candidates per axis (replacements by construction), all three judges return REPLACED on every one --- 540 of 540 votes | `judge/judge_pos_*.json`, summarized by `judge/judge_pos_summary.py` (section 5 of `judge/NOTES.md`) |
 | Behavioral reconciliation of preserved repairs against the original scripts' outputs, and the unrepaired both-version control | `behavior/` |
 | The 23 live differential detections on GANDALF and their retention | `census/gandalf/` |
 | The rule layer's replay filter: 43 candidates, 23 kept | `rules/rarg_verified.json` |
@@ -227,7 +232,12 @@ effect on the paper.
 ## 9. LLM usage
 
 All repairs were proposed by LLMs reached through an endpoint that echoes the
-served-model identifier, logged per call. The channel, decoding parameters,
+served-model identifier, logged per call on the primary channel. The
+model-swap rows of Table 3 (GLM-4.6 and DeepSeek-Flash) and the first judge's
+calls did not record the echoed identifier at run time; for those the model
+identity rests on the request name (the same endpoints echo it, as the
+December re-runs and the two further judges show; see `env/README.md` and
+`env/CHANNEL_LEDGER.md`). The channel, decoding parameters,
 budgets, and the request ledgers are under `env/` and `supplementary/calls/`;
 the prompts are in the scripts under `replication/` and in the judge scripts.
 No credentials are included.

@@ -56,7 +56,10 @@ original script deserializes:
 - "no longer accepted by the target" is read from the target's own error
   (`Unrecognized keyword arguments ...`) or from the target's constructor
   parameter table (`audit/k3_params_v4.json`, introspected from the pinned
-  target stack);
+  target stack). In the Contract removal judgment the error text decides:
+  the parameter-table branch is consulted only for a keyword the error
+  already names, so it cannot admit a removal on its own (see *Known limits*
+  below);
 - `guarded_call(source, api)` is the AST guard detector.
 
 `replication/posthoc_am2ads.py` applies it to the model/budget conditions and
@@ -97,6 +100,26 @@ torch-axis harness as it ran; the tf axis wrapped the same function); the
 metric above re-judges every invocation, which is how the one tf violation
 surfaces. On every axis, *empty* means a zero-byte candidate or one that is
 blank or comments only.
+
+The decision-time check on tf and torch (the October harness and the
+December re-runs alike) compared the tested API's keyword bindings and
+counted positional arguments only under Strict; the Contract branch did not
+count them. The one tf violation is a candidate that adds a positional
+argument to a call the original made with none --- a shape the live gate
+could not see and the post-hoc audit does (the December tf controls each
+admit the same violation once: one false success in 46, 23, and 7).
+
+## Known limits of the implementation
+
+Four boundaries of the audit code, checked against every accepted
+candidate; none changes a reported number.
+
+| Where | What the code does | Why it does not matter here |
+|---|---|---|
+| `judge` (Keras), Contract removal | A removal is "no longer accepted" if the target's error names the keyword, or if the keyword is absent from the error and the constructor parameter table says the target rejects it (`gone` in `posthoc_v22.py`). The Contract verdict additionally requires the keyword to be named by the error (`B_rm_ok`), so the parameter-table branch is never the deciding one: removals rest on the error text alone. | The paper's Contract caliber is defined that way ("error-named and no longer accepted"); the table is a redundant second check. |
+| `guarded_call` / `_is_guard_test` | Recognizes `hasattr` / `getattr` / `... is None` feature tests and early exits through `return` / `raise` / `continue` / `break`. It does not recognize `sys.exit()`, `assert`, or a bare truthiness test (`if x:`). | A stricter detector (adding those forms) run over all accepted candidates on the three axes found no additional guard. |
+| `judge` (Keras), original bindings | The "original bindings" are loaded from the pickled-argument path written *in the candidate*, not compared against the original script's path. | All 2,245 non-empty candidates under `arms/keras_out_*` name the original pickle (same hash; only directory and case differ). No candidate points the audit at a different dictionary. |
+| December torch contract gate (`supplementary/scripts/e_run.py`, `judge_torch`) | Called `torch_preserved(orig, cand, api)` without the error text, so removals fell back to the hard-coded legacy keyword list rather than the error-named rule. | Only two items reach the LLM on that axis in the December runs; the post-hoc audit re-judges with the final caliber, and no number depends on the gate's decision. |
 
 ## Corrections made in this revision
 

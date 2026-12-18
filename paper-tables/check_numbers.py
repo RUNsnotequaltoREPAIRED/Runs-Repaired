@@ -829,10 +829,25 @@ _st_fam = _col.Counter(_fam11(str(resk.get("B|" + k[2:], {}).get("reason") or re
 chk("§8.5：225 件成立拒修按族 = domain-check 137 + Other 35 + 死 API 32 + 不可调用 17 + 删参 3 + 残留 1",
     (len(_standing), _st_fam["Domain-check violations"], _st_fam["Other"], _st_fam["Dead API"], _st_fam["Constructor-face junk"],
      _st_fam["Removed constructor kwargs"], _st_fam["Replay-env residue (timeouts, hangs)"]) == (225, 137, 35, 32, 17, 3, 1))
-# tf 契约臂 39 件 LLM 活接受：被测调用内核原样且调用行未改的件数（审计视野之外的修复）
+# tf 契约臂 39 件 LLM 活接受：被测调用内核原样且被测调用语句（AST，忽略空白）逐字未改的件数（审计视野之外的修复）。
+# 1218 R10-V：首版用叶名正则数行得 33，把原脚本 docstring 头行里的 API 名也算进去了；按 AST 比对为 36。
+import ast as _ast
 _phtf = J(r"threearm_tf\posthoc_tf.json")
 _tfi = {i["id"]: i for i in _HTF2.load_items()}
 _acc_tf = {k: v for k, v in restf.items() if k.startswith("C|") and v.get("runs") and v.get("via") == "llm_contract"}
+
+
+def _tested_calls(src, leaf):
+    out = []
+    for n in _ast.walk(_ast.parse(src)):
+        if isinstance(n, _ast.Call):
+            f = n.func
+            name = f.attr if isinstance(f, _ast.Attribute) else (f.id if isinstance(f, _ast.Name) else "")
+            if name.lower() == leaf:
+                out.append(_re.sub(r"\s+", " ", _ast.get_source_segment(src, n) or ""))
+    return out
+
+
 _untouched = 0
 for k, v in _acc_tf.items():
     it = _tfi[k.split("|", 1)[1]]
@@ -842,11 +857,9 @@ for k, v in _acc_tf.items():
         continue
     leaf = it["api"].split(".")[-1].lower()
     kernel_same = bool(m.get("api_ok_strict")) and not m.get("kwargs_removed") and not m.get("kwargs_added") and not m.get("value_changed")
-    changed = [l for l in _difflib.unified_diff(open(it["src"], encoding="utf-8").read().splitlines(), open(cf, encoding="utf-8", errors="replace").read().splitlines(), lineterm="", n=0)
-               if (l.startswith("+") or l.startswith("-")) and not l.startswith(("+++", "---"))]
-    if kernel_same and not any(_re.search(r"\b" + _re.escape(leaf) + r"\s*\(", l) for l in changed):
+    if kernel_same and _tested_calls(open(it["src"], encoding="utf-8").read(), leaf) == _tested_calls(open(cf, encoding="utf-8", errors="replace").read(), leaf):
         _untouched += 1
-chk("§8.4 tf 契约臂 LLM 活接受 39 件中 33 件被测调用原样、改的是别处（内核审计视野外）", (len(_acc_tf), _untouched) == (39, 33))
+chk("§8.4 tf 契约臂 LLM 活接受 39 件中 36 件被测调用语句原样（AST 比对）、改的是别处（内核审计视野外）", (len(_acc_tf), _untouched) == (39, 36))
 _rl = _phtf.get("C|t|keras_activations_relu|10", {})
 chk("§3.2 relu 反例：C|t|keras_activations_relu|10 删 alpha=0.2 → Strict 不保持、Contract 保持（报错点名且目标不再接受）",
     ("C|t|keras_activations_relu|10" in _acc_tf, _rl.get("kwargs_removed"), (_rl.get("removed_values") or {}).get("alpha"), _rl.get("strict_pres"), _rl.get("contract_pres"))
@@ -859,7 +872,21 @@ for ax, PH, RS in (("tf", _phtf, restf), ("torch", _phtt, restt)):
             continue
         if m.get("contract_pres") and not m.get("strict_pres") and not m.get("empty") and not m.get("guarded") and m.get("api_ok_strict"):
             _argedit[ax] += 1
-chk("§3.2 contract-only 活接受里的报错点名参数级改动：tf 1 + torch 8 = 9（其余为 callee 迁移）", _argedit == {"tf": 1, "torch": 8})
+_phtt9 = _phtt
+_kinds = _col.Counter()
+for ax, PH, RS in (("tf", _phtf, restf), ("torch", _phtt9, restt)):
+    for k, m in PH.items():
+        if not k.startswith("C|") or not RS.get(k, {}).get("runs"):
+            continue
+        if m.get("contract_pres") and not m.get("strict_pres") and not m.get("empty") and not m.get("guarded") and m.get("api_ok_strict"):
+            if m.get("kwargs_removed"):
+                _kinds["error-named deletion"] += 1
+            elif m.get("positional_change_directed"):
+                _kinds["constructor takes no arguments"] += 1
+            elif m.get("directed_coercions"):
+                _kinds["directed coercion"] += 1
+chk("§3.2 contract-only 活接受里的 9 件参数级改动 = 4 报错点名删参（alpha / data_source / verbose×2）+ 4 构造器不再收参数（Sampler）+ 1 有向强转（tf 1 + torch 8；其余为 callee 迁移）",
+    _argedit == {"tf": 1, "torch": 8} and dict(_kinds) == {"error-named deletion": 4, "constructor takes no arguments": 4, "directed coercion": 1})
 
 print(f"\n{ok} passed, {fail} failed")
 sys.exit(1 if fail else 0)

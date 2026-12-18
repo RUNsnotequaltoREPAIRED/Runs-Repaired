@@ -17,11 +17,14 @@ default of its argument; an added binding must restore the source-version
 default; no surviving binding changes value.
 
 **Contract (operational).** The callee may be an officially directed migration
-(whitelisted); a removal must be named by the error message **and** no longer
-accepted by the target --- deleting an argument the target still accepts is a
-value change in disguise, because the call then falls back to the default; an
-addition must be a source-default restoration or a whitelisted alias migration
-carrying the source-side value; no surviving binding changes value.
+(whitelisted); a removal must be named by the error and either no longer
+accepted by the target or source-default-valued --- on tf and torch a removal
+the migration table prescribes, or of an argument of a constructor the target
+says takes no arguments, also qualifies --- for deleting an argument the
+target still accepts is a value change in disguise, because the call then
+falls back to the default; an addition must be a source-default restoration or
+a whitelisted alias migration carrying the source-side value; no surviving
+binding changes value.
 
 A **guard** is a try/except handler around the tested call, a conditional
 feature check (`hasattr` / `getattr` / `None` test) that encloses it, an

@@ -64,7 +64,7 @@ checked:
 | Directory | What it holds |
 |---|---|
 | `census/` | The differential census of the five sources (CEDAR/DocTer, LEMON, Muffin, TitanFuzz's tf and torch halves, GANDALF): per-source scripts, per-item replay records, and Muffin's own per-model stock logs. For TitanFuzz-torch both the committed diff (`census_diff_torch.json`, 2026-10-12) and a re-run on the released snapshots (`census_diff_torch_rerun.json`, one environment artifact excluded) are included; `PATHS.md` explains the difference. |
-| `rules/` | How the version-derived rules were obtained from signature diffs, verified by replay (43 candidates → 23 rules; `rarg_verified.json` is the per-candidate ledger), and applied; `cedar_constraints/` holds the CEDAR/DocTer input-constraint files the census and §6.3 rest on (the auto-extracted YAMLs of the 146 constraint entries behind the 1,296-seed run --- 145 distinct API files --- and the 17 hand-curated EAGLE files, as shipped by the CEDAR artifact). |
+| `rules/` | How the version-derived rules were obtained from signature diffs, verified by replay (43 candidates → 23 rules; `rarg_verified.json` is the per-candidate ledger), and applied; `cedar_constraints/` holds the CEDAR/DocTer input-constraint files the census and §6.3 rest on (the auto-extracted YAMLs of the 146 constraint entries behind the 1,296-seed run --- 146 files, `tf.keras.layers.Dot` and `tf.keras.layers.dot` differing only in case --- and the 17 hand-curated EAGLE files, as shipped by the CEDAR artifact). |
 | `arms/` | Every candidate the four repair arms produced on the three axes, the per-item result records (`keras_results.json`, `tf_results.json`, `torch_results.json`), and the cluster-generation records. |
 | `audit/` | The post-hoc audit: per-candidate Strict/Contract verdicts with argument-face diffs, per-item metrics for the tf and torch axes, and the aggregations the tables are generated from. |
 | `judge/` | Transcripts of the independent judge on the three axes, the scoring script, and `NOTES.md` (how positives and rejections are scored, what the judge forgives, and two further judges' re-judgment of the same 92 items). |
@@ -193,10 +193,12 @@ script failed on.
   source-version default of its argument; an added binding must restore that
   default; no surviving binding changes value.
 - **Contract** (operational). Additionally admits officially directed
-  migrations (whitelisted); a removal must be named by the error message *and*
-  no longer accepted by the target — deleting an argument the target still
-  accepts is a value change in disguise; an addition must restore a source
-  default or be a whitelisted alias carrying the source-side value; no
+  migrations (whitelisted); a removal must be named by the error and either
+  no longer accepted by the target or source-default-valued (on tf and torch a
+  removal the migration table prescribes, or of an argument of a constructor the
+  target says takes no arguments, also qualifies) — deleting an argument the
+  target still accepts is a value change in disguise; an addition must restore a
+  source default or be a whitelisted alias carrying the source-side value; no
   surviving binding changes value.
 - **Guard.** A try/except handler around the tested call, a conditional
   feature check that encloses it, or an early exit before it. A guarded

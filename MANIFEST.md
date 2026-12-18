@@ -1,8 +1,8 @@
 # Release manifest
 
-Built 2026-12-18 10:42 from the assembly area. This file is public.
+Built 2026-12-18 11:31 from the assembly area. This file is public.
 
-- Files: 11,447 besides this manifest (27.6 MB)
+- Files: 11,448 besides this manifest (27.6 MB)
 - JSON files: 93 (all parse); JSONL ledgers: 1 (all lines parse); non-candidate Python files: 131 (all parse). Candidate scripts under `arms/` and `supplementary/candidates/` are LLM outputs kept verbatim (truncated ones included) and are not syntax-checked.
 - Anonymity scan (machine paths, project name, internal document names, identities, credentials, internal review markers): clean
 
@@ -20,7 +20,7 @@ Built 2026-12-18 10:42 from the assembly area. This file is public.
 | `paper-tables/` | 12 | 0.1 MB |
 | `probes/` | 7 | 0.6 MB |
 | `replication/` | 37 | 0.3 MB |
-| `rules/` | 177 | 1.2 MB |
+| `rules/` | 178 | 1.2 MB |
 | `supplementary/` | 6,291 | 9.1 MB |
 
 ## Where to look (claim -> location)
@@ -30,7 +30,7 @@ Start with `README.md`, then `audit/CALIBERS.md` (the calibers as implemented an
 | If you are checking... | Open |
 |---|---|
 | What "apparent invalid" vs "true cross-version invalid" means per source | `census/ENV_PINS.md`, then the per-source sub-directories under `census/` |
-| The CEDAR/DocTer census (333 invalids, 331 true cross-version) and the constraint files behind §6.3 and Table 9 (the auto-extracted constraint YAMLs behind the 146 entries of the 1,296-seed run, 145 distinct API files, and the 17 hand-curated EAGLE files) | `census/cedar/phaseB_census.json`, `census/cedar/phaseA_replay_report.json`, `census/cedar/srcenv333_replay.json`; `rules/cedar_constraints/auto_extracted/`, `rules/cedar_constraints/eagle_curated/` |
+| The CEDAR/DocTer census (333 invalids, 331 true cross-version) and the constraint files behind §6.3 and Table 9 (the auto-extracted constraint YAMLs behind the 146 entries of the 1,296-seed run, 146 files, and the 17 hand-curated EAGLE files) | `census/cedar/phaseB_census.json`, `census/cedar/phaseA_replay_report.json`, `census/cedar/srcenv333_replay.json`; `rules/cedar_constraints/auto_extracted/`, `rules/cedar_constraints/eagle_curated/` |
 | The hand-curated constraint re-run (489 seeds, 53 invalid) | `census/cedar/phaseA_replay.log` (per script), `census/cedar/phaseA_manifest.json` |
 | Muffin stock-pipeline numbers (290 / 179 / 151 / 198 of 232) | `census/a6c_muffin_census.json`, `census/a6_muffin_stock_inventory.json`, `census/a6b_muffin_stock_replay.json`, `census/a6e_directbuild_xref.json` (scripts under `census/muffin_stock_scripts/`) |
 | TitanFuzz tf / torch true-drift populations | `census/titanfuzz/` (the per-script snapshots `census_torch{1,2}_torch_fix_papi5.json`, the committed `census_diff_torch.json` of 2026-10-12, and `census_diff_torch_rerun.json`, the re-run on the released snapshots with the one environment artifact excluded; `PATHS.md` explains the difference) |

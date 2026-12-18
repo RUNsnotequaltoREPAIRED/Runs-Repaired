@@ -651,7 +651,7 @@ chk("表 3 repeat 2：2 件 1 字节纯注释候选（blank 且非 0 字节）�
 # ---- 1217：§8.3 机制分解 / 规则天花板 / 台账 / Strict 份额，全部从记录独立复算 ----
 _FAMS11 = [
     ("Removed constructor kwargs", r"Unrecognized keyword|passed to \w+: \{'"),
-    ("Value-domain violations", r"truth value|argument `rate`|negative_slope|value of argument l[12]|l[12]=|non-negative float|dropout|recurrent_dropout|`units`|lstm:|gru:|attention|must be an integer|unmatched_sig:\s*\[|unmatched_sig:\s*[\d\s-]{10,}|reject_as_repair|`cropping`|Invalid dtype|`shape` argument|complex128|theta value"),
+    ("Domain-check violations", r"truth value|argument `rate`|negative_slope|value of argument l[12]|l[12]=|non-negative float|dropout|recurrent_dropout|`units`|lstm:|gru:|attention|must be an integer|unmatched_sig:\s*\[|unmatched_sig:\s*[\d\s-]{10,}|reject_as_repair|`cropping`|Invalid dtype|`shape` argument|complex128|theta value"),
     ("Dead API", r"manual_variable_initi|layers\.experimental|has no attribute 'experimental'"),
     ("Layout semantics (time\\_major=True)", r"time_major=True"),
     ("Constructor-face junk", r"object has no attribute 'call'"),
@@ -675,7 +675,7 @@ for _k, _v in resk.items():
     else:
         _fc11[_fam11(str(_v.get("reason") or _v.get("status") or ""))] += 1
 chk("§8.3 机制分解：333 = 139 值域 + 45 删参 + 32 死 API + 23 布局 + 17 构造垃圾 + 4 重放残留 + 35 Other + 38 规则覆盖（B 臂 not_auto 原因按家族正则；R9-V 补：4 件 theta 归值域、5 件 layers.experimental 路径归死 API、1 件截断报错的 causal 归删参）",
-    (_fc11["Value-domain violations"], _fc11["Removed constructor kwargs"], _fc11["Dead API"],
+    (_fc11["Domain-check violations"], _fc11["Removed constructor kwargs"], _fc11["Dead API"],
      _fc11["Layout semantics (time\\_major=True)"], _fc11["Constructor-face junk"],
      _fc11["Replay-env residue (timeouts, hangs)"], _fc11["Other"], _cov11, sum(_fc11.values())) == (139, 45, 32, 23, 17, 4, 35, 38, 295))
 _other11 = [str(v.get("reason") or v.get("status") or "") for k, v in resk.items()
@@ -784,6 +784,82 @@ chk("§9.2 裁判阳性对照：三路裁判（glm-5.4 / glm-4.6 / deepseek-flas
 _same = all(J(os.path.join("threearm", f"judge_pos_{_t}_{_ax}.json")).keys() == J(os.path.join("threearm", f"judge_pos_glm54_{_ax}.json")).keys()
             for _t in ("m2", "ds") for _ax in ("keras", "tf", "torch"))
 chk("§9.2 阳性对照样本：三路裁判每轴看到同一批 20 件（seed 20261217）", _same)
+
+
+# ---- 1218：域桶成分 / 225 拒修族 / tf LLM 接受件的审计视野 / relu alpha 删参 ----
+import pickle as _pickle
+import difflib as _difflib
+
+
+def _dom_split():
+    """139 件 domain-check 桶逐件分：标量文档值域 / 非标量（数组、非整数）/ 其它；数组与否读原始 pickle。"""
+    out = {"scalar": 0, "nonscalar": 0, "other": 0}
+    for k, v in resk.items():
+        if not k.startswith("B|cedar") or v.get("runs") or _fam11(str(v.get("reason") or v.get("status") or "")) != "Domain-check violations":
+            continue
+        r = str(v.get("reason") or v.get("status") or "")
+        it = _ITEMS0.get(k[2:])
+        is_arr = None
+        try:
+            pp = _re.search(r"['\"]([^'\"]+\.p)['\"]", open(it["src"], encoding="utf-8").read()).group(1)
+            d = _pickle.load(open(pp, "rb"))
+            is_arr = lambda key: hasattr(d.get(key), "shape")  # noqa: E731
+        except Exception:  # noqa: BLE001
+            is_arr = None
+        if "truth value of an array" in r:
+            out["nonscalar"] += 1
+        elif "Expected a float value between" in r:
+            out["nonscalar" if (is_arr and is_arr("rate")) else "scalar"] += 1
+        elif "expected a non-negative float" in r or "negative_slope value" in r or "theta value" in r:
+            out["scalar"] += 1
+        elif "must be an integer" in r or ("unmatched_sig" in r and k.split("|")[2] == "AlphaDropout" and is_arr and (is_arr("rate") or not isinstance(d.get("seed"), int))):
+            out["nonscalar"] += 1
+        else:
+            out["other"] += 1
+    return out
+
+
+_ds = _dom_split()
+chk("§8.3/§6.4 域桶成分：139 = 46 标量文档值域 + 86 非标量（数组/非整数，读原始 pickle 判）+ 7 其它；§6.4 的 132 = 46 + 86",
+    (_ds["scalar"], _ds["nonscalar"], _ds["other"], _ds["scalar"] + _ds["nonscalar"]) == (46, 86, 7, 132))
+_standing = [k for k, v in resk.items() if k.startswith("C|cedar") and v.get("status") == "refused_after_attempts" and k[2:] not in _TO
+             and ph22k.get(k, {}).get("verdictB") != "preserved"]
+_st_fam = _col.Counter(_fam11(str(resk.get("B|" + k[2:], {}).get("reason") or resk.get("B|" + k[2:], {}).get("status") or ""))
+                       for k in _standing if not resk.get("B|" + k[2:], {}).get("runs"))
+chk("§8.5：225 件成立拒修按族 = domain-check 137 + Other 35 + 死 API 32 + 不可调用 17 + 删参 3 + 残留 1",
+    (len(_standing), _st_fam["Domain-check violations"], _st_fam["Other"], _st_fam["Dead API"], _st_fam["Constructor-face junk"],
+     _st_fam["Removed constructor kwargs"], _st_fam["Replay-env residue (timeouts, hangs)"]) == (225, 137, 35, 32, 17, 3, 1))
+# tf 契约臂 39 件 LLM 活接受：被测调用内核原样且调用行未改的件数（审计视野之外的修复）
+_phtf = J(r"threearm_tf\posthoc_tf.json")
+_tfi = {i["id"]: i for i in _HTF2.load_items()}
+_acc_tf = {k: v for k, v in restf.items() if k.startswith("C|") and v.get("runs") and v.get("via") == "llm_contract"}
+_untouched = 0
+for k, v in _acc_tf.items():
+    it = _tfi[k.split("|", 1)[1]]
+    m = _phtf.get(k, {})
+    cf = m.get("cand_file")
+    if not cf or not os.path.exists(cf):
+        continue
+    leaf = it["api"].split(".")[-1].lower()
+    kernel_same = bool(m.get("api_ok_strict")) and not m.get("kwargs_removed") and not m.get("kwargs_added") and not m.get("value_changed")
+    changed = [l for l in _difflib.unified_diff(open(it["src"], encoding="utf-8").read().splitlines(), open(cf, encoding="utf-8", errors="replace").read().splitlines(), lineterm="", n=0)
+               if (l.startswith("+") or l.startswith("-")) and not l.startswith(("+++", "---"))]
+    if kernel_same and not any(_re.search(r"\b" + _re.escape(leaf) + r"\s*\(", l) for l in changed):
+        _untouched += 1
+chk("§8.4 tf 契约臂 LLM 活接受 39 件中 33 件被测调用原样、改的是别处（内核审计视野外）", (len(_acc_tf), _untouched) == (39, 33))
+_rl = _phtf.get("C|t|keras_activations_relu|10", {})
+chk("§3.2 relu 反例：C|t|keras_activations_relu|10 删 alpha=0.2 → Strict 不保持、Contract 保持（报错点名且目标不再接受）",
+    ("C|t|keras_activations_relu|10" in _acc_tf, _rl.get("kwargs_removed"), (_rl.get("removed_values") or {}).get("alpha"), _rl.get("strict_pres"), _rl.get("contract_pres"))
+    == (True, ["alpha"], 0.2, False, True))
+_phtt = J(r"threearm_torch\posthoc_torch.json")
+_argedit = {"tf": 0, "torch": 0}
+for ax, PH, RS in (("tf", _phtf, restf), ("torch", _phtt, restt)):
+    for k, m in PH.items():
+        if not k.startswith("C|") or not RS.get(k, {}).get("runs"):
+            continue
+        if m.get("contract_pres") and not m.get("strict_pres") and not m.get("empty") and not m.get("guarded") and m.get("api_ok_strict"):
+            _argedit[ax] += 1
+chk("§3.2 contract-only 活接受里的报错点名参数级改动：tf 1 + torch 8 = 9（其余为 callee 迁移）", _argedit == {"tf": 1, "torch": 8})
 
 print(f"\n{ok} passed, {fail} failed")
 sys.exit(1 if fail else 0)

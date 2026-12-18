@@ -95,11 +95,19 @@ names the mask. `replication/tf_axis/harness_tf.py` (`preserved_tf`) adds the
 tf module-migration and did-you-mean whitelists.
 
 Decision time versus post hoc: the October runs decided on the tested API's
-first invocation only (`replication/torch_axis/harness_t_october.py` is the
-torch-axis harness as it ran; the tf axis wrapped the same function); the
+first invocation only (`replication/torch_axis/harness_t_october.py` and
+`replication/tf_axis/harness_tf_october.py` are those versions: the torch
+file is the end-of-October harness, and both also gated the December runs
+of 2026-12-13/14 before the metric was rewritten; eleven torch records carry
+runtime flags written by an earlier same-day revision or by the 2026-12-13
+regeneration of the symeig items); the
 metric above re-judges every invocation, which is how the one tf violation
 surfaces. On every axis, *empty* means a zero-byte candidate or one that is
-blank or comments only.
+blank or comments only. One post-hoc pass sits outside `torch_preserved`:
+`replication/torch_axis/posthoc_t.py` grants preservation when a candidate's
+*added* keywords all equal the PyTorch-1.12 defaults of `ReduceLROnPlateau`
+(a defensive explicitization that changes no value); on the final data it
+affects one free-form item.
 
 The decision-time check on tf and torch (the October harness and the
 December re-runs alike) compared the tested API's keyword bindings and
@@ -114,15 +122,17 @@ from two to one) in the control sample, and an unlisted keyword rename
 
 ## Known limits of the implementation
 
-Four boundaries of the audit code, checked against every accepted
+Six boundaries of the audit code, checked against every accepted
 candidate; none changes a reported number.
 
 | Where | What the code does | Why it does not matter here |
 |---|---|---|
-| `judge` (Keras), Contract removal | A removal is "no longer accepted" if the target's error names the keyword, or if the keyword is absent from the error and the constructor parameter table says the target rejects it (`gone` in `posthoc_v22.py`). The Contract verdict additionally requires the keyword to be named by the error (`B_rm_ok`), so the parameter-table branch is never the deciding one: removals rest on the error text alone. | The paper's Contract caliber is defined that way ("error-named and no longer accepted"); the table is a redundant second check. |
-| `guarded_call` / `_is_guard_test` | Recognizes `hasattr` / `getattr` / `... is None` feature tests and early exits through `return` / `raise` / `continue` / `break`. It does not recognize `sys.exit()`, `assert`, or a bare truthiness test (`if x:`). | A stricter detector (adding those forms) run over all accepted candidates on the three axes found no additional guard. |
+| `judge` (Keras), Contract removal | A removal is "no longer accepted" if the target's error names the keyword, or if the keyword is absent from the error and the constructor parameter table says the target rejects it (`gone` in `posthoc_v22.py`). The Contract verdict additionally requires the keyword to be named by the error (`B_rm_ok`), so the parameter-table branch is never the deciding one: removals rest on the error text alone. The paper's definition also lists a "migration-prescribed" removal; on Keras there is no such path (every removed key must be error-named), while on tf/torch the migration table and the target's "takes no arguments" form are two further admissible paths. | The paper's Contract caliber is defined that way ("error-named and no longer accepted"); the table is a redundant second check. The three implementations agree with each other on every removal in the data: no item is Strict-preserved through a removal and Contract-rejected. |
+| `guarded_call` / `_is_guard_test` | Recognizes `hasattr` / `getattr` / `... is None` feature tests and early exits through `return` / `raise` / `continue` / `break`. It does not recognize `sys.exit()`, `assert`, or a bare truthiness test (`if x:`), nor `getattr(obj, "name", <default>)` used as a call-through stand-in. | A stricter detector (adding those forms) run over all accepted candidates on the three axes found no additional guard. The one gap with instances: two free-form candidates reach the tested call through `getattr(tf.keras.backend, "manual_variable_initialization", lambda **kw: None)`, which is not a conditional and so not a guard; they are scored Contract-preserved through the inert-revival whitelist (the API no longer exists and the flag it set is unread), while their `if hasattr(...)`-shaped twins are caught as guards. |
 | `judge` (Keras), original bindings | The "original bindings" are loaded from the pickled-argument path written *in the candidate*, not compared against the original script's path. | Of the 2,195 non-empty candidates under `arms/keras_out_*`, 1,695 load a pickle; the 1,693 that spell the file name in full name the original one (same hash; only directory and case differ), and the other 2 truncate the hash (a path that does not exist, so the candidate cannot load a different dictionary either). The remaining 500 bind their arguments inline and load no pickle. No candidate points the audit at a different dictionary. |
 | December torch contract gate (`supplementary/scripts/e_run.py`, `judge_torch`) | Called `torch_preserved(orig, cand, api)` without the error text, so removals fell back to the hard-coded legacy keyword list rather than the error-named rule. | Only two items reach the LLM on that axis in the December runs; the post-hoc audit re-judges with the final caliber, and no number depends on the gate's decision. |
+| `judge` (Keras), callee whitelist | The Contract caliber's migration whitelist does not carry `tf.keras.layers.experimental.preprocessing.X` to `tf.keras.layers.X`; a candidate that applies that official module move is scored as a rebound callee. | Conservative direction: the two free-form candidates that apply it are scored non-preserving under Contract (admitting them would raise the free-form arm's Contract count from 81 to 83). |
+| tf/torch kernel (`torch_preserved`, `preserved_tf`) | The callee face is checked by **name**: a script that rebinds the library attribute to a local stub and calls it under the same name would pass (a synthetic probe confirms this). Positional arguments are compared by **count** only; their expressions and values are not read. | No accepted candidate on either axis rebinds a library attribute (scanned). Positional values: the contract arm's single torch acceptance replaces an input tensor, as the paper's §3.4 says. Strict on these axes is by construction weaker than on Keras, where every binding value is compared, so the per-axis Strict counts are not one ruler; the paper says so where it reports the 136. |
 
 ## Corrections made in this revision
 

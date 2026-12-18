@@ -207,7 +207,8 @@ t5 = (
     "\\caption{Four repair strategies across three axes (two stacks, three "
     "corpora, two generators); \\armD{} replicates the published cluster reuse --- its 0\\% preservation is by construction. "
     "Runs and Empty are \\% of each axis's $N$; \\strict/\\contract{} (\\S\\ref{sec:problem-repair}) score the net-run "
-    "accepted candidates --- unguarded and non-empty, on every axis --- and their percentages are also of $N$; Empty counts items whose audited candidate was empty "
+    "accepted candidates --- unguarded and non-empty, on every axis, each under its axis's kernel "
+    "(\\S\\ref{sec:problem-scope}) --- and their percentages are also of $N$; Empty counts items whose audited candidate was empty "
     "(accepted for \\armA{}, rejected for \\armC{}). On tf one \\armC{} acceptance adds a positional argument the original "
     "did not pass and is scored non-preserving. "
     "\\dag On torch, three items (\\texttt{torch.eig/stft/symeig}) lacked a valid October free-form run and are excluded from \\armA{} ($N{=}63$).}\n"
@@ -401,7 +402,7 @@ dump("t10_bplus.tex", ["threearm/b_eagle16.json"], t10)
 # ——三条正则补上后：值域 139 / 删参 45 / 死 API 32 / Other 35（纯字面量垃圾）。check_numbers.py 独立复算锁定。
 FAMS = [
     ("Removed constructor kwargs", r"Unrecognized keyword|passed to \w+: \{'"),
-    ("Value-domain violations", r"truth value|argument `rate`|negative_slope|value of argument l[12]|l[12]=|non-negative float|dropout|recurrent_dropout|`units`|lstm:|gru:|attention|must be an integer|unmatched_sig:\s*\[|unmatched_sig:\s*[\d\s-]{10,}|reject_as_repair|`cropping`|Invalid dtype|`shape` argument|complex128|theta value"),
+    ("Domain-check violations", r"truth value|argument `rate`|negative_slope|value of argument l[12]|l[12]=|non-negative float|dropout|recurrent_dropout|`units`|lstm:|gru:|attention|must be an integer|unmatched_sig:\s*\[|unmatched_sig:\s*[\d\s-]{10,}|reject_as_repair|`cropping`|Invalid dtype|`shape` argument|complex128|theta value"),
     ("Dead API", r"manual_variable_initi|layers\.experimental|has no attribute 'experimental'"),
     ("Layout semantics (time\\_major=True)", r"time_major=True"),
     ("Constructor-face junk", r"object has no attribute 'call'"),
@@ -433,7 +434,7 @@ n_un = sum(fam_ct.values())
 # 1217：家族分解锁定（139 值域 / 45 删参 / 32 死 API / 23 布局 / 17 构造垃圾 / 4 重放残留 / 35 Other + 38 规则覆盖 = 333）。
 # 45 删参 = 7 dynamic + 37 causal + 1 件报错文本截断的 causal（cedarb|Attention|2fa17b62，缺 "Unrecognized keyword argume" 头，
 # R-DEL-CAUSAL 的触发条件看不到它，故规则只覆盖 44）；Other 35 = 纯生成器字面量垃圾（unmatched_sig）。
-_expect11 = {"Value-domain violations": 139, "Removed constructor kwargs": 45, "Dead API": 32,
+_expect11 = {"Domain-check violations": 139, "Removed constructor kwargs": 45, "Dead API": 32,
              "Layout semantics (time\\_major=True)": 23, "Constructor-face junk": 17,
              "Replay-env residue (timeouts, hangs)": 4, "Other": 35}
 assert {k: fam_ct.get(k, 0) for k in _expect11} == _expect11 and n_un + cov == 333, (dict(fam_ct), cov)
@@ -444,10 +445,12 @@ t11_rows.append(f"\\emph{{Covered by baseline rules}} & {cov} & {cov / 333 * 100
 t11 = (
     "\\begin{table}[htbp]\\footnotesize\n"
     "\\caption{Anatomy of the Keras-axis corpus through the rules-only lens (N=333): what "
-    "baseline rules cover, and how the remainder decomposes. ``Other garbage "
-    "signatures'' = hand-audited generator-garbage literals (dtype/shape/complex values the "
-    "signature matcher could not type) --- the census's only hand-cut edge; every other family is anchored "
-    "mechanically (signature diff, both-ends replay). Replay-env "
+    "baseline rules cover, and how the remainder decomposes. Families are assigned by the "
+    "first matching error-text pattern in \\texttt{gen\\_tables.py} (in order), not by hand; "
+    "``Domain-check violations'' mix documented scalar ranges (46) with arrays passed where "
+    "a scalar is documented (86); ``Other garbage signatures'' (35) are tuples of NumPy "
+    "integers (19, reachable by an R-type conversion the baseline trigger does not fire on) "
+    "and string-garbage literals (16). Replay-env "
     "residue = replay-time environment sensitivities (source-replay and repair-time "
     "timeouts, rendezvous hangs), not census-classified environment artifacts. Residual "
     "families plus the baseline-covered row partition the full 333.}\n"

@@ -31,7 +31,8 @@
     "contract": 37
    }
   },
-  "eagle16_taxonomy_note": "EAGLE 16=差分测试等价图构造规则（README+脚本实证）：API 等价对(3/4/5/13/14)、稀疏映射(8)、time-major/双向(10)、dtype 等价(12)、batch(15)、save-load(16)、padding(2)、空洞卷积(6)、batchnorm(7)、优化模式(1)、图像归一化(9)、dataset.map(11)。参数面修复可直接规则化子集=布局/删参/复活注入（本实验三规则）；其余为图级构造，属契约白名单素材（tf 轴 R-MODULE-MIG 同型）。"
+  "eagle16_taxonomy_note": "EAGLE 16=差分测试等价图构造规则（README+脚本实证）：API 等价对(3/4/5/13/14)、稀疏映射(8)、time-major/双向(10)、dtype 等价(12)、batch(15)、save-load(16)、padding(2)、空洞卷积(6)、batchnorm(7)、优化模式(1)、图像归一化(9)、dataset.map(11)。参数面修复可直接规则化子集=布局/删参/复活注入（本实验三规则）；其余为图级构造，属契约白名单素材（tf 轴 R-MODULE-MIG 同型）。",
+  "eagle16_taxonomy_note_en": "EAGLE's 16 rules are graph-level equivalence constructions for differential testing (per its README and scripts): equivalent API pairs (3/4/5/13/14), sparse mapping (8), time-major/bidirectional (10), dtype equivalence (12), batch (15), save-load (16), padding (2), dilated convolution (6), batchnorm (7), optimizer mode (1), image normalization (9), dataset.map (11). The subset that can be made a parameter-face repair rule is the layout / argument-deletion / revival-injection family (the rules in this experiment); the rest are graph-level constructions and belong to the contract whitelist (the tf axis's R-MODULE-MIG is of the same type). The Chinese field above says the same."
  },
  "records": [
   {
